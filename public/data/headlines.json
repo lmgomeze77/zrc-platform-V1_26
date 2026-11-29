@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:59:07.873Z",
+  "generated_at": "2026-11-29T14:58:40.159Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -98,12 +98,12 @@
       "tag": "CRITICAL",
       "region": "MENA",
       "title": {
-        "es": "Irán señala el papel de Europa en la guerra tras la muerte de italianos en ataque de Kuwait",
-        "en": "Iran points to Europe's war role after Italians killed in Kuwait strike"
+        "es": "Pakistán envía tropas a Arabia Saudí mientras los hutíes de Yemen amenazan con atacar puertos del Mar Rojo",
+        "en": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports"
       },
       "summary": {
-        "es": "Un dron iraní presuntamente atacó objetivos en Kuwait, matando a ciudadanos italianos, en una escalada que amplía geográficamente el conflicto regional. Irán contraargumenta que EE.UU. e Israel buscan una escalada deliberada, mientras Italia y Kuwait atribuyen el ataque a Teherán. El incidente tensiona las relaciones Europa-Irán y eleva el riesgo de disrupciones en el Golfo Pérsico.",
-        "en": "An Iranian drone allegedly struck targets in Kuwait killing Italian nationals, geographically widening the regional conflict. Iran counters that the US and Israel may be engineering escalation, while Italy and Kuwait attribute the attack to Tehran. The incident strains Europe-Iran relations and raises disruption risk across the Persian Gulf."
+        "es": "Pakistán desplegó tropas en Arabia Saudí tras las amenazas de los hutíes de atacar puertos del Mar Rojo en represalia por los ataques saudíes a instalaciones bajo su control. La escalada en un corredor estratégico de primer orden eleva el riesgo sobre rutas comerciales globales y el suministro energético. Los mercados de materias primas y el transporte marítimo son los activos más expuestos.",
+        "en": "Pakistan deployed troops to Saudi Arabia following Houthi threats to strike Red Sea ports in retaliation for Saudi attacks on Houthi-controlled facilities. Escalation in this critical chokepoint raises risks for global trade routes and energy supply chains. Commodity markets and shipping assets are most directly exposed."
       },
       "impact": "high",
       "market_impact": [
@@ -112,8 +112,17 @@
           "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Escalada en el Golfo eleva prima de riesgo geopolítico",
-            "en": "Gulf escalation raises geopolitical risk premium"
+            "es": "Amenaza directa a rutas energéticas del Mar Rojo",
+            "en": "Direct threat to Red Sea energy transit routes"
+          }
+        },
+        {
+          "asset": "Shipping/freight rates",
+          "direction": "up",
+          "magnitude": "high",
+          "note": {
+            "es": "Riesgo de cierre de corredor marítimo clave",
+            "en": "Risk of closure of critical maritime corridor"
           }
         },
         {
@@ -121,17 +130,8 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Demanda de refugio seguro por tensión regional",
-            "en": "Safe-haven demand on regional tension"
-          }
-        },
-        {
-          "asset": "EUR/USD",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo energético europeo pesa sobre el euro",
-            "en": "European energy risk weighs on euro"
+            "es": "Escalada regional impulsa demanda de refugio seguro",
+            "en": "Regional escalation boosts safe-haven demand"
           }
         },
         {
@@ -139,28 +139,28 @@
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Aversión al riesgo golpea divisas emergentes del Golfo",
-            "en": "Risk-off hits Gulf-adjacent EM currencies"
+            "es": "Aversión al riesgo presiona divisas de mercados emergentes",
+            "en": "Risk-off sentiment pressures emerging market currencies"
           }
         }
       ],
       "confidence": 88,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-      "published_at": "2026-11-28",
-      "time": "1h"
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+      "published_at": "2026-11-29",
+      "time": "4h"
     },
     {
       "id": 2,
       "tag": "CRITICAL",
       "region": "EURASIA",
       "title": {
-        "es": "Los ataques profundos de Ucrania crecen en escala y alcance dentro de Rusia y más allá",
+        "es": "Las ofensivas de largo alcance de Ucrania crecen en escala dentro de Rusia y más allá",
         "en": "Ukraine's Deep Strikes Grow in Scale and Scope Across Russia and Beyond"
       },
       "summary": {
-        "es": "Ucrania ha intensificado significativamente su campaña de ataques de largo alcance contra infraestructura energética y logística rusa, apuntando a privar a Moscú de combustible, armas y financiamiento. La administración Trump ha criticado públicamente esta escalada, generando fricciones con Kiev en un momento clave de las negociaciones de paz. El riesgo de represalia rusa sobre infraestructura crítica europea sigue siendo elevado.",
-        "en": "Ukraine has significantly intensified its long-range strike campaign against Russian energy and logistics infrastructure, aiming to deprive Moscow of fuel, weapons, and revenue. The Trump administration has publicly criticized the escalation, generating friction with Kyiv at a pivotal moment in peace negotiations. The risk of Russian retaliation against European critical infrastructure remains elevated."
+        "es": "Ucrania ha intensificado una campaña de ataques de largo alcance dirigida a privar a Rusia de combustible, armamento y financiación, una estrategia criticada por la administración Trump. La escalada eleva el riesgo de represalias sobre infraestructura crítica europea y tensiona las relaciones transatlánticas. Los mercados energéticos europeos y los activos de defensa son los más sensibles.",
+        "en": "Ukraine has escalated a long-range strike campaign targeting Russia's fuel, weapons and financial infrastructure, a strategy drawing criticism from the Trump administration. The escalation raises risks of retaliatory strikes on European critical infrastructure and strains transatlantic relations. European energy markets and defense assets are most sensitive."
       },
       "impact": "high",
       "market_impact": [
@@ -169,209 +169,8 @@
           "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Riesgo de interrupción de infraestructura energética",
-            "en": "Energy infrastructure disruption risk elevated"
-          }
-        },
-        {
-          "asset": "European equities",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Escalada bélica pesa sobre activos de riesgo europeos",
-            "en": "War escalation weighs on European risk assets"
-          }
-        },
-        {
-          "asset": "Gold",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Escalada geopolítica impulsa demanda de refugio",
-            "en": "Geopolitical escalation drives safe-haven demand"
-          }
-        }
-      ],
-      "confidence": 87,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "published_at": "2026-11-28",
-      "time": "1h"
-    },
-    {
-      "id": 3,
-      "tag": "ALERT",
-      "region": "EU",
-      "title": {
-        "es": "S&P podría rebajar la calificación crediticia de Francia",
-        "en": "Credit rating agency S&P may downgrade France's credit rating"
-      },
-      "summary": {
-        "es": "S&P mantuvo la calificación A+ de Francia pero cambió la perspectiva a negativa, señalando el persistente déficit presupuestario como el principal riesgo. Una eventual rebaja colocaría a Francia bajo mayor presión en los mercados de deuda soberana en un contexto de tasas elevadas en Europa. El movimiento refuerza las preocupaciones sobre la sostenibilidad fiscal en la eurozona y podría ampliar los diferenciales OAT-Bund.",
-        "en": "S&P maintained France's A+ rating but shifted the outlook to negative, citing the persistent budget deficit as the primary risk. A potential downgrade would place France under heightened sovereign debt market pressure in a still-elevated European rate environment. The move reinforces eurozone fiscal sustainability concerns and could widen OAT-Bund spreads."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "French OAT 10Y",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Perspectiva negativa amplía diferenciales de deuda francesa",
-            "en": "Negative outlook widens French sovereign spreads"
-          }
-        },
-        {
-          "asset": "EUR/USD",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo fiscal francés debilita al euro",
-            "en": "French fiscal risk weakens the euro"
-          }
-        },
-        {
-          "asset": "European equities",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Incertidumbre fiscal francesa pesa en bolsas europeas",
-            "en": "French fiscal uncertainty weighs on European equities"
-          }
-        }
-      ],
-      "confidence": 90,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/credit-rating-agency-s-p-may-downgrade-france-s-credit-rating",
-      "published_at": "2026-11-28",
-      "time": "2h"
-    },
-    {
-      "id": 4,
-      "tag": "WATCH",
-      "region": "APAC",
-      "title": {
-        "es": "Puma Shen, crítico de China, podría ser el próximo alcalde de Taipei",
-        "en": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei"
-      },
-      "summary": {
-        "es": "Puma Shen, sancionado por Beijing por sus esfuerzos para preparar a la población civil ante una posible invasión, emerge como favorito en las elecciones municipales de Taipei. Su eventual victoria representaría una señal política clara de endurecimiento de la postura taiwanesa hacia China. El resultado podría tensar aún más las relaciones en el Estrecho y afectar a empresas con exposición significativa a Taiwán.",
-        "en": "Puma Shen, sanctioned by Beijing for his civilian invasion-preparation efforts, emerges as a frontrunner in Taipei's mayoral elections. His potential victory would signal a clear political hardening of Taiwan's posture toward China. The outcome could further strain cross-strait relations and affect companies with significant Taiwan exposure."
-      },
-      "impact": "medium",
-      "market_impact": [
-        {
-          "asset": "Taiwan dollar (TWD)",
-          "direction": "mixed",
-          "magnitude": "medium",
-          "note": {
-            "es": "Tensión en el Estrecho genera volatilidad en TWD",
-            "en": "Strait tension generates TWD volatility"
-          }
-        },
-        {
-          "asset": "Semiconductor equities (TSMC)",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Mayor tensión geopolítica pesa en valoraciones de chips",
-            "en": "Heightened geopolitical tension weighs on chip valuations"
-          }
-        },
-        {
-          "asset": "Gold",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Riesgo Taiwan impulsa demanda de activos seguros",
-            "en": "Taiwan risk lifts safe-haven asset demand"
-          }
-        }
-      ],
-      "confidence": 78,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-      "published_at": "2026-11-27",
-      "time": "1d"
-    },
-    {
-      "id": 5,
-      "tag": "ALERT",
-      "region": "LATAM",
-      "title": {
-        "es": "Argentina no logra bloquear la extracción de petróleo frente a las Islas Malvinas",
-        "en": "Argentina fails to block oil drilling off Falkland Islands"
-      },
-      "summary": {
-        "es": "Un tribunal internacional rechazó el intento de Argentina de cancelar un proyecto de perforación offshore cerca de las Malvinas, que el Reino Unido considera vital para el futuro de las islas. Londres ha pedido a Buenos Aires que cese su 'guerra económica' contra el archipiélago, en una disputa que combina soberanía, energía y relaciones bilaterales. El fallo abre la puerta a mayor inversión en exploración energética en el Atlántico Sur.",
-        "en": "An international tribunal rejected Argentina's attempt to terminate an offshore oil project near the Falkland Islands, which the UK considers vital to the islands' future. London has called on Buenos Aires to end its 'economic warfare' against the archipelago, in a dispute combining sovereignty, energy, and bilateral relations. The ruling opens the door to increased energy exploration investment in the South Atlantic."
-      },
-      "impact": "medium",
-      "market_impact": [
-        {
-          "asset": "Argentine sovereign bonds",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Derrota legal aumenta presión política interna",
-            "en": "Legal defeat raises domestic political pressure"
-          }
-        },
-        {
-          "asset": "Falkland Islands energy equities",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Fallo permite avanzar proyectos de exploración offshore",
-            "en": "Ruling allows offshore exploration projects to proceed"
-          }
-        },
-        {
-          "asset": "GBP/ARS",
-          "direction": "mixed",
-          "magnitude": "low",
-          "note": {
-            "es": "Tensión bilateral puede afectar flujos comerciales",
-            "en": "Bilateral tension may affect trade flows"
-          }
-        }
-      ],
-      "confidence": 76,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-      "published_at": "2026-11-28",
-      "time": "1h"
-    },
-    {
-      "id": 6,
-      "tag": "ALERT",
-      "region": "EU",
-      "title": {
-        "es": "Alemania: el Parlamento aprueba el presupuesto de 2027 cargado de deuda",
-        "en": "Germany: Lawmakers approve debt-laden 2027 budget"
-      },
-      "summary": {
-        "es": "El Bundestag aprobó un presupuesto federal de 556.000 millones de euros para 2027, marcando un giro significativo en la disciplina fiscal alemana históricamente asociada al 'freno de deuda'. La aprobación refleja la creciente presión sobre Berlín para aumentar el gasto en defensa y transición energética. Esta divergencia fiscal respecto a la ortodoxia anterior tiene implicaciones para la dinámica de los bonos alemanes y para la coordinación fiscal de la eurozona.",
-        "en": "The Bundestag approved a €556 billion federal budget for 2027, marking a significant shift from Germany's historically strict debt-brake fiscal discipline. The approval reflects growing pressure on Berlin to increase defense and energy transition spending. This fiscal divergence from prior orthodoxy has implications for German bond dynamics and eurozone fiscal coordination."
-      },
-      "impact": "medium",
-      "market_impact": [
-        {
-          "asset": "German Bund 10Y",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Mayor emisión de deuda presiona rendimientos al alza",
-            "en": "Increased debt issuance pressures yields higher"
-          }
-        },
-        {
-          "asset": "EUR/USD",
-          "direction": "mixed",
-          "magnitude": "low",
-          "note": {
-            "es": "Estímulo fiscal puede apoyar crecimiento alemán",
-            "en": "Fiscal stimulus may support German growth outlook"
+            "es": "Riesgo de disrupciones en infraestructura energética",
+            "en": "Risk of energy infrastructure disruption"
           }
         },
         {
@@ -379,16 +178,190 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Gasto en defensa impulsa sector industrial europeo",
-            "en": "Defense spending boost lifts European industrial sector"
+            "es": "Escalada sostiene gasto en defensa europeo",
+            "en": "Escalation sustains European defense spending"
+          }
+        },
+        {
+          "asset": "EUR/USD",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo geopolítico pesa sobre el euro",
+            "en": "Geopolitical risk weighs on the euro"
+          }
+        }
+      ],
+      "confidence": 85,
+      "source": "New York Times",
+      "source_url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+      "published_at": "2026-11-28",
+      "time": "18h"
+    },
+    {
+      "id": 3,
+      "tag": "ALERT",
+      "region": "EU",
+      "title": {
+        "es": "Un invierno duro en Europa podría elevar los precios energéticos 'aún más', advierte el director de la AIE",
+        "en": "Harsh winter in Europe could drive energy prices 'even higher', IEA agency boss warns"
+      },
+      "summary": {
+        "es": "El director de la Agencia Internacional de Energía, Fatih Birol, advierte que un invierno severo podría disparar aún más los precios energéticos en Europa, descartando un retorno al sistema energético previo a la guerra. Las declaraciones refuerzan la presión inflacionaria sobre la zona euro en un momento de tensión política y monetaria. El gas natural y la electricidad son los activos más expuestos.",
+        "en": "IEA Director Fatih Birol warns a harsh winter could push European energy prices even higher, ruling out a return to pre-war energy system norms. The statement reinforces inflationary pressure on the eurozone at a time of political and monetary tension. Natural gas and electricity are the most exposed assets."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "European natural gas (TTF)",
+          "direction": "up",
+          "magnitude": "high",
+          "note": {
+            "es": "Demanda invernal amplifica presión alcista sobre TTF",
+            "en": "Winter demand amplifies upward pressure on TTF"
+          }
+        },
+        {
+          "asset": "European equities",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Costes energéticos elevados comprimen márgenes corporativos",
+            "en": "High energy costs compress corporate margins"
+          }
+        },
+        {
+          "asset": "EUR/USD",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Inflación energética complica postura del BCE",
+            "en": "Energy inflation complicates ECB policy stance"
           }
         }
       ],
       "confidence": 82,
-      "source": "Deutsche Welle",
-      "source_url": "https://www.dw.com/en/germany-news-lawmakers-approve-debt-laden-2027-budget/live-80071074?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2026-11-27",
-      "time": "19h"
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-29",
+      "time": "6h"
+    },
+    {
+      "id": 4,
+      "tag": "ALERT",
+      "region": "EU",
+      "title": {
+        "es": "¿De qué sirve tener a españoles en el corazón del poder económico europeo?",
+        "en": "What use is having Spaniards at the heart of European economic power?"
+      },
+      "summary": {
+        "es": "El próximo nombramiento de José Luis Escrivá Cos al frente del BCE se une al de Teresa Ribera en la Comisión Europea y Nadia Calviño en el Banco Europeo de Inversiones, concentrando influencia española en las instituciones económicas europeas clave. El artículo analiza si este alineamiento institucional se traduce en influencia política real o permanece simbólico. Para inversores, el liderazgo del BCE tiene implicaciones directas sobre la trayectoria de tipos en la zona euro.",
+        "en": "The upcoming appointment of José Luis Escrivá Cos as ECB head joins Teresa Ribera at the European Commission and Nadia Calviño at the European Investment Bank, concentrating Spanish influence across key EU economic institutions. The analysis questions whether this institutional alignment translates into real policy influence. For investors, ECB leadership has direct implications for eurozone rate trajectory."
+      },
+      "impact": "medium",
+      "market_impact": [
+        {
+          "asset": "EUR/USD",
+          "direction": "mixed",
+          "magnitude": "medium",
+          "note": {
+            "es": "Liderazgo del BCE determina expectativas de tipos euro",
+            "en": "ECB leadership shapes eurozone rate expectations"
+          }
+        },
+        {
+          "asset": "European sovereign bonds",
+          "direction": "mixed",
+          "magnitude": "medium",
+          "note": {
+            "es": "Sesgo de nueva dirección impacta spreads periféricos",
+            "en": "New leadership bias impacts peripheral spreads"
+          }
+        }
+      ],
+      "confidence": 72,
+      "source": "El País",
+      "source_url": "https://elpais.com/economia/2026-11-29/de-que-sirve-tener-a-espanoles-en-el-corazon-del-poder-economico-europeo.html",
+      "published_at": "2026-11-29",
+      "time": "10h"
+    },
+    {
+      "id": 5,
+      "tag": "WATCH",
+      "region": "LATAM",
+      "title": {
+        "es": "Tres mujeres que no se hablan tienen en sus manos el futuro de Venezuela",
+        "en": "Three women who don't speak to each other hold Venezuela's future in their hands"
+      },
+      "summary": {
+        "es": "El futuro político de Venezuela depende del alineamiento entre una negociadora, una líder opositora y una presidenta ilegítima, todas bajo la supervisión de Estados Unidos. La fragmentación del liderazgo en un país con vastas reservas de petróleo y bajo sanciones estadounidenses tiene implicaciones directas para los mercados de energía y la inversión en América Latina. Cualquier apertura o ruptura política podría afectar el suministro global de crudo y las relaciones diplomáticas regionales.",
+        "en": "Venezuela's political future hinges on the alignment between a negotiator, an opposition leader, and an illegitimate president, all under US supervision. Leadership fragmentation in a country with vast oil reserves under US sanctions has direct implications for energy markets and Latin American investment. Any political opening or breakdown could affect global crude supply and regional diplomatic relations."
+      },
+      "impact": "medium",
+      "market_impact": [
+        {
+          "asset": "Brent crude",
+          "direction": "mixed",
+          "magnitude": "medium",
+          "note": {
+            "es": "Incertidumbre venezolana mantiene prima de riesgo en crudo",
+            "en": "Venezuelan uncertainty maintains crude risk premium"
+          }
+        },
+        {
+          "asset": "EM currencies (COP, BRL)",
+          "direction": "mixed",
+          "magnitude": "low",
+          "note": {
+            "es": "Inestabilidad venezolana genera spillovers regionales",
+            "en": "Venezuelan instability generates regional spillovers"
+          }
+        }
+      ],
+      "confidence": 70,
+      "source": "El País",
+      "source_url": "https://elpais.com/america/2026-11-29/tres-mujeres-que-no-se-hablan-tienen-en-sus-manos-el-futuro-de-venezuela.html",
+      "published_at": "2026-11-29",
+      "time": "10h"
+    },
+    {
+      "id": 6,
+      "tag": "WATCH",
+      "region": "APAC",
+      "title": {
+        "es": "Decenas de muertos en ataques militares de Myanmar contra una boda y una escuela",
+        "en": "Dozens killed in Myanmar military strikes on wedding venue and school"
+      },
+      "summary": {
+        "es": "Las fuerzas aéreas de la junta militar de Myanmar han matado a decenas de civiles en ataques sobre una boda y una escuela en los últimos días, agudizando la crisis humanitaria en el país. La persistencia del conflicto interno en Myanmar mantiene presionadas las cadenas de suministro regionales y complica la estabilidad en el Sudeste Asiático. Las implicaciones para las inversiones en la región ASEAN y la presión diplomática sobre China como actor clave merecen seguimiento.",
+        "en": "Myanmar's military junta has killed dozens of civilians in airstrikes on a wedding venue and a school over recent days, deepening the country's humanitarian crisis. Persistent internal conflict keeps pressure on regional supply chains and complicates stability across Southeast Asia. Implications for ASEAN investment and diplomatic pressure on China as a key actor warrant monitoring."
+      },
+      "impact": "medium",
+      "market_impact": [
+        {
+          "asset": "ASEAN equities",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Inestabilidad Myanmar genera ruido en mercados ASEAN",
+            "en": "Myanmar instability creates noise in ASEAN markets"
+          }
+        },
+        {
+          "asset": "EM currencies (THB, SGD)",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Riesgo regional limita apetito por activos del Sudeste Asiático",
+            "en": "Regional risk limits appetite for Southeast Asian assets"
+          }
+        }
+      ],
+      "confidence": 65,
+      "source": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-28",
+      "time": "22h"
     }
   ],
   "market_updated_at": "2026-11-29T14:38:03.869Z"
