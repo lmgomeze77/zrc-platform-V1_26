@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:58:40.159Z",
+  "generated_at": "2026-11-30T18:13:30.847Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -96,33 +96,24 @@
     {
       "id": 1,
       "tag": "CRITICAL",
-      "region": "MENA",
+      "region": "APAC",
       "title": {
-        "es": "Pakistán envía tropas a Arabia Saudí mientras los hutíes de Yemen amenazan con atacar puertos del Mar Rojo",
-        "en": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports"
+        "es": "Xi Jinping invita a Kim Jong-un a China para visita de Estado",
+        "en": "Xi Jinping invites Kim Jong-un to China for state visit"
       },
       "summary": {
-        "es": "Pakistán desplegó tropas en Arabia Saudí tras las amenazas de los hutíes de atacar puertos del Mar Rojo en represalia por los ataques saudíes a instalaciones bajo su control. La escalada en un corredor estratégico de primer orden eleva el riesgo sobre rutas comerciales globales y el suministro energético. Los mercados de materias primas y el transporte marítimo son los activos más expuestos.",
-        "en": "Pakistan deployed troops to Saudi Arabia following Houthi threats to strike Red Sea ports in retaliation for Saudi attacks on Houthi-controlled facilities. Escalation in this critical chokepoint raises risks for global trade routes and energy supply chains. Commodity markets and shipping assets are most directly exposed."
+        "es": "Kim Jong-un viajará a China en visita de Estado a invitación de Xi Jinping, posiblemente partiendo el lunes, en medio de especulaciones sobre un posible encuentro Kim-Trump. Es la segunda visita de Kim a China en pocos meses, señalando una aceleración en la coordinación estratégica Beijing-Pyongyang. Este movimiento tiene implicaciones directas para las negociaciones nucleares, la política exterior de Trump y el equilibrio de poder en el noreste asiático.",
+        "en": "Kim Jong-un will travel to China on a state visit at Xi Jinping's invitation, possibly departing Monday, amid renewed speculation about a Kim-Trump meeting. This marks Kim's second China visit in recent months, signaling an acceleration in Beijing-Pyongyang strategic coordination. The development has direct implications for nuclear negotiations, Trump's foreign policy agenda, and the northeast Asian power balance."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "Brent crude",
-          "direction": "up",
-          "magnitude": "high",
+          "asset": "South Korean Won (KRW/USD)",
+          "direction": "down",
+          "magnitude": "medium",
           "note": {
-            "es": "Amenaza directa a rutas energéticas del Mar Rojo",
-            "en": "Direct threat to Red Sea energy transit routes"
-          }
-        },
-        {
-          "asset": "Shipping/freight rates",
-          "direction": "up",
-          "magnitude": "high",
-          "note": {
-            "es": "Riesgo de cierre de corredor marítimo clave",
-            "en": "Risk of closure of critical maritime corridor"
+            "es": "Mayor coordinación sino-norcoreana eleva tensión en península",
+            "en": "Closer China-DPRK axis raises peninsula tension risk"
           }
         },
         {
@@ -130,47 +121,56 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Escalada regional impulsa demanda de refugio seguro",
-            "en": "Regional escalation boosts safe-haven demand"
+            "es": "Búsqueda de refugio ante escalada geopolítica en Asia",
+            "en": "Safe-haven demand on Northeast Asia geopolitical escalation"
           }
         },
         {
-          "asset": "EM currencies",
+          "asset": "Japanese Yen (JPY/USD)",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "El yen se aprecia como refugio ante tensión regional",
+            "en": "Yen gains as regional safe-haven on DPRK risk"
+          }
+        },
+        {
+          "asset": "KOSPI (South Korean equities)",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Aversión al riesgo presiona divisas de mercados emergentes",
-            "en": "Risk-off sentiment pressures emerging market currencies"
+            "es": "Riesgo geopolítico pesa sobre renta variable surcoreana",
+            "en": "Geopolitical risk weighs on South Korean equities"
           }
         }
       ],
-      "confidence": 88,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
-      "published_at": "2026-11-29",
-      "time": "4h"
+      "confidence": 85,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "published_at": "2026-11-30",
+      "time": "3h"
     },
     {
       "id": 2,
       "tag": "CRITICAL",
-      "region": "EURASIA",
+      "region": "EU",
       "title": {
-        "es": "Las ofensivas de largo alcance de Ucrania crecen en escala dentro de Rusia y más allá",
-        "en": "Ukraine's Deep Strikes Grow in Scale and Scope Across Russia and Beyond"
+        "es": "Últimos peatones cruzan mientras Estonia se prepara para cerrar la frontera con Rusia",
+        "en": "Last pedestrians cross as Estonia prepares to close border with Russia"
       },
       "summary": {
-        "es": "Ucrania ha intensificado una campaña de ataques de largo alcance dirigida a privar a Rusia de combustible, armamento y financiación, una estrategia criticada por la administración Trump. La escalada eleva el riesgo de represalias sobre infraestructura crítica europea y tensiona las relaciones transatlánticas. Los mercados energéticos europeos y los activos de defensa son los más sensibles.",
-        "en": "Ukraine has escalated a long-range strike campaign targeting Russia's fuel, weapons and financial infrastructure, a strategy drawing criticism from the Trump administration. The escalation raises risks of retaliatory strikes on European critical infrastructure and strains transatlantic relations. European energy markets and defense assets are most sensitive."
+        "es": "Estonia cerrará su frontera terrestre con Rusia alegando un intento de sabotaje orquestado por Moscú, convirtiéndose en el primer miembro de la UE y la OTAN en tomar esta medida drástica. La decisión refleja la escalada de la guerra híbrida rusa en el flanco báltico de la OTAN y aumenta la presión sobre la alianza para endurecer su postura. Esta acción tiene implicaciones para la cohesión de la UE, las sanciones y la infraestructura fronteriza del norte de Europa.",
+        "en": "Estonia will close its land border with Russia citing a Moscow-orchestrated sabotage attempt, making it the first EU and NATO member to take this drastic step. The move reflects the escalation of Russian hybrid warfare on NATO's Baltic flank and increases pressure on the alliance to harden its posture. This action carries implications for EU cohesion, sanctions enforcement, and northern European border infrastructure."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "European natural gas (TTF)",
-          "direction": "up",
-          "magnitude": "high",
+          "asset": "EUR/USD",
+          "direction": "down",
+          "magnitude": "low",
           "note": {
-            "es": "Riesgo de disrupciones en infraestructura energética",
-            "en": "Risk of energy infrastructure disruption"
+            "es": "Tensión en flanco oriental de la OTAN presiona al euro",
+            "en": "NATO eastern flank tension puts mild pressure on euro"
           }
         },
         {
@@ -178,190 +178,217 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Escalada sostiene gasto en defensa europeo",
-            "en": "Escalation sustains European defense spending"
+            "es": "Escalada híbrida impulsa gasto en defensa europeo",
+            "en": "Hybrid escalation drives European defense spending expectations"
           }
         },
         {
-          "asset": "EUR/USD",
+          "asset": "Baltic sovereign bonds",
           "direction": "down",
-          "magnitude": "medium",
+          "magnitude": "low",
           "note": {
-            "es": "Riesgo geopolítico pesa sobre el euro",
-            "en": "Geopolitical risk weighs on the euro"
+            "es": "Mayor percepción de riesgo geopolítico en bonos bálticos",
+            "en": "Elevated geopolitical risk perception weighs on Baltic bonds"
           }
         }
       ],
-      "confidence": 85,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "published_at": "2026-11-28",
-      "time": "18h"
+      "confidence": 82,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261130-last-pedestrians-cross-as-estonia-prepares-to-close-border-with-russia",
+      "published_at": "2026-11-30",
+      "time": "2h"
     },
     {
       "id": 3,
       "tag": "ALERT",
       "region": "EU",
       "title": {
-        "es": "Un invierno duro en Europa podría elevar los precios energéticos 'aún más', advierte el director de la AIE",
-        "en": "Harsh winter in Europe could drive energy prices 'even higher', IEA agency boss warns"
+        "es": "En España, Pedro Sánchez, el eterno combatiente, se retira de la vida política",
+        "en": "In Spain, Pedro Sánchez retires from political life after electoral defeat"
       },
       "summary": {
-        "es": "El director de la Agencia Internacional de Energía, Fatih Birol, advierte que un invierno severo podría disparar aún más los precios energéticos en Europa, descartando un retorno al sistema energético previo a la guerra. Las declaraciones refuerzan la presión inflacionaria sobre la zona euro en un momento de tensión política y monetaria. El gas natural y la electricidad son los activos más expuestos.",
-        "en": "IEA Director Fatih Birol warns a harsh winter could push European energy prices even higher, ruling out a return to pre-war energy system norms. The statement reinforces inflationary pressure on the eurozone at a time of political and monetary tension. Natural gas and electricity are the most exposed assets."
+        "es": "Tras la derrota en las legislativas del 29 de noviembre, el primer ministro saliente Pedro Sánchez anunció su retirada de la dirección del PSOE y de la vida política. Los conservadores del Partido Popular y la extrema derecha quedan en posición de formar gobierno, lo que supone un giro significativo en la política europea. Este cambio afecta la posición de España en la UE, la política de defensa del bloque y el equilibrio político del Consejo Europeo.",
+        "en": "Following his party's defeat in the November 29 elections, outgoing Prime Minister Pedro Sánchez announced his withdrawal from the PSOE leadership and political life. The conservative Partido Popular and the far right are positioned to form a government, marking a significant rightward shift in European politics. This change affects Spain's stance in the EU, bloc defense policy, and the European Council's political balance."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "European natural gas (TTF)",
+          "asset": "Spanish IBEX 35",
           "direction": "up",
-          "magnitude": "high",
+          "magnitude": "medium",
           "note": {
-            "es": "Demanda invernal amplifica presión alcista sobre TTF",
-            "en": "Winter demand amplifies upward pressure on TTF"
+            "es": "Mercados anticipan políticas fiscales más ortodoxas",
+            "en": "Markets price in more orthodox fiscal policies ahead"
           }
         },
         {
-          "asset": "European equities",
-          "direction": "down",
+          "asset": "Spanish government bonds (Bonos)",
+          "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Costes energéticos elevados comprimen márgenes corporativos",
-            "en": "High energy costs compress corporate margins"
+            "es": "Expectativa de consolidación fiscal reduce spread soberano",
+            "en": "Fiscal consolidation expectations compress sovereign spread"
           }
         },
         {
           "asset": "EUR/USD",
-          "direction": "down",
-          "magnitude": "medium",
+          "direction": "mixed",
+          "magnitude": "low",
           "note": {
-            "es": "Inflación energética complica postura del BCE",
-            "en": "Energy inflation complicates ECB policy stance"
+            "es": "Cambio político en España reequilibra el Consejo Europeo",
+            "en": "Spain's political shift rebalances the European Council"
           }
         }
       ],
-      "confidence": 82,
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29",
-      "time": "6h"
+      "confidence": 80,
+      "source": "Le Monde",
+      "source_url": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-pedro-sanchez-l-eternel-combattant-se-retire-de-la-vie-politique_6816670_3210.html",
+      "published_at": "2026-11-30",
+      "time": "<1h"
     },
     {
       "id": 4,
       "tag": "ALERT",
-      "region": "EU",
+      "region": "AFRICA",
       "title": {
-        "es": "¿De qué sirve tener a españoles en el corazón del poder económico europeo?",
-        "en": "What use is having Spaniards at the heart of European economic power?"
+        "es": "Civiles supuestamente muertos en ola de ataques encubiertos de EAU y EE.UU. en Somalia",
+        "en": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia"
       },
       "summary": {
-        "es": "El próximo nombramiento de José Luis Escrivá Cos al frente del BCE se une al de Teresa Ribera en la Comisión Europea y Nadia Calviño en el Banco Europeo de Inversiones, concentrando influencia española en las instituciones económicas europeas clave. El artículo analiza si este alineamiento institucional se traduce en influencia política real o permanece simbólico. Para inversores, el liderazgo del BCE tiene implicaciones directas sobre la trayectoria de tipos en la zona euro.",
-        "en": "The upcoming appointment of José Luis Escrivá Cos as ECB head joins Teresa Ribera at the European Commission and Nadia Calviño at the European Investment Bank, concentrating Spanish influence across key EU economic institutions. The analysis questions whether this institutional alignment translates into real policy influence. For investors, ECB leadership has direct implications for eurozone rate trajectory."
+        "es": "Una investigación de The Guardian revela una campaña intensiva de drones no declarados coordinada entre EAU y EE.UU. desde una base aérea compartida en Somalia, con víctimas civiles. La operación encubierta pone de relieve la expansión de la presencia militar de los EAU en África oriental y los riesgos de responsabilidad para Washington. Las implicaciones se extienden a la estabilidad del Cuerno de África, las rutas marítimas del Mar Rojo y la política antiterrorista de EE.UU.",
+        "en": "A Guardian investigation reveals an intensive undeclared drone campaign coordinated between the UAE and the US from a shared airbase in Somalia, with civilian casualties. The covert operation highlights the expansion of UAE military presence in East Africa and accountability risks for Washington. Implications extend to Horn of Africa stability, Red Sea maritime routes, and US counterterrorism policy."
       },
-      "impact": "medium",
+      "impact": "high",
       "market_impact": [
         {
-          "asset": "EUR/USD",
-          "direction": "mixed",
-          "magnitude": "medium",
+          "asset": "Brent crude",
+          "direction": "up",
+          "magnitude": "low",
           "note": {
-            "es": "Liderazgo del BCE determina expectativas de tipos euro",
-            "en": "ECB leadership shapes eurozone rate expectations"
+            "es": "Inestabilidad en Cuerno de África afecta rutas del Mar Rojo",
+            "en": "Horn of Africa instability pressures Red Sea shipping routes"
           }
         },
         {
-          "asset": "European sovereign bonds",
-          "direction": "mixed",
+          "asset": "EM sovereign bonds (East Africa)",
+          "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Sesgo de nueva dirección impacta spreads periféricos",
-            "en": "New leadership bias impacts peripheral spreads"
+            "es": "Escalada de conflicto eleva primas de riesgo regionales",
+            "en": "Conflict escalation raises regional risk premiums"
+          }
+        },
+        {
+          "asset": "Defense sector ETFs (US)",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "Operaciones encubiertas sostienen demanda de contratistas",
+            "en": "Covert operations sustain defense contractor demand"
           }
         }
       ],
-      "confidence": 72,
-      "source": "El País",
-      "source_url": "https://elpais.com/economia/2026-11-29/de-que-sirve-tener-a-espanoles-en-el-corazon-del-poder-economico-europeo.html",
-      "published_at": "2026-11-29",
-      "time": "10h"
+      "confidence": 75,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "published_at": "2026-11-30",
+      "time": "13h"
     },
     {
       "id": 5,
       "tag": "WATCH",
-      "region": "LATAM",
+      "region": "MENA",
       "title": {
-        "es": "Tres mujeres que no se hablan tienen en sus manos el futuro de Venezuela",
-        "en": "Three women who don't speak to each other hold Venezuela's future in their hands"
+        "es": "¿Están las partes en guerra en Yemen más cerca de la paz mientras intercambian ataques?",
+        "en": "Are Yemen's warring parties any closer to peace as they trade attacks?"
       },
       "summary": {
-        "es": "El futuro político de Venezuela depende del alineamiento entre una negociadora, una líder opositora y una presidenta ilegítima, todas bajo la supervisión de Estados Unidos. La fragmentación del liderazgo en un país con vastas reservas de petróleo y bajo sanciones estadounidenses tiene implicaciones directas para los mercados de energía y la inversión en América Latina. Cualquier apertura o ruptura política podría afectar el suministro global de crudo y las relaciones diplomáticas regionales.",
-        "en": "Venezuela's political future hinges on the alignment between a negotiator, an opposition leader, and an illegitimate president, all under US supervision. Leadership fragmentation in a country with vast oil reserves under US sanctions has direct implications for energy markets and Latin American investment. Any political opening or breakdown could affect global crude supply and regional diplomatic relations."
+        "es": "A pesar de una propuesta de alto el fuego houtí con Arabia Saudí, los analistas no ven perspectivas reales de paz a corto plazo en Yemen. Los intercambios de ataques continúan en paralelo a las negociaciones, manteniendo la amenaza sobre la navegación en el Mar Rojo y el Golfo de Adén. La dinámica yemení sigue siendo un factor de riesgo clave para los precios energéticos y la estabilidad regional del Golfo.",
+        "en": "Despite a Houthi ceasefire proposal with Saudi Arabia, analysts see no realistic near-term peace prospects in Yemen. Attacks continue in parallel with negotiations, sustaining threats to Red Sea and Gulf of Aden shipping. Yemen's dynamic remains a key risk factor for energy prices and Gulf regional stability."
       },
       "impact": "medium",
       "market_impact": [
         {
           "asset": "Brent crude",
-          "direction": "mixed",
+          "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Incertidumbre venezolana mantiene prima de riesgo en crudo",
-            "en": "Venezuelan uncertainty maintains crude risk premium"
+            "es": "Tensión persistente en Golfo de Adén soporta precio del crudo",
+            "en": "Persistent Gulf of Aden tension underpins crude prices"
           }
         },
         {
-          "asset": "EM currencies (COP, BRL)",
+          "asset": "Shipping/freight rates (Suez corridor)",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Amenaza continua obliga a desvíos y encarece el flete",
+            "en": "Continued threat forces diversions, raising freight costs"
+          }
+        },
+        {
+          "asset": "Saudi Arabian equities (Tadawul)",
           "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Inestabilidad venezolana genera spillovers regionales",
-            "en": "Venezuelan instability generates regional spillovers"
+            "es": "Incertidumbre de tregua genera volatilidad en bolsa saudí",
+            "en": "Truce uncertainty generates volatility in Saudi equities"
           }
         }
       ],
-      "confidence": 70,
-      "source": "El País",
-      "source_url": "https://elpais.com/america/2026-11-29/tres-mujeres-que-no-se-hablan-tienen-en-sus-manos-el-futuro-de-venezuela.html",
-      "published_at": "2026-11-29",
-      "time": "10h"
+      "confidence": 72,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
+      "published_at": "2026-11-30",
+      "time": "2h"
     },
     {
       "id": 6,
       "tag": "WATCH",
-      "region": "APAC",
+      "region": "EURASIA",
       "title": {
-        "es": "Decenas de muertos en ataques militares de Myanmar contra una boda y una escuela",
-        "en": "Dozens killed in Myanmar military strikes on wedding venue and school"
+        "es": "El rival encarcelado de Erdogan obtiene título universitario de Bélgica para poder presentarse a la presidencia",
+        "en": "Erdogan's jailed rival gets degree from Belgium to run for president"
       },
       "summary": {
-        "es": "Las fuerzas aéreas de la junta militar de Myanmar han matado a decenas de civiles en ataques sobre una boda y una escuela en los últimos días, agudizando la crisis humanitaria en el país. La persistencia del conflicto interno en Myanmar mantiene presionadas las cadenas de suministro regionales y complica la estabilidad en el Sudeste Asiático. Las implicaciones para las inversiones en la región ASEAN y la presión diplomática sobre China como actor clave merecen seguimiento.",
-        "en": "Myanmar's military junta has killed dozens of civilians in airstrikes on a wedding venue and a school over recent days, deepening the country's humanitarian crisis. Persistent internal conflict keeps pressure on regional supply chains and complicates stability across Southeast Asia. Implications for ASEAN investment and diplomatic pressure on China as a key actor warrant monitoring."
+        "es": "El alcalde de Estambul Ekrem İmamoğlu ha obtenido un título universitario de Bélgica mientras permanece en prisión, superando un requisito legal para presentarse a la presidencia de Turquía frente a Erdogan. Este desarrollo podría reactivar la polarización política interna turca y generar presión sobre el gobierno ante las próximas elecciones. Los mercados turcos son sensibles a la incertidumbre política dado el frágil equilibrio macroeconómico del país.",
+        "en": "Istanbul Mayor Ekrem İmamoğlu has obtained a university degree from Belgium while in prison, clearing a legal hurdle to challenge Erdogan in Turkey's presidential race. This development could reignite domestic political polarization and pressure on the government ahead of elections. Turkish markets are sensitive to political uncertainty given the country's fragile macroeconomic balance."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "ASEAN equities",
+          "asset": "Turkish Lira (TRY/USD)",
           "direction": "down",
-          "magnitude": "low",
+          "magnitude": "medium",
           "note": {
-            "es": "Inestabilidad Myanmar genera ruido en mercados ASEAN",
-            "en": "Myanmar instability creates noise in ASEAN markets"
+            "es": "Incertidumbre política presiona a la lira turca",
+            "en": "Political uncertainty pressures the Turkish lira"
           }
         },
         {
-          "asset": "EM currencies (THB, SGD)",
+          "asset": "Turkish sovereign bonds",
           "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo político eleva las primas de riesgo soberano turco",
+            "en": "Political risk elevates Turkish sovereign risk premiums"
+          }
+        },
+        {
+          "asset": "BIST 100 (Turkish equities)",
+          "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Riesgo regional limita apetito por activos del Sudeste Asiático",
-            "en": "Regional risk limits appetite for Southeast Asian assets"
+            "es": "Volatilidad política genera movimientos erráticos en bolsa",
+            "en": "Political volatility drives erratic equity market moves"
           }
         }
       ],
-      "confidence": 65,
-      "source": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28",
-      "time": "22h"
+      "confidence": 73,
+      "source": "Deutsche Welle",
+      "source_url": "https://www.dw.com/en/erdogan-s-jailed-rival-gets-degree-from-belgium-to-run-for-president/a-80097505?maca=en-rss-en-all-1573-rdf",
+      "published_at": "2026-11-30",
+      "time": "4h"
     }
   ],
   "market_updated_at": "2026-11-30T17:31:32.683Z"
