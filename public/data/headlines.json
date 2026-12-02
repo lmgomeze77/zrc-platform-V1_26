@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:13:30.847Z",
+  "generated_at": "2026-12-02T01:03:12.219Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -96,24 +96,81 @@
     {
       "id": 1,
       "tag": "CRITICAL",
-      "region": "APAC",
+      "region": "US",
       "title": {
-        "es": "Xi Jinping invita a Kim Jong-un a China para visita de Estado",
-        "en": "Xi Jinping invites Kim Jong-un to China for state visit"
+        "es": "Warren Buffett, el 'Oráculo de Omaha', muere a los 96 años",
+        "en": "Warren Buffett, Oracle of Omaha, dies at age 96"
       },
       "summary": {
-        "es": "Kim Jong-un viajará a China en visita de Estado a invitación de Xi Jinping, posiblemente partiendo el lunes, en medio de especulaciones sobre un posible encuentro Kim-Trump. Es la segunda visita de Kim a China en pocos meses, señalando una aceleración en la coordinación estratégica Beijing-Pyongyang. Este movimiento tiene implicaciones directas para las negociaciones nucleares, la política exterior de Trump y el equilibrio de poder en el noreste asiático.",
-        "en": "Kim Jong-un will travel to China on a state visit at Xi Jinping's invitation, possibly departing Monday, amid renewed speculation about a Kim-Trump meeting. This marks Kim's second China visit in recent months, signaling an acceleration in Beijing-Pyongyang strategic coordination. The development has direct implications for nuclear negotiations, Trump's foreign policy agenda, and the northeast Asian power balance."
+        "es": "Warren Buffett, uno de los inversores más influyentes de la historia y presidente de Berkshire Hathaway, falleció a los 96 años. Su muerte generará una transición de liderazgo en Berkshire y potencial recomposición de su cartera de ~$300.000 millones, con implicaciones directas para acciones como Apple, Bank of America y Coca-Cola. El mercado anticipa presión vendedora en las principales posiciones de Berkshire y volatilidad en el índice S&P 500 en la apertura.",
+        "en": "Warren Buffett, one of history's most influential investors and chairman of Berkshire Hathaway, has died at age 96. His death triggers a leadership transition at Berkshire and potential unwinding of its ~$300 billion equity portfolio, with direct implications for holdings such as Apple, Bank of America, and Coca-Cola. Markets anticipate selling pressure on Berkshire's major positions and S&P 500 volatility at open."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "South Korean Won (KRW/USD)",
+          "asset": "Berkshire Hathaway (BRK.B)",
+          "direction": "down",
+          "magnitude": "high",
+          "note": {
+            "es": "Incertidumbre de sucesión presiona acción a la baja",
+            "en": "Succession uncertainty pressures shares lower"
+          }
+        },
+        {
+          "asset": "Apple (AAPL)",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Mayor coordinación sino-norcoreana eleva tensión en península",
-            "en": "Closer China-DPRK axis raises peninsula tension risk"
+            "es": "Mayor posición de Berkshire, riesgo de liquidación",
+            "en": "Largest Berkshire holding, liquidation risk"
+          }
+        },
+        {
+          "asset": "S&P 500",
+          "direction": "mixed",
+          "magnitude": "medium",
+          "note": {
+            "es": "Efecto contagio en blue chips del portafolio Berkshire",
+            "en": "Contagion effect across Berkshire blue-chip holdings"
+          }
+        },
+        {
+          "asset": "US Financials (XLF)",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Bank of America y Wells Fargo en riesgo de venta masiva",
+            "en": "Bank of America and Wells Fargo face potential block selling"
+          }
+        }
+      ],
+      "confidence": 92,
+      "source": "Deutsche Welle",
+      "source_url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+      "published_at": "2026-12-02",
+      "time": "<1h"
+    },
+    {
+      "id": 2,
+      "tag": "CRITICAL",
+      "region": "EURASIA",
+      "title": {
+        "es": "Rusia ataca puente clave en Ucrania en un importante ataque diurno",
+        "en": "Russia strikes key Ukrainian bridge in major daytime attack"
+      },
+      "summary": {
+        "es": "Rusia lanzó una ola masiva de misiles balísticos y de crucero sobre Ucrania, matando al menos cinco personas en Kyiv, hiriendo a más de 50 y destruyendo un puente estratégico sobre el río Dniéper. El ataque a infraestructura crítica de transporte escala la presión sobre las cadenas de suministro militares y civiles ucranianas, justo cuando los debates sobre alto el fuego ganan tracción en Occidente. La residencia del embajador británico también resultó dañada, elevando las tensiones diplomáticas con el Reino Unido.",
+        "en": "Russia launched a massive wave of ballistic and cruise missiles on Ukraine, killing at least five in Kyiv, wounding over 50, and destroying a strategic bridge over the Dnieper River. The strike on critical transport infrastructure escalates pressure on Ukrainian military and civilian supply chains at a moment when ceasefire debates are gaining traction in the West. The UK ambassador's Kyiv residence was also damaged, raising diplomatic tensions with London."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "Brent crude",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Escalada bélica sostiene prima de riesgo energético",
+            "en": "Escalation sustains energy risk premium"
           }
         },
         {
@@ -121,65 +178,65 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Búsqueda de refugio ante escalada geopolítica en Asia",
-            "en": "Safe-haven demand on Northeast Asia geopolitical escalation"
+            "es": "Demanda de refugio aumenta ante escalada",
+            "en": "Safe-haven demand rises on escalation"
           }
         },
         {
-          "asset": "Japanese Yen (JPY/USD)",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "El yen se aprecia como refugio ante tensión regional",
-            "en": "Yen gains as regional safe-haven on DPRK risk"
-          }
-        },
-        {
-          "asset": "KOSPI (South Korean equities)",
+          "asset": "European equities",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Riesgo geopolítico pesa sobre renta variable surcoreana",
-            "en": "Geopolitical risk weighs on South Korean equities"
+            "es": "Riesgo geopolítico pesa sobre mercados europeos",
+            "en": "Geopolitical risk weighs on European markets"
           }
-        }
-      ],
-      "confidence": 85,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-      "published_at": "2026-11-30",
-      "time": "3h"
-    },
-    {
-      "id": 2,
-      "tag": "CRITICAL",
-      "region": "EU",
-      "title": {
-        "es": "Últimos peatones cruzan mientras Estonia se prepara para cerrar la frontera con Rusia",
-        "en": "Last pedestrians cross as Estonia prepares to close border with Russia"
-      },
-      "summary": {
-        "es": "Estonia cerrará su frontera terrestre con Rusia alegando un intento de sabotaje orquestado por Moscú, convirtiéndose en el primer miembro de la UE y la OTAN en tomar esta medida drástica. La decisión refleja la escalada de la guerra híbrida rusa en el flanco báltico de la OTAN y aumenta la presión sobre la alianza para endurecer su postura. Esta acción tiene implicaciones para la cohesión de la UE, las sanciones y la infraestructura fronteriza del norte de Europa.",
-        "en": "Estonia will close its land border with Russia citing a Moscow-orchestrated sabotage attempt, making it the first EU and NATO member to take this drastic step. The move reflects the escalation of Russian hybrid warfare on NATO's Baltic flank and increases pressure on the alliance to harden its posture. This action carries implications for EU cohesion, sanctions enforcement, and northern European border infrastructure."
-      },
-      "impact": "high",
-      "market_impact": [
+        },
         {
           "asset": "EUR/USD",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Tensión en flanco oriental de la OTAN presiona al euro",
-            "en": "NATO eastern flank tension puts mild pressure on euro"
+            "es": "Tensión en el flanco oriental debilita al euro",
+            "en": "Eastern flank tension weakens the euro"
           }
-        },
+        }
+      ],
+      "confidence": 90,
+      "source": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01",
+      "time": "9h"
+    },
+    {
+      "id": 3,
+      "tag": "ALERT",
+      "region": "EU",
+      "title": {
+        "es": "El nuevo telón de acero: Estonia cierra por primera vez en 35 años sus cinco cruces fronterizos con Rusia",
+        "en": "The new Iron Curtain: Estonia closes its five border crossings with Russia for the first time in 35 years"
+      },
+      "summary": {
+        "es": "Estonia ha cerrado todos sus cruces fronterizos con Rusia por primera vez desde 1991, reforzando la frontera con concertinas, dientes de dragón y bloques de hormigón. Esta medida marca una ruptura histórica en la frontera de la OTAN con Rusia y señala una intensificación de la postura defensiva del Báltico. Tiene implicaciones directas para el gasto en defensa europeo y para la prima de riesgo de los activos de los países bálticos.",
+        "en": "Estonia has closed all its border crossings with Russia for the first time since 1991, hardening the frontier with razor wire, dragon's teeth, and concrete barriers. This marks a historic rupture on NATO's border with Russia and signals an intensification of the Baltic defensive posture. It carries direct implications for European defense spending and risk premiums on Baltic-linked assets."
+      },
+      "impact": "high",
+      "market_impact": [
         {
-          "asset": "European defense equities",
+          "asset": "European Defense equities (NATO suppliers)",
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Escalada híbrida impulsa gasto en defensa europeo",
-            "en": "Hybrid escalation drives European defense spending expectations"
+            "es": "Mayor demanda de infraestructura defensiva en la OTAN",
+            "en": "Rising NATO defensive infrastructure demand"
+          }
+        },
+        {
+          "asset": "EUR/USD",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Tensión fronteriza en la eurozona pesa sobre el euro",
+            "en": "Eurozone border tension weighs on the euro"
           }
         },
         {
@@ -187,208 +244,169 @@
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Mayor percepción de riesgo geopolítico en bonos bálticos",
-            "en": "Elevated geopolitical risk perception weighs on Baltic bonds"
+            "es": "Prima de riesgo báltica sube ante cierre fronterizo",
+            "en": "Baltic risk premium rises on border closure"
           }
         }
       ],
       "confidence": 82,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261130-last-pedestrians-cross-as-estonia-prepares-to-close-border-with-russia",
-      "published_at": "2026-11-30",
-      "time": "2h"
-    },
-    {
-      "id": 3,
-      "tag": "ALERT",
-      "region": "EU",
-      "title": {
-        "es": "En España, Pedro Sánchez, el eterno combatiente, se retira de la vida política",
-        "en": "In Spain, Pedro Sánchez retires from political life after electoral defeat"
-      },
-      "summary": {
-        "es": "Tras la derrota en las legislativas del 29 de noviembre, el primer ministro saliente Pedro Sánchez anunció su retirada de la dirección del PSOE y de la vida política. Los conservadores del Partido Popular y la extrema derecha quedan en posición de formar gobierno, lo que supone un giro significativo en la política europea. Este cambio afecta la posición de España en la UE, la política de defensa del bloque y el equilibrio político del Consejo Europeo.",
-        "en": "Following his party's defeat in the November 29 elections, outgoing Prime Minister Pedro Sánchez announced his withdrawal from the PSOE leadership and political life. The conservative Partido Popular and the far right are positioned to form a government, marking a significant rightward shift in European politics. This change affects Spain's stance in the EU, bloc defense policy, and the European Council's political balance."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "Spanish IBEX 35",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Mercados anticipan políticas fiscales más ortodoxas",
-            "en": "Markets price in more orthodox fiscal policies ahead"
-          }
-        },
-        {
-          "asset": "Spanish government bonds (Bonos)",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Expectativa de consolidación fiscal reduce spread soberano",
-            "en": "Fiscal consolidation expectations compress sovereign spread"
-          }
-        },
-        {
-          "asset": "EUR/USD",
-          "direction": "mixed",
-          "magnitude": "low",
-          "note": {
-            "es": "Cambio político en España reequilibra el Consejo Europeo",
-            "en": "Spain's political shift rebalances the European Council"
-          }
-        }
-      ],
-      "confidence": 80,
-      "source": "Le Monde",
-      "source_url": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-pedro-sanchez-l-eternel-combattant-se-retire-de-la-vie-politique_6816670_3210.html",
-      "published_at": "2026-11-30",
-      "time": "<1h"
+      "source": "El País",
+      "source_url": "https://elpais.com/internacional/2026-12-01/el-nuevo-telon-de-acero-en-europa-concertinas-dientes-de-dragon-y-bloques-de-hormigon-blindan-la-frontera-de-estonia-con-rusia.html",
+      "published_at": "2026-12-01",
+      "time": "7h"
     },
     {
       "id": 4,
       "tag": "ALERT",
-      "region": "AFRICA",
+      "region": "APAC",
       "title": {
-        "es": "Civiles supuestamente muertos en ola de ataques encubiertos de EAU y EE.UU. en Somalia",
-        "en": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia"
+        "es": "EE.UU. emite una advertencia excepcional sobre los riesgos de hacer negocios en China",
+        "en": "US issues rare warning over risks of doing business in China"
       },
       "summary": {
-        "es": "Una investigación de The Guardian revela una campaña intensiva de drones no declarados coordinada entre EAU y EE.UU. desde una base aérea compartida en Somalia, con víctimas civiles. La operación encubierta pone de relieve la expansión de la presencia militar de los EAU en África oriental y los riesgos de responsabilidad para Washington. Las implicaciones se extienden a la estabilidad del Cuerno de África, las rutas marítimas del Mar Rojo y la política antiterrorista de EE.UU.",
-        "en": "A Guardian investigation reveals an intensive undeclared drone campaign coordinated between the UAE and the US from a shared airbase in Somalia, with civilian casualties. The covert operation highlights the expansion of UAE military presence in East Africa and accountability risks for Washington. Implications extend to Horn of Africa stability, Red Sea maritime routes, and US counterterrorism policy."
+        "es": "El gobierno de EE.UU. emitió una advertencia formal e inusual sobre los riesgos para las empresas que operan en China, a pesar de los mensajes del presidente Trump sobre sus estrechos vínculos con Xi Jinping. La medida señala una fractura entre la retórica diplomática y la postura de seguridad económica real, y podría presagiar nuevas restricciones al acceso de empresas chinas a mercados y tecnología estadounidenses. Los inversores deberán monitorear el impacto en cadenas de suministro y en empresas con alta exposición a China.",
+        "en": "The US government issued a rare formal warning about risks for companies operating in China, despite President Trump's messaging about his close ties with Xi Jinping. The move signals a fracture between diplomatic rhetoric and actual economic security posture, and could presage further restrictions on Chinese firms' access to US markets and technology. Investors should monitor supply chain impacts and companies with high China exposure."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "US-listed China ADRs",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Advertencia eleva riesgo de desliste o restricciones",
+            "en": "Warning raises delisting or restriction risk"
+          }
+        },
+        {
+          "asset": "Semiconductor equities (SOX)",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Mayor riesgo de control de exportaciones a China",
+            "en": "Heightened export control risk to China"
+          }
+        },
+        {
+          "asset": "USD/CNH",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "Presión sobre el yuan ante escalada de tensiones",
+            "en": "Yuan under pressure amid rising tensions"
+          }
+        },
+        {
+          "asset": "S&P 500 (US multinationals)",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Empresas con alta exposición china penalizadas",
+            "en": "High China-exposure multinationals repriced lower"
+          }
+        }
+      ],
+      "confidence": 85,
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01",
+      "time": "23h"
+    },
+    {
+      "id": 5,
+      "tag": "ALERT",
+      "region": "MENA",
+      "title": {
+        "es": "Ataque Houthi en Arabia Saudita mata presuntamente a 60 soldados yemeníes",
+        "en": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers"
+      },
+      "summary": {
+        "es": "Un ataque nocturno con misiles Houthi cruzó la frontera saudita y mató presuntamente a 60 soldados yemeníes e hirió a otros 150, en lo que sería el golpe más grave al gobierno yemení en años. El ataque escala las hostilidades en el flanco sur de Arabia Saudita y pone en riesgo la infraestructura energética de la región, con implicaciones para los precios del petróleo y la estabilidad del reino. El deterioro de la seguridad puede también complicar las conversaciones de paz en curso.",
+        "en": "An overnight Houthi missile strike crossed the Saudi border and reportedly killed 60 Yemeni government soldiers and wounded 150, potentially the most severe blow to Yemen's government forces in years. The attack escalates hostilities on Saudi Arabia's southern flank and raises risk to regional energy infrastructure, with implications for oil prices and kingdom stability. Deteriorating security may also complicate ongoing peace negotiations."
       },
       "impact": "high",
       "market_impact": [
         {
           "asset": "Brent crude",
           "direction": "up",
-          "magnitude": "low",
+          "magnitude": "medium",
           "note": {
-            "es": "Inestabilidad en Cuerno de África afecta rutas del Mar Rojo",
-            "en": "Horn of Africa instability pressures Red Sea shipping routes"
+            "es": "Escalada en el Mar Rojo/flanco saudita eleva prima de riesgo",
+            "en": "Red Sea/Saudi flank escalation lifts risk premium"
           }
         },
         {
-          "asset": "EM sovereign bonds (East Africa)",
+          "asset": "Saudi Aramco",
           "direction": "down",
-          "magnitude": "medium",
+          "magnitude": "low",
           "note": {
-            "es": "Escalada de conflicto eleva primas de riesgo regionales",
-            "en": "Conflict escalation raises regional risk premiums"
+            "es": "Riesgo de ataque a infraestructura energética saudita",
+            "en": "Risk of attack on Saudi energy infrastructure"
           }
         },
         {
-          "asset": "Defense sector ETFs (US)",
+          "asset": "Gold",
           "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Operaciones encubiertas sostienen demanda de contratistas",
-            "en": "Covert operations sustain defense contractor demand"
+            "es": "Escalada regional MENA refuerza demanda de refugio",
+            "en": "MENA regional escalation boosts safe-haven demand"
           }
         }
       ],
-      "confidence": 75,
+      "confidence": 78,
       "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-      "published_at": "2026-11-30",
-      "time": "13h"
-    },
-    {
-      "id": 5,
-      "tag": "WATCH",
-      "region": "MENA",
-      "title": {
-        "es": "¿Están las partes en guerra en Yemen más cerca de la paz mientras intercambian ataques?",
-        "en": "Are Yemen's warring parties any closer to peace as they trade attacks?"
-      },
-      "summary": {
-        "es": "A pesar de una propuesta de alto el fuego houtí con Arabia Saudí, los analistas no ven perspectivas reales de paz a corto plazo en Yemen. Los intercambios de ataques continúan en paralelo a las negociaciones, manteniendo la amenaza sobre la navegación en el Mar Rojo y el Golfo de Adén. La dinámica yemení sigue siendo un factor de riesgo clave para los precios energéticos y la estabilidad regional del Golfo.",
-        "en": "Despite a Houthi ceasefire proposal with Saudi Arabia, analysts see no realistic near-term peace prospects in Yemen. Attacks continue in parallel with negotiations, sustaining threats to Red Sea and Gulf of Aden shipping. Yemen's dynamic remains a key risk factor for energy prices and Gulf regional stability."
-      },
-      "impact": "medium",
-      "market_impact": [
-        {
-          "asset": "Brent crude",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Tensión persistente en Golfo de Adén soporta precio del crudo",
-            "en": "Persistent Gulf of Aden tension underpins crude prices"
-          }
-        },
-        {
-          "asset": "Shipping/freight rates (Suez corridor)",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Amenaza continua obliga a desvíos y encarece el flete",
-            "en": "Continued threat forces diversions, raising freight costs"
-          }
-        },
-        {
-          "asset": "Saudi Arabian equities (Tadawul)",
-          "direction": "mixed",
-          "magnitude": "low",
-          "note": {
-            "es": "Incertidumbre de tregua genera volatilidad en bolsa saudí",
-            "en": "Truce uncertainty generates volatility in Saudi equities"
-          }
-        }
-      ],
-      "confidence": 72,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
-      "published_at": "2026-11-30",
-      "time": "2h"
+      "source_url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
+      "published_at": "2026-12-01",
+      "time": "12h"
     },
     {
       "id": 6,
       "tag": "WATCH",
-      "region": "EURASIA",
+      "region": "LATAM",
       "title": {
-        "es": "El rival encarcelado de Erdogan obtiene título universitario de Bélgica para poder presentarse a la presidencia",
-        "en": "Erdogan's jailed rival gets degree from Belgium to run for president"
+        "es": "El presidente interino de Venezuela anuncia indultos para manifestantes encarcelados",
+        "en": "Venezuela's interim president announces pardons for jailed protesters"
       },
       "summary": {
-        "es": "El alcalde de Estambul Ekrem İmamoğlu ha obtenido un título universitario de Bélgica mientras permanece en prisión, superando un requisito legal para presentarse a la presidencia de Turquía frente a Erdogan. Este desarrollo podría reactivar la polarización política interna turca y generar presión sobre el gobierno ante las próximas elecciones. Los mercados turcos son sensibles a la incertidumbre política dado el frágil equilibrio macroeconómico del país.",
-        "en": "Istanbul Mayor Ekrem İmamoğlu has obtained a university degree from Belgium while in prison, clearing a legal hurdle to challenge Erdogan in Turkey's presidential race. This development could reignite domestic political polarization and pressure on the government ahead of elections. Turkish markets are sensitive to political uncertainty given the country's fragile macroeconomic balance."
+        "es": "Delcy Rodríguez, presidenta interina de Venezuela, anunció indultos para un número no especificado de presos políticos, invocando la 'coexistencia democrática'. El movimiento podría ser una señal de apertura táctica ante presiones internacionales o un intento de estabilización interna tras las disputadas elecciones de 2024. Los inversores en deuda soberana venezolana y en activos de empresas con exposición energética en el país deberán monitorear si este gesto precede a conversaciones de normalización con EE.UU.",
+        "en": "Venezuelan interim president Delcy Rodríguez announced pardons for an unspecified number of jailed protesters, invoking 'democratic coexistence.' The move may signal a tactical opening amid international pressure or an attempt at internal stabilization following the disputed 2024 elections. Investors in Venezuelan sovereign debt and energy-exposed companies should monitor whether this gesture precedes normalization talks with the US."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "Turkish Lira (TRY/USD)",
-          "direction": "down",
-          "magnitude": "medium",
+          "asset": "Venezuelan sovereign bonds (PDVSA)",
+          "direction": "up",
+          "magnitude": "low",
           "note": {
-            "es": "Incertidumbre política presiona a la lira turca",
-            "en": "Political uncertainty pressures the Turkish lira"
+            "es": "Señal política positiva puede reducir descuento de deuda",
+            "en": "Positive political signal may reduce debt discount"
           }
         },
         {
-          "asset": "Turkish sovereign bonds",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo político eleva las primas de riesgo soberano turco",
-            "en": "Political risk elevates Turkish sovereign risk premiums"
-          }
-        },
-        {
-          "asset": "BIST 100 (Turkish equities)",
+          "asset": "EM currencies (Latin America)",
           "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Volatilidad política genera movimientos erráticos en bolsa",
-            "en": "Political volatility drives erratic equity market moves"
+            "es": "Estabilización venezolana moderadamente positiva para EM LATAM",
+            "en": "Venezuelan stabilization modestly positive for EM LATAM"
+          }
+        },
+        {
+          "asset": "Brent crude",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Apertura venezolana podría aumentar oferta a largo plazo",
+            "en": "Venezuelan opening could increase long-term oil supply"
           }
         }
       ],
-      "confidence": 73,
-      "source": "Deutsche Welle",
-      "source_url": "https://www.dw.com/en/erdogan-s-jailed-rival-gets-degree-from-belgium-to-run-for-president/a-80097505?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2026-11-30",
-      "time": "4h"
+      "confidence": 68,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters?traffic_source=rss",
+      "published_at": "2026-12-02",
+      "time": "<1h"
     }
   ],
   "market_updated_at": "2026-12-01T07:57:50.968Z"
