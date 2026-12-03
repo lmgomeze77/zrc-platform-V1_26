@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:03:12.219Z",
+  "generated_at": "2026-12-03T06:08:10.920Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -96,317 +96,272 @@
     {
       "id": 1,
       "tag": "CRITICAL",
-      "region": "US",
+      "region": "MENA",
       "title": {
-        "es": "Warren Buffett, el 'Oráculo de Omaha', muere a los 96 años",
-        "en": "Warren Buffett, Oracle of Omaha, dies at age 96"
+        "es": "Líderes de Irán juran romper el bloqueo naval de EE.UU. mientras el gobierno se prepara para protestas",
+        "en": "Iran's leaders vow to break US naval blockade as government braces for protests"
       },
       "summary": {
-        "es": "Warren Buffett, uno de los inversores más influyentes de la historia y presidente de Berkshire Hathaway, falleció a los 96 años. Su muerte generará una transición de liderazgo en Berkshire y potencial recomposición de su cartera de ~$300.000 millones, con implicaciones directas para acciones como Apple, Bank of America y Coca-Cola. El mercado anticipa presión vendedora en las principales posiciones de Berkshire y volatilidad en el índice S&P 500 en la apertura.",
-        "en": "Warren Buffett, one of history's most influential investors and chairman of Berkshire Hathaway, has died at age 96. His death triggers a leadership transition at Berkshire and potential unwinding of its ~$300 billion equity portfolio, with direct implications for holdings such as Apple, Bank of America, and Coca-Cola. Markets anticipate selling pressure on Berkshire's major positions and S&P 500 volatility at open."
+        "es": "Los líderes iraníes han prometido romper el bloqueo naval estadounidense en el estrecho de Ormuz, en medio de un punto muerto que mantiene en vilo a los mercados energéticos globales. El gobierno también enfrenta la amenaza de protestas internas en el aniversario del levantamiento de 2026, lo que añade presión política al régimen. Una escalada en Ormuz tendría consecuencias inmediatas y severas sobre los precios del crudo y el transporte marítimo.",
+        "en": "Iranian leaders have pledged to break the US naval blockade at the Strait of Hormuz amid an ongoing stalemate with significant global energy market implications. The regime also faces domestic unrest risk around the anniversary of the 2026 uprising, adding internal political pressure. Any escalation at Hormuz would have immediate and severe consequences for crude prices and global shipping."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "Berkshire Hathaway (BRK.B)",
-          "direction": "down",
+          "asset": "Brent crude",
+          "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Incertidumbre de sucesión presiona acción a la baja",
-            "en": "Succession uncertainty pressures shares lower"
+            "es": "Riesgo de cierre del estrecho de Ormuz eleva prima geopolítica",
+            "en": "Hormuz closure risk drives sharp geopolitical premium"
           }
         },
         {
-          "asset": "Apple (AAPL)",
+          "asset": "Gold",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Refugio seguro ante escalada en MENA",
+            "en": "Safe-haven demand rises on MENA escalation risk"
+          }
+        },
+        {
+          "asset": "EM currencies",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Mayor posición de Berkshire, riesgo de liquidación",
-            "en": "Largest Berkshire holding, liquidation risk"
+            "es": "Importadores de energía EM presionados por alza del petróleo",
+            "en": "Energy-importing EM currencies pressured by oil spike"
           }
         },
         {
-          "asset": "S&P 500",
-          "direction": "mixed",
-          "magnitude": "medium",
+          "asset": "Shipping/tanker equities",
+          "direction": "up",
+          "magnitude": "high",
           "note": {
-            "es": "Efecto contagio en blue chips del portafolio Berkshire",
-            "en": "Contagion effect across Berkshire blue-chip holdings"
-          }
-        },
-        {
-          "asset": "US Financials (XLF)",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Bank of America y Wells Fargo en riesgo de venta masiva",
-            "en": "Bank of America and Wells Fargo face potential block selling"
+            "es": "Riesgo de ruta alterna impulsa tarifas de fletes",
+            "en": "Rerouting risk drives tanker freight rate surge"
           }
         }
       ],
-      "confidence": 92,
-      "source": "Deutsche Welle",
-      "source_url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+      "confidence": 90,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
       "published_at": "2026-12-02",
-      "time": "<1h"
+      "time": "13h"
     },
     {
       "id": 2,
       "tag": "CRITICAL",
       "region": "EURASIA",
       "title": {
-        "es": "Rusia ataca puente clave en Ucrania en un importante ataque diurno",
-        "en": "Russia strikes key Ukrainian bridge in major daytime attack"
+        "es": "Ataques rusos matan al menos a dos docenas en Ucrania y dañan la embajada alemana en Kiev",
+        "en": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv"
       },
       "summary": {
-        "es": "Rusia lanzó una ola masiva de misiles balísticos y de crucero sobre Ucrania, matando al menos cinco personas en Kyiv, hiriendo a más de 50 y destruyendo un puente estratégico sobre el río Dniéper. El ataque a infraestructura crítica de transporte escala la presión sobre las cadenas de suministro militares y civiles ucranianas, justo cuando los debates sobre alto el fuego ganan tracción en Occidente. La residencia del embajador británico también resultó dañada, elevando las tensiones diplomáticas con el Reino Unido.",
-        "en": "Russia launched a massive wave of ballistic and cruise missiles on Ukraine, killing at least five in Kyiv, wounding over 50, and destroying a strategic bridge over the Dnieper River. The strike on critical transport infrastructure escalates pressure on Ukrainian military and civilian supply chains at a moment when ceasefire debates are gaining traction in the West. The UK ambassador's Kyiv residence was also damaged, raising diplomatic tensions with London."
+        "es": "Ataques rusos con drones y misiles mataron al menos a 24 personas en toda Ucrania, causaron un incendio cerca de la ópera de Kiev y dañaron la embajada de Alemania. El daño a instalaciones diplomáticas alemanas añade una dimensión política significativa en el momento en que la OTAN debate la intercepción de misiles. Esta escalada ocurre en paralelo a las divisiones internas en la alianza sobre el rol de EE.UU., con implicaciones directas para los mercados europeos.",
+        "en": "Russian drone and missile attacks killed at least 24 people across Ukraine, sparked a fire near Kyiv's opera house, and damaged the German embassy. The strike on German diplomatic premises adds significant political weight precisely as NATO debates missile interceptions over Ukraine. This escalation coincides with internal alliance divisions over the US role, with direct implications for European markets."
       },
       "impact": "high",
       "market_impact": [
-        {
-          "asset": "Brent crude",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Escalada bélica sostiene prima de riesgo energético",
-            "en": "Escalation sustains energy risk premium"
-          }
-        },
-        {
-          "asset": "Gold",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Demanda de refugio aumenta ante escalada",
-            "en": "Safe-haven demand rises on escalation"
-          }
-        },
         {
           "asset": "European equities",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Riesgo geopolítico pesa sobre mercados europeos",
-            "en": "Geopolitical risk weighs on European markets"
+            "es": "Escalada bélica aumenta prima de riesgo en Europa",
+            "en": "War escalation raises European risk premium"
           }
         },
         {
           "asset": "EUR/USD",
           "direction": "down",
-          "magnitude": "low",
+          "magnitude": "medium",
           "note": {
-            "es": "Tensión en el flanco oriental debilita al euro",
-            "en": "Eastern flank tension weakens the euro"
+            "es": "Tensión geopolítica debilita el euro frente al dólar",
+            "en": "Geopolitical tension weakens euro versus dollar"
+          }
+        },
+        {
+          "asset": "Natural gas (TTF)",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo de suministro energético europeo se amplía",
+            "en": "European energy supply risk widens on escalation"
           }
         }
       ],
-      "confidence": 90,
-      "source": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-01",
-      "time": "9h"
+      "confidence": 87,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
+      "published_at": "2026-12-02",
+      "time": "13h"
     },
     {
       "id": 3,
       "tag": "ALERT",
-      "region": "EU",
+      "region": "US",
       "title": {
-        "es": "El nuevo telón de acero: Estonia cierra por primera vez en 35 años sus cinco cruces fronterizos con Rusia",
-        "en": "The new Iron Curtain: Estonia closes its five border crossings with Russia for the first time in 35 years"
+        "es": "Huang se compromete ante el Senado a reforzar el control interno en Nvidia para evitar el contrabando de chips a China",
+        "en": "Huang commits to Senate to strengthen Nvidia's internal controls to prevent chip smuggling to China"
       },
       "summary": {
-        "es": "Estonia ha cerrado todos sus cruces fronterizos con Rusia por primera vez desde 1991, reforzando la frontera con concertinas, dientes de dragón y bloques de hormigón. Esta medida marca una ruptura histórica en la frontera de la OTAN con Rusia y señala una intensificación de la postura defensiva del Báltico. Tiene implicaciones directas para el gasto en defensa europeo y para la prima de riesgo de los activos de los países bálticos.",
-        "en": "Estonia has closed all its border crossings with Russia for the first time since 1991, hardening the frontier with razor wire, dragon's teeth, and concrete barriers. This marks a historic rupture on NATO's border with Russia and signals an intensification of the Baltic defensive posture. It carries direct implications for European defense spending and risk premiums on Baltic-linked assets."
+        "es": "El CEO de Nvidia, Jensen Huang, compareció por segunda vez ante el Congreso esta semana, comprometiéndose a reforzar controles internos tras un escándalo relacionado con una supuesta espía china. El caso expone las vulnerabilidades en la cadena de suministro de semiconductores avanzados y es probable que acelere presiones legislativas sobre exportaciones de chips. Las implicaciones para la industria de IA y la rivalidad tecnológica EE.UU.-China son significativas.",
+        "en": "Nvidia CEO Jensen Huang appeared before Congress for a second time this week, committing to strengthen internal controls following a scandal involving an alleged Chinese spy. The case exposes vulnerabilities in the advanced semiconductor supply chain and is likely to accelerate legislative pressure on chip exports. Implications for the AI industry and US-China tech rivalry are significant."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "European Defense equities (NATO suppliers)",
-          "direction": "up",
+          "asset": "Nvidia (NVDA)",
+          "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Mayor demanda de infraestructura defensiva en la OTAN",
-            "en": "Rising NATO defensive infrastructure demand"
+            "es": "Riesgo regulatorio y reputacional pesa sobre la acción",
+            "en": "Regulatory and reputational risk weighs on stock"
           }
         },
         {
-          "asset": "EUR/USD",
+          "asset": "US semiconductor equities",
           "direction": "down",
-          "magnitude": "low",
+          "magnitude": "medium",
           "note": {
-            "es": "Tensión fronteriza en la eurozona pesa sobre el euro",
-            "en": "Eurozone border tension weighs on the euro"
+            "es": "Posibles nuevas restricciones de exportación afectan al sector",
+            "en": "Potential new export controls pressure semiconductor sector"
           }
         },
         {
-          "asset": "Baltic sovereign bonds",
-          "direction": "down",
-          "magnitude": "low",
+          "asset": "Chinese AI equities",
+          "direction": "mixed",
+          "magnitude": "medium",
           "note": {
-            "es": "Prima de riesgo báltica sube ante cierre fronterizo",
-            "en": "Baltic risk premium rises on border closure"
+            "es": "Restricciones pueden impulsar alternativas domésticas chinas",
+            "en": "Export tightening could accelerate Chinese domestic chip push"
           }
         }
       ],
-      "confidence": 82,
+      "confidence": 83,
       "source": "El País",
-      "source_url": "https://elpais.com/internacional/2026-12-01/el-nuevo-telon-de-acero-en-europa-concertinas-dientes-de-dragon-y-bloques-de-hormigon-blindan-la-frontera-de-estonia-con-rusia.html",
-      "published_at": "2026-12-01",
-      "time": "7h"
+      "source_url": "https://elpais.com/us/2026-12-03/huang-se-compromete-ante-el-senado-a-reforzar-el-control-interno-en-nvidia-para-evitar-el-contrabando-de-chips-a-china.html",
+      "published_at": "2026-12-03",
+      "time": "1h"
     },
     {
       "id": 4,
-      "tag": "ALERT",
-      "region": "APAC",
+      "tag": "WATCH",
+      "region": "AFRICA",
       "title": {
-        "es": "EE.UU. emite una advertencia excepcional sobre los riesgos de hacer negocios en China",
-        "en": "US issues rare warning over risks of doing business in China"
+        "es": "Los EAU abandonan el grupo que busca poner fin a la guerra en Sudán",
+        "en": "The U.A.E. Quits Group Aiming to End Sudan's War"
       },
       "summary": {
-        "es": "El gobierno de EE.UU. emitió una advertencia formal e inusual sobre los riesgos para las empresas que operan en China, a pesar de los mensajes del presidente Trump sobre sus estrechos vínculos con Xi Jinping. La medida señala una fractura entre la retórica diplomática y la postura de seguridad económica real, y podría presagiar nuevas restricciones al acceso de empresas chinas a mercados y tecnología estadounidenses. Los inversores deberán monitorear el impacto en cadenas de suministro y en empresas con alta exposición a China.",
-        "en": "The US government issued a rare formal warning about risks for companies operating in China, despite President Trump's messaging about his close ties with Xi Jinping. The move signals a fracture between diplomatic rhetoric and actual economic security posture, and could presage further restrictions on Chinese firms' access to US markets and technology. Investors should monitor supply chain impacts and companies with high China exposure."
+        "es": "Los Emiratos Árabes Unidos se han retirado del grupo de mediación para la guerra en Sudán, una decisión que podría fortalecer la candidatura de un ex diplomático emiratí para convertirse en el próximo Secretario General de la ONU. La retirada reduce aún más las perspectivas de un acuerdo negociado en uno de los conflictos humanitarios más graves del mundo y puede reflejar un reposicionamiento estratégico de Abu Dabi en África. Esto tiene implicaciones para los corredores de minerales críticos y la estabilidad del Mar Rojo.",
+        "en": "The UAE has withdrawn from the mediation group seeking to end Sudan's war, a move that may strengthen a former top Emirati diplomat's bid for the UN Secretary General role. The withdrawal further dims prospects for a negotiated settlement in one of the world's most severe humanitarian conflicts and may reflect Abu Dhabi's strategic repositioning in Africa. This carries implications for critical mineral corridors and Red Sea stability."
       },
-      "impact": "high",
+      "impact": "medium",
       "market_impact": [
-        {
-          "asset": "US-listed China ADRs",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Advertencia eleva riesgo de desliste o restricciones",
-            "en": "Warning raises delisting or restriction risk"
-          }
-        },
-        {
-          "asset": "Semiconductor equities (SOX)",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Mayor riesgo de control de exportaciones a China",
-            "en": "Heightened export control risk to China"
-          }
-        },
-        {
-          "asset": "USD/CNH",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Presión sobre el yuan ante escalada de tensiones",
-            "en": "Yuan under pressure amid rising tensions"
-          }
-        },
-        {
-          "asset": "S&P 500 (US multinationals)",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Empresas con alta exposición china penalizadas",
-            "en": "High China-exposure multinationals repriced lower"
-          }
-        }
-      ],
-      "confidence": 85,
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-01",
-      "time": "23h"
-    },
-    {
-      "id": 5,
-      "tag": "ALERT",
-      "region": "MENA",
-      "title": {
-        "es": "Ataque Houthi en Arabia Saudita mata presuntamente a 60 soldados yemeníes",
-        "en": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers"
-      },
-      "summary": {
-        "es": "Un ataque nocturno con misiles Houthi cruzó la frontera saudita y mató presuntamente a 60 soldados yemeníes e hirió a otros 150, en lo que sería el golpe más grave al gobierno yemení en años. El ataque escala las hostilidades en el flanco sur de Arabia Saudita y pone en riesgo la infraestructura energética de la región, con implicaciones para los precios del petróleo y la estabilidad del reino. El deterioro de la seguridad puede también complicar las conversaciones de paz en curso.",
-        "en": "An overnight Houthi missile strike crossed the Saudi border and reportedly killed 60 Yemeni government soldiers and wounded 150, potentially the most severe blow to Yemen's government forces in years. The attack escalates hostilities on Saudi Arabia's southern flank and raises risk to regional energy infrastructure, with implications for oil prices and kingdom stability. Deteriorating security may also complicate ongoing peace negotiations."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "Brent crude",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Escalada en el Mar Rojo/flanco saudita eleva prima de riesgo",
-            "en": "Red Sea/Saudi flank escalation lifts risk premium"
-          }
-        },
-        {
-          "asset": "Saudi Aramco",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Riesgo de ataque a infraestructura energética saudita",
-            "en": "Risk of attack on Saudi energy infrastructure"
-          }
-        },
         {
           "asset": "Gold",
           "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Escalada regional MENA refuerza demanda de refugio",
-            "en": "MENA regional escalation boosts safe-haven demand"
+            "es": "Sudan es productor de oro; inestabilidad prolonga disrupciones",
+            "en": "Sudan's gold output at risk as conflict prolongs"
+          }
+        },
+        {
+          "asset": "African frontier bonds",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Menor mediación aumenta riesgo regional en el Cuerno de África",
+            "en": "Reduced mediation raises Horn of Africa regional risk"
           }
         }
       ],
-      "confidence": 78,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
-      "published_at": "2026-12-01",
-      "time": "12h"
+      "confidence": 72,
+      "source": "New York Times",
+      "source_url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
+      "published_at": "2026-12-02",
+      "time": "8h"
     },
     {
-      "id": 6,
+      "id": 5,
       "tag": "WATCH",
-      "region": "LATAM",
+      "region": "MENA",
       "title": {
-        "es": "El presidente interino de Venezuela anuncia indultos para manifestantes encarcelados",
-        "en": "Venezuela's interim president announces pardons for jailed protesters"
+        "es": "General sirio y asesor de Assad extraditado a Francia por cargos de crímenes de guerra",
+        "en": "Syria general, Assad adviser extradited to France on war crime charges"
       },
       "summary": {
-        "es": "Delcy Rodríguez, presidenta interina de Venezuela, anunció indultos para un número no especificado de presos políticos, invocando la 'coexistencia democrática'. El movimiento podría ser una señal de apertura táctica ante presiones internacionales o un intento de estabilización interna tras las disputadas elecciones de 2024. Los inversores en deuda soberana venezolana y en activos de empresas con exposición energética en el país deberán monitorear si este gesto precede a conversaciones de normalización con EE.UU.",
-        "en": "Venezuelan interim president Delcy Rodríguez announced pardons for an unspecified number of jailed protesters, invoking 'democratic coexistence.' The move may signal a tactical opening amid international pressure or an attempt at internal stabilization following the disputed 2024 elections. Investors in Venezuelan sovereign debt and energy-exposed companies should monitor whether this gesture precedes normalization talks with the US."
+        "es": "Bassam Hassan, alto oficial militar sirio y asesor de Bashar Assad, está bajo custodia en Francia acusado de complicidad en el ataque con gas sarín de 2013, semanas después de su arresto en Líbano. La extradición marca un hito en la rendición de cuentas internacional por crímenes cometidos en Siria y señala una mayor voluntad de Francia para aplicar jurisdicción universal en casos de crímenes de guerra. Esto tiene implicaciones para la normalización diplomática siria y la postura europea en materia de justicia internacional.",
+        "en": "Bassam Hassan, a senior Syrian military officer and Assad adviser, is in French custody charged with complicity in the 2013 sarin gas attack, weeks after his arrest in Lebanon. The extradition marks a milestone in international accountability for Syria-era crimes and signals France's increased willingness to apply universal jurisdiction in war crimes cases. This has implications for Syrian diplomatic normalization and European policy on international justice."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "Venezuelan sovereign bonds (PDVSA)",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Señal política positiva puede reducir descuento de deuda",
-            "en": "Positive political signal may reduce debt discount"
-          }
-        },
-        {
-          "asset": "EM currencies (Latin America)",
+          "asset": "European equities (defense/security)",
           "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Estabilización venezolana moderadamente positiva para EM LATAM",
-            "en": "Venezuelan stabilization modestly positive for EM LATAM"
+            "es": "Señal de mayor activismo judicial europeo en conflictos activos",
+            "en": "Signal of increased European judicial activism in active conflicts"
           }
         },
         {
-          "asset": "Brent crude",
-          "direction": "down",
+          "asset": "Lebanese sovereign bonds",
+          "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Apertura venezolana podría aumentar oferta a largo plazo",
-            "en": "Venezuelan opening could increase long-term oil supply"
+            "es": "El arresto en Líbano indica mayor cooperación judicial regional",
+            "en": "Lebanese arrest signals increased regional judicial cooperation"
           }
         }
       ],
-      "confidence": 68,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters?traffic_source=rss",
+      "confidence": 65,
+      "source": "Deutsche Welle",
+      "source_url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-all-1573-rdf",
       "published_at": "2026-12-02",
-      "time": "<1h"
+      "time": "9h"
+    },
+    {
+      "id": 6,
+      "tag": "WATCH",
+      "region": "APAC",
+      "title": {
+        "es": "'Mira qué arrogante está': Familiares de filipinos asesinados observan el juicio de Duterte",
+        "en": "'Look How Smug He Is': Relatives of Slain Filipinos Watch Duterte Trial"
+      },
+      "summary": {
+        "es": "El ex presidente filipino Rodrigo Duterte está siendo juzgado en La Haya por las familias de las víctimas de su guerra contra las drogas. El juicio en curso ante la CPI establece un precedente significativo para la responsabilidad de líderes en ejercicio y ex mandatarios en la región Indo-Pacífica. Las implicaciones para la gobernanza filipina y las relaciones con EE.UU. y China merecen seguimiento inversor.",
+        "en": "Former Philippine President Rodrigo Duterte is being tried at The Hague as families of his drug war victims watch proceedings. The ongoing ICC trial sets a significant precedent for leader accountability in the Indo-Pacific region. Implications for Philippine governance and its balancing act between the US and China warrant investor monitoring."
+      },
+      "impact": "medium",
+      "market_impact": [
+        {
+          "asset": "Philippine peso (PHP)",
+          "direction": "mixed",
+          "magnitude": "low",
+          "note": {
+            "es": "Estabilidad política filipina bajo escrutinio internacional",
+            "en": "Philippine political stability under international scrutiny"
+          }
+        },
+        {
+          "asset": "Philippine equities (PSEi)",
+          "direction": "mixed",
+          "magnitude": "low",
+          "note": {
+            "es": "Riesgo político moderado por proceso judicial internacional",
+            "en": "Political risk moderated by international judicial process"
+          }
+        }
+      ],
+      "confidence": 63,
+      "source": "New York Times",
+      "source_url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+      "published_at": "2026-12-02",
+      "time": "15h"
     }
   ],
   "market_updated_at": "2026-12-02T07:19:38.003Z"
