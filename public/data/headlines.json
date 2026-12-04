@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:08:10.920Z",
+  "generated_at": "2026-12-04T14:16:33.372Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -98,12 +98,12 @@
       "tag": "CRITICAL",
       "region": "MENA",
       "title": {
-        "es": "Líderes de Irán juran romper el bloqueo naval de EE.UU. mientras el gobierno se prepara para protestas",
-        "en": "Iran's leaders vow to break US naval blockade as government braces for protests"
+        "es": "Rebeldes hutíes atacan el centro de Riad por primera vez en la guerra",
+        "en": "Houthi rebels strike central Riyadh for first time in years-long war"
       },
       "summary": {
-        "es": "Los líderes iraníes han prometido romper el bloqueo naval estadounidense en el estrecho de Ormuz, en medio de un punto muerto que mantiene en vilo a los mercados energéticos globales. El gobierno también enfrenta la amenaza de protestas internas en el aniversario del levantamiento de 2026, lo que añade presión política al régimen. Una escalada en Ormuz tendría consecuencias inmediatas y severas sobre los precios del crudo y el transporte marítimo.",
-        "en": "Iranian leaders have pledged to break the US naval blockade at the Strait of Hormuz amid an ongoing stalemate with significant global energy market implications. The regime also faces domestic unrest risk around the anniversary of the 2026 uprising, adding internal political pressure. Any escalation at Hormuz would have immediate and severe consequences for crude prices and global shipping."
+        "es": "Los hutíes alcanzaron por primera vez el centro de Riad con un misil, dañando un edificio de oficinas e hiriendo a cuatro personas. Este escalamiento marca un hito en el conflicto Yemen-Arabia Saudí con implicaciones directas para la seguridad energética regional. Los inversores deberán monitorear el impacto en infraestructura petrolera saudí y la prima de riesgo en los mercados de crudo.",
+        "en": "Houthis struck central Riyadh with a missile for the first time, damaging an office tower and injuring four. This escalation marks a milestone in the Yemen-Saudi conflict with direct implications for regional energy security. Investors should monitor potential impacts on Saudi oil infrastructure and crude risk premiums."
       },
       "impact": "high",
       "market_impact": [
@@ -112,8 +112,8 @@
           "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Riesgo de cierre del estrecho de Ormuz eleva prima geopolítica",
-            "en": "Hormuz closure risk drives sharp geopolitical premium"
+            "es": "Escalada en Arabia Saudí eleva prima de riesgo geopolítico",
+            "en": "Saudi escalation raises geopolitical risk premium on oil"
           }
         },
         {
@@ -121,94 +121,103 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Refugio seguro ante escalada en MENA",
-            "en": "Safe-haven demand rises on MENA escalation risk"
+            "es": "Demanda de refugio seguro ante tensión en Golfo Pérsico",
+            "en": "Safe-haven demand on Gulf tension spike"
           }
         },
         {
-          "asset": "EM currencies",
+          "asset": "Saudi Aramco",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Importadores de energía EM presionados por alza del petróleo",
-            "en": "Energy-importing EM currencies pressured by oil spike"
+            "es": "Riesgo directo a activos saudíes y confianza inversora",
+            "en": "Direct risk to Saudi assets and investor confidence"
           }
         },
         {
-          "asset": "Shipping/tanker equities",
+          "asset": "Defense sector equities",
           "direction": "up",
-          "magnitude": "high",
+          "magnitude": "low",
           "note": {
-            "es": "Riesgo de ruta alterna impulsa tarifas de fletes",
-            "en": "Rerouting risk drives tanker freight rate surge"
+            "es": "Mayor demanda de sistemas antimisiles en la región",
+            "en": "Increased demand for missile defense systems regionally"
           }
         }
       ],
       "confidence": 90,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
-      "published_at": "2026-12-02",
-      "time": "13h"
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+      "published_at": "2026-12-03",
+      "time": "15h"
     },
     {
       "id": 2,
       "tag": "CRITICAL",
       "region": "EURASIA",
       "title": {
-        "es": "Ataques rusos matan al menos a dos docenas en Ucrania y dañan la embajada alemana en Kiev",
-        "en": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv"
+        "es": "Rusia ataca un centro comercial en una oleada de ataques mortales que siembra el caos en Kiev",
+        "en": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv"
       },
       "summary": {
-        "es": "Ataques rusos con drones y misiles mataron al menos a 24 personas en toda Ucrania, causaron un incendio cerca de la ópera de Kiev y dañaron la embajada de Alemania. El daño a instalaciones diplomáticas alemanas añade una dimensión política significativa en el momento en que la OTAN debate la intercepción de misiles. Esta escalada ocurre en paralelo a las divisiones internas en la alianza sobre el rol de EE.UU., con implicaciones directas para los mercados europeos.",
-        "en": "Russian drone and missile attacks killed at least 24 people across Ukraine, sparked a fire near Kyiv's opera house, and damaged the German embassy. The strike on German diplomatic premises adds significant political weight precisely as NATO debates missile interceptions over Ukraine. This escalation coincides with internal alliance divisions over the US role, with direct implications for European markets."
+        "es": "Una oleada masiva de drones y misiles rusos desbordó las defensas antiaéreas ucranianas, causando bajas civiles y destrucción en Kiev. El ataque intensifica la presión sobre los aliados occidentales para aumentar el suministro de sistemas de defensa aérea. Los mercados europeos de energía y las monedas de Europa del Este podrían registrar volatilidad ante la escalada.",
+        "en": "A massive wave of Russian drones and missiles overwhelmed Ukrainian air defenses, causing civilian casualties and destruction in Kyiv. The attack intensifies pressure on Western allies to increase air defense system supplies. European energy markets and Eastern European currencies may register volatility on the escalation."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "European equities",
-          "direction": "down",
+          "asset": "European natural gas (TTF)",
+          "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Escalada bélica aumenta prima de riesgo en Europa",
-            "en": "War escalation raises European risk premium"
+            "es": "Escalada ucraniana reaviva preocupaciones de suministro energético",
+            "en": "Ukrainian escalation reignites energy supply concerns"
           }
         },
         {
           "asset": "EUR/USD",
           "direction": "down",
-          "magnitude": "medium",
+          "magnitude": "low",
           "note": {
-            "es": "Tensión geopolítica debilita el euro frente al dólar",
-            "en": "Geopolitical tension weakens euro versus dollar"
+            "es": "Mayor incertidumbre bélica debilita el euro",
+            "en": "Heightened war uncertainty weakens euro"
           }
         },
         {
-          "asset": "Natural gas (TTF)",
+          "asset": "Defense sector equities",
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Riesgo de suministro energético europeo se amplía",
-            "en": "European energy supply risk widens on escalation"
+            "es": "Demanda de armamento y defensa aérea en alza",
+            "en": "Rising demand for weapons and air defense systems"
+          }
+        },
+        {
+          "asset": "Gold",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "Refugio ante escalada bélica en Europa",
+            "en": "Safe-haven demand on European war escalation"
           }
         }
       ],
-      "confidence": 87,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
-      "published_at": "2026-12-02",
-      "time": "13h"
+      "confidence": 88,
+      "source": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03",
+      "time": "15h"
     },
     {
       "id": 3,
       "tag": "ALERT",
-      "region": "US",
+      "region": "APAC",
       "title": {
-        "es": "Huang se compromete ante el Senado a reforzar el control interno en Nvidia para evitar el contrabando de chips a China",
-        "en": "Huang commits to Senate to strengthen Nvidia's internal controls to prevent chip smuggling to China"
+        "es": "Presunta espía china Alice Huang pidió empleo en Nvidia a Jensen Huang, según congresista",
+        "en": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker"
       },
       "summary": {
-        "es": "El CEO de Nvidia, Jensen Huang, compareció por segunda vez ante el Congreso esta semana, comprometiéndose a reforzar controles internos tras un escándalo relacionado con una supuesta espía china. El caso expone las vulnerabilidades en la cadena de suministro de semiconductores avanzados y es probable que acelere presiones legislativas sobre exportaciones de chips. Las implicaciones para la industria de IA y la rivalidad tecnológica EE.UU.-China son significativas.",
-        "en": "Nvidia CEO Jensen Huang appeared before Congress for a second time this week, committing to strengthen internal controls following a scandal involving an alleged Chinese spy. The case exposes vulnerabilities in the advanced semiconductor supply chain and is likely to accelerate legislative pressure on chip exports. Implications for the AI industry and US-China tech rivalry are significant."
+        "es": "Un congresista demócrata reveló que una presunta agente china solicitó empleo en Nvidia directamente al CEO Jensen Huang, en el contexto de la investigación sobre espionaje tecnológico chino. El caso intensifica el escrutinio legislativo sobre Nvidia y el acceso chino a tecnología de semiconductores avanzada. Las implicaciones para las restricciones de exportación de chips y la valoración de Nvidia son significativas.",
+        "en": "A Democratic congressman revealed a suspected Chinese agent sought employment at Nvidia directly from CEO Jensen Huang, amid a congressional investigation into Chinese tech espionage. The case intensifies legislative scrutiny of Nvidia and Chinese access to advanced semiconductor technology. Implications for chip export restrictions and Nvidia's valuation are significant."
       },
       "impact": "high",
       "market_impact": [
@@ -217,151 +226,160 @@
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Riesgo regulatorio y reputacional pesa sobre la acción",
-            "en": "Regulatory and reputational risk weighs on stock"
+            "es": "Riesgo reputacional y regulatorio ante escrutinio del Congreso",
+            "en": "Reputational and regulatory risk from congressional scrutiny"
           }
         },
         {
-          "asset": "US semiconductor equities",
+          "asset": "US semiconductor sector ETF (SOXX)",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Mayor presión regulatoria sobre exportaciones de chips",
+            "en": "Increased regulatory pressure on chip exports"
+          }
+        },
+        {
+          "asset": "China tech equities",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Posibles nuevas restricciones de exportación afectan al sector",
-            "en": "Potential new export controls pressure semiconductor sector"
-          }
-        },
-        {
-          "asset": "Chinese AI equities",
-          "direction": "mixed",
-          "magnitude": "medium",
-          "note": {
-            "es": "Restricciones pueden impulsar alternativas domésticas chinas",
-            "en": "Export tightening could accelerate Chinese domestic chip push"
+            "es": "Restricciones de acceso a semiconductores avanzados se endurecen",
+            "en": "Advanced semiconductor access restrictions likely tightening"
           }
         }
       ],
       "confidence": 83,
-      "source": "El País",
-      "source_url": "https://elpais.com/us/2026-12-03/huang-se-compromete-ante-el-senado-a-reforzar-el-control-interno-en-nvidia-para-evitar-el-contrabando-de-chips-a-china.html",
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-03",
-      "time": "1h"
+      "time": "1d"
     },
     {
       "id": 4,
       "tag": "WATCH",
-      "region": "AFRICA",
+      "region": "LATAM",
       "title": {
-        "es": "Los EAU abandonan el grupo que busca poner fin a la guerra en Sudán",
-        "en": "The U.A.E. Quits Group Aiming to End Sudan's War"
+        "es": "El opositor venezolano González Urrutia regresa al país desde el exilio",
+        "en": "Venezuela opposition figure Gonzalez Urrutia returns home from exile"
       },
       "summary": {
-        "es": "Los Emiratos Árabes Unidos se han retirado del grupo de mediación para la guerra en Sudán, una decisión que podría fortalecer la candidatura de un ex diplomático emiratí para convertirse en el próximo Secretario General de la ONU. La retirada reduce aún más las perspectivas de un acuerdo negociado en uno de los conflictos humanitarios más graves del mundo y puede reflejar un reposicionamiento estratégico de Abu Dabi en África. Esto tiene implicaciones para los corredores de minerales críticos y la estabilidad del Mar Rojo.",
-        "en": "The UAE has withdrawn from the mediation group seeking to end Sudan's war, a move that may strengthen a former top Emirati diplomat's bid for the UN Secretary General role. The withdrawal further dims prospects for a negotiated settlement in one of the world's most severe humanitarian conflicts and may reflect Abu Dhabi's strategic repositioning in Africa. This carries implications for critical mineral corridors and Red Sea stability."
+        "es": "Edmundo González Urrutia, ampliamente reconocido como ganador de las elecciones presidenciales venezolanas de 2024, regresó a Venezuela tras más de dos años en el exilio, en medio de una transición política en curso relacionada con la presión estadounidense sobre el régimen de Maduro. Su retorno podría acelerar negociaciones de transición o provocar una respuesta represiva del gobierno, con implicaciones para las sanciones sobre el petróleo venezolano. Los mercados de crudo y los activos latinoamericanos deben monitorear la evolución política de Caracas.",
+        "en": "Edmundo González Urrutia, widely recognized as winner of Venezuela's 2024 presidential election, returned to Venezuela after more than two years in exile amid an ongoing political transition linked to US pressure on the Maduro regime. His return could accelerate transition negotiations or provoke a government crackdown, with implications for sanctions on Venezuelan oil. Crude markets and Latin American assets should monitor Caracas political developments."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "Gold",
-          "direction": "up",
-          "magnitude": "low",
+          "asset": "Venezuelan oil output (proxy: heavy crude)",
+          "direction": "mixed",
+          "magnitude": "medium",
           "note": {
-            "es": "Sudan es productor de oro; inestabilidad prolonga disrupciones",
-            "en": "Sudan's gold output at risk as conflict prolongs"
+            "es": "Cambio político podría alterar sanciones y producción petrolera",
+            "en": "Political shift could alter sanctions and oil output trajectory"
           }
         },
         {
-          "asset": "African frontier bonds",
+          "asset": "EM currencies (LATAM)",
+          "direction": "mixed",
+          "magnitude": "low",
+          "note": {
+            "es": "Incertidumbre política regional afecta monedas emergentes",
+            "en": "Regional political uncertainty affects EM currencies"
+          }
+        },
+        {
+          "asset": "Brent crude",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Menor mediación aumenta riesgo regional en el Cuerno de África",
-            "en": "Reduced mediation raises Horn of Africa regional risk"
+            "es": "Potencial alivio de sanciones elevaría oferta venezolana",
+            "en": "Potential sanctions relief could raise Venezuelan supply"
           }
         }
       ],
-      "confidence": 72,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
-      "published_at": "2026-12-02",
-      "time": "8h"
+      "confidence": 74,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+      "published_at": "2026-12-04",
+      "time": "10h"
     },
     {
       "id": 5,
       "tag": "WATCH",
-      "region": "MENA",
+      "region": "APAC",
       "title": {
-        "es": "General sirio y asesor de Assad extraditado a Francia por cargos de crímenes de guerra",
-        "en": "Syria general, Assad adviser extradited to France on war crime charges"
+        "es": "Tribunal surcoreano reduce la condena del ex presidente Yoon por incursiones con drones",
+        "en": "South Korean court lowers ex-President Yoon's sentence for drone incursions"
       },
       "summary": {
-        "es": "Bassam Hassan, alto oficial militar sirio y asesor de Bashar Assad, está bajo custodia en Francia acusado de complicidad en el ataque con gas sarín de 2013, semanas después de su arresto en Líbano. La extradición marca un hito en la rendición de cuentas internacional por crímenes cometidos en Siria y señala una mayor voluntad de Francia para aplicar jurisdicción universal en casos de crímenes de guerra. Esto tiene implicaciones para la normalización diplomática siria y la postura europea en materia de justicia internacional.",
-        "en": "Bassam Hassan, a senior Syrian military officer and Assad adviser, is in French custody charged with complicity in the 2013 sarin gas attack, weeks after his arrest in Lebanon. The extradition marks a milestone in international accountability for Syria-era crimes and signals France's increased willingness to apply universal jurisdiction in war crimes cases. This has implications for Syrian diplomatic normalization and European policy on international justice."
+        "es": "Un tribunal surcoreano redujo la condena del ex presidente Yoon Suk-yeol por el uso abusivo de drones contra Corea del Norte como pretexto para declarar la ley marcial en diciembre de 2024. La resolución judicial arroja luz sobre la fragilidad institucional surcoreana y la dinámica de seguridad en la península coreana. Los activos surcoreanos y el won podrían registrar cierta volatilidad ante la incertidumbre política residual.",
+        "en": "A South Korean court reduced former President Yoon Suk-yeol's sentence for abusing authority to conduct drone incursions against North Korea as a pretext for declaring martial law in December 2024. The judicial ruling sheds light on South Korean institutional fragility and security dynamics on the Korean Peninsula. South Korean assets and the won could register some volatility amid residual political uncertainty."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "European equities (defense/security)",
+          "asset": "Korean won (KRW/USD)",
           "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Señal de mayor activismo judicial europeo en conflictos activos",
-            "en": "Signal of increased European judicial activism in active conflicts"
+            "es": "Incertidumbre política residual afecta al won",
+            "en": "Residual political uncertainty weighs on won"
           }
         },
         {
-          "asset": "Lebanese sovereign bonds",
+          "asset": "KOSPI (South Korean equities)",
           "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "El arresto en Líbano indica mayor cooperación judicial regional",
-            "en": "Lebanese arrest signals increased regional judicial cooperation"
+            "es": "Estabilidad institucional clave para confianza inversora",
+            "en": "Institutional stability key to investor confidence"
           }
         }
       ],
-      "confidence": 65,
-      "source": "Deutsche Welle",
-      "source_url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2026-12-02",
-      "time": "9h"
+      "confidence": 70,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions?traffic_source=rss",
+      "published_at": "2026-12-04",
+      "time": "2h"
     },
     {
       "id": 6,
       "tag": "WATCH",
-      "region": "APAC",
+      "region": "AFRICA",
       "title": {
-        "es": "'Mira qué arrogante está': Familiares de filipinos asesinados observan el juicio de Duterte",
-        "en": "'Look How Smug He Is': Relatives of Slain Filipinos Watch Duterte Trial"
+        "es": "Detención de periodistas nigerianos bajo ley de ciberacoso provoca indignación",
+        "en": "Detention of Nigerian journalists under cyberstalking law prompts outrage"
       },
       "summary": {
-        "es": "El ex presidente filipino Rodrigo Duterte está siendo juzgado en La Haya por las familias de las víctimas de su guerra contra las drogas. El juicio en curso ante la CPI establece un precedente significativo para la responsabilidad de líderes en ejercicio y ex mandatarios en la región Indo-Pacífica. Las implicaciones para la gobernanza filipina y las relaciones con EE.UU. y China merecen seguimiento inversor.",
-        "en": "Former Philippine President Rodrigo Duterte is being tried at The Hague as families of his drug war victims watch proceedings. The ongoing ICC trial sets a significant precedent for leader accountability in the Indo-Pacific region. Implications for Philippine governance and its balancing act between the US and China warrant investor monitoring."
+        "es": "Las autoridades nigerianas detuvieron a dos periodistas de investigación que denunciaron presunta corrupción gubernamental, aplicando una controvertida ley de ciberacoso en el período previo a las elecciones generales. El caso pone de relieve el deterioro del estado de derecho en la mayor economía africana, con implicaciones para el riesgo político de los inversores en un mercado de bonos en expansión. Nigeria enfrenta presiones crecientes sobre gobernanza en un momento en que busca financiación externa.",
+        "en": "Nigerian authorities detained two investigative journalists who reported on alleged government corruption using a controversial cyberstalking law ahead of general elections. The case highlights deteriorating rule of law in Africa's largest economy, with implications for investors' political risk assessment in an expanding bond market. Nigeria faces growing governance pressures as it seeks external financing."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "Philippine peso (PHP)",
-          "direction": "mixed",
+          "asset": "Nigerian naira (NGN/USD)",
+          "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Estabilidad política filipina bajo escrutinio internacional",
-            "en": "Philippine political stability under international scrutiny"
+            "es": "Riesgo de gobernanza presiona la divisa nigeriana",
+            "en": "Governance risk pressures Nigerian currency"
           }
         },
         {
-          "asset": "Philippine equities (PSEi)",
-          "direction": "mixed",
+          "asset": "Nigerian sovereign bonds",
+          "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Riesgo político moderado por proceso judicial internacional",
-            "en": "Political risk moderated by international judicial process"
+            "es": "Prima de riesgo al alza por deterioro institucional preelectoral",
+            "en": "Risk premium rises on pre-election institutional deterioration"
           }
         }
       ],
-      "confidence": 63,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
-      "published_at": "2026-12-02",
-      "time": "15h"
+      "confidence": 68,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "published_at": "2026-12-03",
+      "time": "22h"
     }
   ],
   "market_updated_at": "2026-12-04T08:25:36.848Z"
