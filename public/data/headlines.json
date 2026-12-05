@@ -3,8 +3,8 @@
   "market_ticker": [
     {
       "symbol": "EUR/USD",
-      "value": "1.0814",
-      "change": "-0.04%",
+      "value": "1.0828",
+      "change": "-0.98%",
       "up": false
     },
     {
@@ -15,39 +15,39 @@
     },
     {
       "symbol": "BRENT Crude",
-      "value": "91.45",
-      "change": "-1.60%",
+      "value": "91.63",
+      "change": "-1.41%",
       "up": false
     },
     {
       "symbol": "WTI Crude",
-      "value": "83.14",
-      "change": "-1.45%",
+      "value": "83.15",
+      "change": "-1.43%",
       "up": false
     },
     {
       "symbol": "GOLD (XAU/USD)",
-      "value": "3,724.10",
-      "change": "-0.25%",
-      "up": false
+      "value": "3,794.59",
+      "change": "+1.64%",
+      "up": true
     },
     {
       "symbol": "BTC/USD",
-      "value": "44,035.53",
-      "change": "-16.00%",
+      "value": "43,733.00",
+      "change": "-15.69%",
       "up": false
     },
     {
       "symbol": "VIX",
-      "value": "20.63",
-      "change": "+11.76%",
+      "value": "21.67",
+      "change": "+17.39%",
       "up": true
     },
     {
       "symbol": "US 10Y Yield",
-      "value": "5.067%",
-      "change": "+0.65%",
-      "up": true
+      "value": "5.022%",
+      "change": "-1.06%",
+      "up": false
     },
     {
       "symbol": "S&P 500",
@@ -63,14 +63,14 @@
     },
     {
       "symbol": "EUR/GBP",
-      "value": "0.8337",
-      "change": "-0.03%",
+      "value": "0.8348",
+      "change": "-0.07%",
       "up": false
     },
     {
       "symbol": "DXY Dollar Index",
-      "value": "105.15",
-      "change": "+0.11%",
+      "value": "104.95",
+      "change": "+0.04%",
       "up": true
     },
     {
@@ -81,14 +81,14 @@
     },
     {
       "symbol": "Copper",
-      "value": "5.68",
-      "change": "-0.33%",
+      "value": "5.66",
+      "change": "-0.70%",
       "up": false
     },
     {
       "symbol": "USD/CNY",
-      "value": "6.6696",
-      "change": "+0.28%",
+      "value": "6.6662",
+      "change": "+0.09%",
       "up": true
     }
   ],
@@ -382,5 +382,5 @@
       "time": "22h"
     }
   ],
-  "market_updated_at": "2026-12-05T03:10:57.574Z"
+  "market_updated_at": "2026-12-05T14:46:20.912Z"
 }
