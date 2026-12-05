@@ -3,9 +3,9 @@
   "market_ticker": [
     {
       "symbol": "EUR/USD",
-      "value": "1.0838",
-      "change": "+0.23%",
-      "up": true
+      "value": "1.0814",
+      "change": "-0.04%",
+      "up": false
     },
     {
       "symbol": "IBEX 35",
@@ -15,80 +15,80 @@
     },
     {
       "symbol": "BRENT Crude",
-      "value": "90.45",
-      "change": "-1.39%",
+      "value": "91.45",
+      "change": "-1.60%",
       "up": false
     },
     {
       "symbol": "WTI Crude",
-      "value": "82.11",
-      "change": "-1.37%",
+      "value": "83.14",
+      "change": "-1.45%",
       "up": false
     },
     {
       "symbol": "GOLD (XAU/USD)",
-      "value": "3,728.94",
-      "change": "+0.01%",
-      "up": true
+      "value": "3,724.10",
+      "change": "-0.25%",
+      "up": false
     },
     {
       "symbol": "BTC/USD",
-      "value": "51,522.00",
-      "change": "-12.20%",
+      "value": "44,035.53",
+      "change": "-16.00%",
       "up": false
     },
     {
       "symbol": "VIX",
-      "value": "20.26",
-      "change": "+9.75%",
+      "value": "20.63",
+      "change": "+11.76%",
       "up": true
     },
     {
       "symbol": "US 10Y Yield",
-      "value": "5.064%",
-      "change": "-0.24%",
-      "up": false
+      "value": "5.067%",
+      "change": "+0.65%",
+      "up": true
     },
     {
       "symbol": "S&P 500",
-      "value": "7,319.02",
-      "change": "-1.17%",
+      "value": "7,297.07",
+      "change": "-1.47%",
       "up": false
     },
     {
       "symbol": "DAX 40",
-      "value": "25,907.69",
-      "change": "+0.37%",
+      "value": "25,917.05",
+      "change": "+0.40%",
       "up": true
     },
     {
       "symbol": "EUR/GBP",
-      "value": "0.8344",
-      "change": "+0.05%",
-      "up": true
+      "value": "0.8337",
+      "change": "-0.03%",
+      "up": false
     },
     {
       "symbol": "DXY Dollar Index",
-      "value": "105.14",
-      "change": "+0.10%",
+      "value": "105.15",
+      "change": "+0.11%",
       "up": true
     },
     {
       "symbol": "Natural Gas",
-      "value": "3.662",
-      "change": "+0.21%",
-      "up": true
+      "value": "3.550",
+      "change": "-2.90%",
+      "up": false
     },
     {
       "symbol": "Copper",
-      "value": "5.6585",
-      "change": "-0.65%",
+      "value": "5.68",
+      "change": "-0.33%",
       "up": false
     },
     {
       "symbol": "USD/CNY",
-      "value": "6.6677",
-      "change": "+0.11%",
+      "value": "6.6696",
+      "change": "+0.28%",
       "up": true
     }
   ],
@@ -382,5 +382,5 @@
       "time": "22h"
     }
   ],
-  "market_updated_at": "2026-12-04T18:29:16.099Z"
+  "market_updated_at": "2026-12-05T03:10:57.574Z"
 }
