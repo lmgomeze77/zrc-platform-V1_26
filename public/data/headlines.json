@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:16:33.372Z",
+  "generated_at": "2026-12-05T15:08:45.958Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -98,288 +98,297 @@
       "tag": "CRITICAL",
       "region": "MENA",
       "title": {
-        "es": "Rebeldes hutíes atacan el centro de Riad por primera vez en la guerra",
-        "en": "Houthi rebels strike central Riyadh for first time in years-long war"
+        "es": "Irán podría reabrir el Estrecho de Ormuz si EE.UU. acepta sus derechos nucleares, dice el Secretario General de la ONU",
+        "en": "Iran may reopen Strait of Hormuz if US accepts its nuclear rights, says UN Secretary General"
       },
       "summary": {
-        "es": "Los hutíes alcanzaron por primera vez el centro de Riad con un misil, dañando un edificio de oficinas e hiriendo a cuatro personas. Este escalamiento marca un hito en el conflicto Yemen-Arabia Saudí con implicaciones directas para la seguridad energética regional. Los inversores deberán monitorear el impacto en infraestructura petrolera saudí y la prima de riesgo en los mercados de crudo.",
-        "en": "Houthis struck central Riyadh with a missile for the first time, damaging an office tower and injuring four. This escalation marks a milestone in the Yemen-Saudi conflict with direct implications for regional energy security. Investors should monitor potential impacts on Saudi oil infrastructure and crude risk premiums."
+        "es": "El Secretario General saliente António Guterres propone un marco de acuerdo en el que Irán reabriría el Estrecho de Ormuz a cambio del reconocimiento estadounidense del derecho iraní al enriquecimiento de uranio bajo el TNP. El Estrecho canaliza aproximadamente el 20% del comercio mundial de petróleo, por lo que cualquier movimiento hacia su reapertura o cierre definitivo tiene implicaciones directas para los precios energéticos globales. La propuesta señala que el conflicto Irán-EE.UU. podría estar entrando en una fase de negociación, aunque la distancia diplomática sigue siendo considerable.",
+        "en": "Outgoing UN Secretary General António Guterres proposes a framework whereby Iran would reopen the Strait of Hormuz in exchange for US recognition of Iran's uranium enrichment rights under the NPT. The Strait channels approximately 20% of global oil trade, making any movement toward resolution or further closure directly consequential for global energy prices. The proposal signals the Iran-US conflict may be entering a negotiating phase, though the diplomatic gap remains wide."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "Brent crude",
+          "direction": "down",
+          "magnitude": "high",
+          "note": {
+            "es": "Perspectiva de reapertura del Estrecho reduce prima de riesgo energético",
+            "en": "Strait reopening prospect reduces energy risk premium"
+          }
+        },
+        {
+          "asset": "Gold",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Señales de desescalada reducen demanda de refugio seguro",
+            "en": "De-escalation signals reduce safe-haven demand"
+          }
+        },
+        {
+          "asset": "EM currencies",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Menor riesgo energético beneficia a economías importadoras emergentes",
+            "en": "Lower energy risk benefits emerging market oil-importing economies"
+          }
+        },
+        {
+          "asset": "Iranian rial (proxy: regional assets)",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "Señales diplomáticas alivian presión sobre activos regionales iraníes",
+            "en": "Diplomatic signals ease pressure on Iran-linked regional assets"
+          }
+        }
+      ],
+      "confidence": 88,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "published_at": "2026-12-05",
+      "time": "3h"
+    },
+    {
+      "id": 2,
+      "tag": "ALERT",
+      "region": "MENA",
+      "title": {
+        "es": "Los hutíes de Yemen atacan el puerto saudí del Mar Rojo mientras la coalición bombardea Saná",
+        "en": "Yemen's Houthis attack Saudi Arabia's Red Sea port as coalition bombs Sanaa"
+      },
+      "summary": {
+        "es": "Los hutíes han intensificado sus ataques con drones contra infraestructura portuaria saudí en el Mar Rojo, mientras la coalición liderada por Arabia Saudí responde con bombardeos sobre Saná. La persistencia de los ataques hutíes sobre instalaciones portuarias clave amenaza las rutas de tránsito comercial del Mar Rojo y eleva los costos de los seguros marítimos. En el contexto del marco de negociación del Estrecho de Ormuz, este frente abre un vector de riesgo adicional para el suministro energético regional.",
+        "en": "Houthis have intensified drone attacks on Saudi Red Sea port infrastructure while the Saudi-led coalition responds with strikes on Sanaa. Persistent Houthi strikes on key port facilities threaten Red Sea commercial transit routes and elevate maritime insurance costs. In the context of the Hormuz negotiation framework, this front opens an additional risk vector for regional energy supply."
       },
       "impact": "high",
       "market_impact": [
         {
           "asset": "Brent crude",
           "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Ataques portuarios elevan prima de riesgo en rutas del Mar Rojo",
+            "en": "Port attacks raise risk premium on Red Sea shipping routes"
+          }
+        },
+        {
+          "asset": "Shipping/freight rates",
+          "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Escalada en Arabia Saudí eleva prima de riesgo geopolítico",
-            "en": "Saudi escalation raises geopolitical risk premium on oil"
+            "es": "Disrupciones en el Mar Rojo presionan fletes y seguros marítimos",
+            "en": "Red Sea disruptions pressure freight and maritime insurance rates"
           }
         },
         {
-          "asset": "Gold",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Demanda de refugio seguro ante tensión en Golfo Pérsico",
-            "en": "Safe-haven demand on Gulf tension spike"
-          }
-        },
-        {
-          "asset": "Saudi Aramco",
+          "asset": "Saudi Aramco (Tadawul)",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Riesgo directo a activos saudíes y confianza inversora",
-            "en": "Direct risk to Saudi assets and investor confidence"
-          }
-        },
-        {
-          "asset": "Defense sector equities",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Mayor demanda de sistemas antimisiles en la región",
-            "en": "Increased demand for missile defense systems regionally"
+            "es": "Infraestructura energética saudí en riesgo directo",
+            "en": "Saudi energy infrastructure at direct risk"
           }
         }
       ],
-      "confidence": 90,
+      "confidence": 82,
       "source": "France 24",
-      "source_url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
-      "published_at": "2026-12-03",
-      "time": "15h"
-    },
-    {
-      "id": 2,
-      "tag": "CRITICAL",
-      "region": "EURASIA",
-      "title": {
-        "es": "Rusia ataca un centro comercial en una oleada de ataques mortales que siembra el caos en Kiev",
-        "en": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv"
-      },
-      "summary": {
-        "es": "Una oleada masiva de drones y misiles rusos desbordó las defensas antiaéreas ucranianas, causando bajas civiles y destrucción en Kiev. El ataque intensifica la presión sobre los aliados occidentales para aumentar el suministro de sistemas de defensa aérea. Los mercados europeos de energía y las monedas de Europa del Este podrían registrar volatilidad ante la escalada.",
-        "en": "A massive wave of Russian drones and missiles overwhelmed Ukrainian air defenses, causing civilian casualties and destruction in Kyiv. The attack intensifies pressure on Western allies to increase air defense system supplies. European energy markets and Eastern European currencies may register volatility on the escalation."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "European natural gas (TTF)",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Escalada ucraniana reaviva preocupaciones de suministro energético",
-            "en": "Ukrainian escalation reignites energy supply concerns"
-          }
-        },
-        {
-          "asset": "EUR/USD",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Mayor incertidumbre bélica debilita el euro",
-            "en": "Heightened war uncertainty weakens euro"
-          }
-        },
-        {
-          "asset": "Defense sector equities",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Demanda de armamento y defensa aérea en alza",
-            "en": "Rising demand for weapons and air defense systems"
-          }
-        },
-        {
-          "asset": "Gold",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Refugio ante escalada bélica en Europa",
-            "en": "Safe-haven demand on European war escalation"
-          }
-        }
-      ],
-      "confidence": 88,
-      "source": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03",
-      "time": "15h"
+      "source_url": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
+      "published_at": "2026-12-05",
+      "time": "2h"
     },
     {
       "id": 3,
       "tag": "ALERT",
       "region": "APAC",
       "title": {
-        "es": "Presunta espía china Alice Huang pidió empleo en Nvidia a Jensen Huang, según congresista",
-        "en": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker"
+        "es": "Jensen Huang afirma que chips de IA fueron introducidos de contrabando en China en dura audiencia en el Senado",
+        "en": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
       },
       "summary": {
-        "es": "Un congresista demócrata reveló que una presunta agente china solicitó empleo en Nvidia directamente al CEO Jensen Huang, en el contexto de la investigación sobre espionaje tecnológico chino. El caso intensifica el escrutinio legislativo sobre Nvidia y el acceso chino a tecnología de semiconductores avanzada. Las implicaciones para las restricciones de exportación de chips y la valoración de Nvidia son significativas.",
-        "en": "A Democratic congressman revealed a suspected Chinese agent sought employment at Nvidia directly from CEO Jensen Huang, amid a congressional investigation into Chinese tech espionage. The case intensifies legislative scrutiny of Nvidia and Chinese access to advanced semiconductor technology. Implications for chip export restrictions and Nvidia's valuation are significant."
+        "es": "El CEO de Nvidia fue sometido a un intenso interrogatorio del Congreso estadounidense sobre el contrabando de chips de IA a China, una presunta relación con una espía china y preocupaciones de seguridad nacional. Las revelaciones ponen presión directa sobre Nvidia y el ecosistema de semiconductores avanzados, con potencial para nuevas restricciones regulatorias a las exportaciones de chips. El caso intensifica la dinámica de desacoplamiento tecnológico EE.UU.-China y podría acelerar inversiones chinas en capacidades de chips domésticos.",
+        "en": "The Nvidia CEO faced intense Congressional questioning over AI chip smuggling to China, an alleged relationship with a Chinese spy, and national security concerns. The revelations put direct pressure on Nvidia and the advanced semiconductor ecosystem, with potential for further regulatory export restrictions. The case intensifies US-China tech decoupling dynamics and could accelerate Chinese investment in domestic chip capabilities."
       },
       "impact": "high",
       "market_impact": [
         {
           "asset": "Nvidia (NVDA)",
           "direction": "down",
-          "magnitude": "medium",
+          "magnitude": "high",
           "note": {
-            "es": "Riesgo reputacional y regulatorio ante escrutinio del Congreso",
-            "en": "Reputational and regulatory risk from congressional scrutiny"
+            "es": "Riesgo regulatorio y reputacional tras audiencia del Senado",
+            "en": "Regulatory and reputational risk following Senate hearing"
           }
         },
         {
-          "asset": "US semiconductor sector ETF (SOXX)",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Mayor presión regulatoria sobre exportaciones de chips",
-            "en": "Increased regulatory pressure on chip exports"
-          }
-        },
-        {
-          "asset": "China tech equities",
+          "asset": "US semiconductor equities",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Restricciones de acceso a semiconductores avanzados se endurecen",
-            "en": "Advanced semiconductor access restrictions likely tightening"
+            "es": "Posibles nuevas restricciones de exportación afectan al sector",
+            "en": "Potential new export restrictions weigh on sector"
+          }
+        },
+        {
+          "asset": "Chinese domestic chip equities (SMIC, etc.)",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Desacoplamiento acelerado impulsa sustitutos domésticos chinos",
+            "en": "Accelerated decoupling boosts Chinese domestic chip substitutes"
           }
         }
       ],
-      "confidence": 83,
+      "confidence": 87,
       "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04",
       "time": "1d"
     },
     {
       "id": 4,
       "tag": "WATCH",
-      "region": "LATAM",
+      "region": "AFRICA",
       "title": {
-        "es": "El opositor venezolano González Urrutia regresa al país desde el exilio",
-        "en": "Venezuela opposition figure Gonzalez Urrutia returns home from exile"
+        "es": "La guerra de Sudán pesa sobre la carrera por liderar las Naciones Unidas",
+        "en": "Sudan's War Looms Over the Race to Lead the United Nations"
       },
       "summary": {
-        "es": "Edmundo González Urrutia, ampliamente reconocido como ganador de las elecciones presidenciales venezolanas de 2024, regresó a Venezuela tras más de dos años en el exilio, en medio de una transición política en curso relacionada con la presión estadounidense sobre el régimen de Maduro. Su retorno podría acelerar negociaciones de transición o provocar una respuesta represiva del gobierno, con implicaciones para las sanciones sobre el petróleo venezolano. Los mercados de crudo y los activos latinoamericanos deben monitorear la evolución política de Caracas.",
-        "en": "Edmundo González Urrutia, widely recognized as winner of Venezuela's 2024 presidential election, returned to Venezuela after more than two years in exile amid an ongoing political transition linked to US pressure on the Maduro regime. His return could accelerate transition negotiations or provoke a government crackdown, with implications for sanctions on Venezuelan oil. Crude markets and Latin American assets should monitor Caracas political developments."
+        "es": "Reino Unido está bloqueando la candidatura de una diplomática emiratí para liderar la ONU debido al papel de los Emiratos Árabes Unidos en la guerra de Sudán, poniendo a prueba las relaciones bilaterales con un poderoso aliado del Golfo. El conflicto en Sudán, uno de los más devastadores del mundo actualmente, involucra intereses de las EAU vinculados al apoyo a las Fuerzas de Apoyo Rápido (RSF), lo que complica la gobernanza global en un momento de multiplicación de crisis. Las tensiones diplomáticas resultantes podrían afectar los flujos de inversión del Golfo hacia el Reino Unido y la coordinación en foros multilaterales clave.",
+        "en": "Britain is blocking an Emirati diplomat's bid to lead the UN over the UAE's role in Sudan's war, testing bilateral relations with a powerful Gulf ally. The conflict in Sudan — one of the world's most devastating ongoing crises — involves UAE interests linked to alleged support for the RSF, complicating global governance at a moment of multiplying crises. The resulting diplomatic tensions could affect Gulf investment flows into the UK and coordination in key multilateral forums."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "Venezuelan oil output (proxy: heavy crude)",
-          "direction": "mixed",
-          "magnitude": "medium",
-          "note": {
-            "es": "Cambio político podría alterar sanciones y producción petrolera",
-            "en": "Political shift could alter sanctions and oil output trajectory"
-          }
-        },
-        {
-          "asset": "EM currencies (LATAM)",
-          "direction": "mixed",
-          "magnitude": "low",
-          "note": {
-            "es": "Incertidumbre política regional afecta monedas emergentes",
-            "en": "Regional political uncertainty affects EM currencies"
-          }
-        },
-        {
-          "asset": "Brent crude",
+          "asset": "UK-UAE bilateral investment flows",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Potencial alivio de sanciones elevaría oferta venezolana",
-            "en": "Potential sanctions relief could raise Venezuelan supply"
+            "es": "Tensión diplomática podría enfriar inversiones del Golfo en el Reino Unido",
+            "en": "Diplomatic tension could cool Gulf investment into the UK"
+          }
+        },
+        {
+          "asset": "Gold",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "Sudán es un corredor de oro; la inestabilidad afecta flujos mineros",
+            "en": "Sudan is a gold corridor; instability affects mining flows"
+          }
+        },
+        {
+          "asset": "African frontier market bonds",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Riesgo de contagio regional desde el conflicto sudanés",
+            "en": "Regional contagion risk from Sudanese conflict"
           }
         }
       ],
-      "confidence": 74,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
-      "published_at": "2026-12-04",
+      "confidence": 72,
+      "source": "New York Times",
+      "source_url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+      "published_at": "2026-12-05",
       "time": "10h"
     },
     {
       "id": 5,
       "tag": "WATCH",
-      "region": "APAC",
+      "region": "LATAM",
       "title": {
-        "es": "Tribunal surcoreano reduce la condena del ex presidente Yoon por incursiones con drones",
-        "en": "South Korean court lowers ex-President Yoon's sentence for drone incursions"
+        "es": "El opositor venezolano Edmundo González regresa del exilio tras escapar de la represión de Maduro",
+        "en": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown"
       },
       "summary": {
-        "es": "Un tribunal surcoreano redujo la condena del ex presidente Yoon Suk-yeol por el uso abusivo de drones contra Corea del Norte como pretexto para declarar la ley marcial en diciembre de 2024. La resolución judicial arroja luz sobre la fragilidad institucional surcoreana y la dinámica de seguridad en la península coreana. Los activos surcoreanos y el won podrían registrar cierta volatilidad ante la incertidumbre política residual.",
-        "en": "A South Korean court reduced former President Yoon Suk-yeol's sentence for abusing authority to conduct drone incursions against North Korea as a pretext for declaring martial law in December 2024. The judicial ruling sheds light on South Korean institutional fragility and security dynamics on the Korean Peninsula. South Korean assets and the won could register some volatility amid residual political uncertainty."
+        "es": "Edmundo González, ampliamente reconocido como el ganador real de las elecciones presidenciales venezolanas de 2024, ha regresado a Venezuela tras más de dos años de exilio. Su retorno podría reactivar la oposición y aumentar la presión política sobre el régimen de Maduro, con implicaciones para las sanciones internacionales y los flujos de petróleo venezolano. Los mercados de materias primas y las carteras de deuda soberana latinoamericana deberán monitorear el potencial de escalada o transición política.",
+        "en": "Edmundo González, widely recognized as the actual winner of Venezuela's 2024 presidential election, has returned to Venezuela after more than two years in exile. His return could reinvigorate the opposition and increase political pressure on the Maduro regime, with implications for international sanctions and Venezuelan oil flows. Commodity markets and Latin American sovereign debt portfolios will need to monitor the potential for political escalation or transition."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "Korean won (KRW/USD)",
+          "asset": "Venezuelan crude (benchmark spreads)",
           "direction": "mixed",
-          "magnitude": "low",
+          "magnitude": "medium",
           "note": {
-            "es": "Incertidumbre política residual afecta al won",
-            "en": "Residual political uncertainty weighs on won"
+            "es": "Incertidumbre política puede alterar flujos de petróleo venezolano",
+            "en": "Political uncertainty may alter Venezuelan oil flows"
           }
         },
         {
-          "asset": "KOSPI (South Korean equities)",
+          "asset": "LATAM sovereign bonds (Venezuela proxies)",
+          "direction": "mixed",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo de transición política eleva volatilidad en deuda venezolana",
+            "en": "Political transition risk raises volatility in Venezuelan debt"
+          }
+        },
+        {
+          "asset": "USD/VES (black market)",
           "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Estabilidad institucional clave para confianza inversora",
-            "en": "Institutional stability key to investor confidence"
+            "es": "Tensión política interna presiona al bolívar venezolano",
+            "en": "Domestic political tension pressures the Venezuelan bolivar"
           }
         }
       ],
-      "confidence": 70,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions?traffic_source=rss",
+      "confidence": 74,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
       "published_at": "2026-12-04",
-      "time": "2h"
+      "time": "1d"
     },
     {
       "id": 6,
       "tag": "WATCH",
       "region": "AFRICA",
       "title": {
-        "es": "Detención de periodistas nigerianos bajo ley de ciberacoso provoca indignación",
-        "en": "Detention of Nigerian journalists under cyberstalking law prompts outrage"
+        "es": "El aplazamiento de la cumbre Turquía-África en Trípoli revela los límites de la diplomacia de influencia de Ankara",
+        "en": "Postponement of Turkey-Africa summit planned in Tripoli reveals the limits of Ankara's influence diplomacy"
       },
       "summary": {
-        "es": "Las autoridades nigerianas detuvieron a dos periodistas de investigación que denunciaron presunta corrupción gubernamental, aplicando una controvertida ley de ciberacoso en el período previo a las elecciones generales. El caso pone de relieve el deterioro del estado de derecho en la mayor economía africana, con implicaciones para el riesgo político de los inversores en un mercado de bonos en expansión. Nigeria enfrenta presiones crecientes sobre gobernanza en un momento en que busca financiación externa.",
-        "en": "Nigerian authorities detained two investigative journalists who reported on alleged government corruption using a controversial cyberstalking law ahead of general elections. The case highlights deteriorating rule of law in Africa's largest economy, with implications for investors' political risk assessment in an expanding bond market. Nigeria faces growing governance pressures as it seeks external financing."
+        "es": "La cumbre prevista entre el presidente Erdogan y mandatarios africanos para los días 8 y 9 de diciembre en Trípoli ha sido aplazada por las disputas entre facciones libias, revelando los límites del peso diplomático turco en el norte de África a pesar de su creciente presencia militar y económica. El revés deja en evidencia la fragilidad de las apuestas turcas en Libia y su capacidad para proyectar influencia en el continente africano. Para inversores, esto señala un freno en la expansión comercial turco-africana y la inestabilidad continua en Libia como riesgo para los activos energéticos del norte de África.",
+        "en": "A summit planned between President Erdogan and African leaders for December 8-9 in Tripoli has been postponed due to inter-factional disputes in Libya, exposing the limits of Turkish diplomatic leverage in North Africa despite its growing military and economic footprint. The setback highlights the fragility of Turkey's Libyan investments and its capacity to project continental influence. For investors, this signals a brake on Turkish-African commercial expansion and continued Libyan instability as a risk to North African energy assets."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "Nigerian naira (NGN/USD)",
+          "asset": "Turkish lira (TRY)",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Riesgo de gobernanza presiona la divisa nigeriana",
-            "en": "Governance risk pressures Nigerian currency"
+            "es": "Revés diplomático debilita narrativa de influencia regional turca",
+            "en": "Diplomatic setback weakens Turkey's regional influence narrative"
           }
         },
         {
-          "asset": "Nigerian sovereign bonds",
+          "asset": "Libyan crude (North African benchmark)",
+          "direction": "mixed",
+          "magnitude": "low",
+          "note": {
+            "es": "Inestabilidad libia continua genera incertidumbre en producción petrolera",
+            "en": "Continued Libyan instability creates oil production uncertainty"
+          }
+        },
+        {
+          "asset": "African frontier equities",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Prima de riesgo al alza por deterioro institucional preelectoral",
-            "en": "Risk premium rises on pre-election institutional deterioration"
+            "es": "Menor influencia diplomática turca retrasa proyectos de inversión",
+            "en": "Reduced Turkish diplomatic influence delays investment projects"
           }
         }
       ],
       "confidence": 68,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-      "published_at": "2026-12-03",
-      "time": "22h"
+      "source": "Le Monde",
+      "source_url": "https://www.lemonde.fr/afrique/article/2026/12/05/le-report-du-sommet-turquie-afrique-prevu-a-tripoli-revele-les-limites-de-la-diplomatie-d-influence-d-ankara_6818555_3212.html",
+      "published_at": "2026-12-05",
+      "time": "2h"
     }
   ],
   "market_updated_at": "2026-12-05T14:46:20.912Z"
