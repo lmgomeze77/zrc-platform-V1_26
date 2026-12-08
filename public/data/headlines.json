@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:19:41.598Z",
+  "generated_at": "2026-12-08T17:36:37.330Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -98,12 +98,12 @@
       "tag": "CRITICAL",
       "region": "MENA",
       "title": {
-        "es": "Hutíes atacan la Torre Al Faisaliah de Riad y una planta eléctrica en la isla Farasan de Arabia Saudí",
+        "es": "Los hutíes atacan la Torre Al Faisaliah de Riad y una planta eléctrica en la isla saudí de Farasan",
         "en": "Houthis strike Riyadh's Al Faisaliah Tower and power plant on Saudi resort island"
       },
       "summary": {
-        "es": "Las milicias hutíes respaldadas por Irán han escalado sus ataques contra Arabia Saudí, impactando un icónico rascacielos en Riad y una infraestructura energética clave en el Mar Rojo. Esta escalada amenaza directamente la seguridad energética regional, las rutas de tránsito del Mar Rojo y la narrativa de estabilidad que sostiene las valoraciones de activos saudíes. La persistencia de los ataques incrementa la prima de riesgo sobre el crudo y complica los planes de diversificación económica saudí.",
-        "en": "Iran-backed Houthi militias have escalated attacks against Saudi Arabia, striking an iconic Riyadh skyscraper and a critical energy facility in the Red Sea. This escalation directly threatens regional energy security, Red Sea transit routes, and the stability narrative underpinning Saudi asset valuations. Continued strikes raise the geopolitical risk premium on crude and complicate Saudi economic diversification plans."
+        "es": "Los hutíes respaldados por Irán atacaron un rascacielos emblemático en Riad y una planta eléctrica en la isla de Farasan en el Mar Rojo, escalando significativamente las tensiones en la región. El ataque a infraestructura crítica y simbólica saudí eleva el riesgo de una respuesta militar saudí y amenaza la estabilidad del suministro energético regional. Los mercados de energía y activos de refugio reaccionarán ante esta escalada que involucra directamente a Arabia Saudita.",
+        "en": "Iran-backed Houthis struck a landmark Riyadh skyscraper and a power plant on Saudi Arabia's Farasan Island in the Red Sea, representing a significant escalation in the conflict. The attack on symbolic and critical Saudi infrastructure raises the risk of a Saudi military response and threatens regional energy supply stability. Energy markets and safe-haven assets are likely to react to this direct targeting of Saudi territory."
       },
       "impact": "high",
       "market_impact": [
@@ -112,8 +112,8 @@
           "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Riesgo de suministro en el Mar Rojo eleva prima geopolítica",
-            "en": "Red Sea supply risk raises geopolitical premium"
+            "es": "Escalada en Arabia Saudita eleva prima de riesgo geopolítico del petróleo",
+            "en": "Saudi escalation raises oil geopolitical risk premium"
           }
         },
         {
@@ -121,113 +121,200 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Mayor aversión al riesgo ante escalada regional",
-            "en": "Risk-off sentiment on regional escalation"
+            "es": "Mayor tensión en Oriente Medio impulsa demanda de refugio seguro",
+            "en": "Rising Middle East tensions boost safe-haven demand"
           }
         },
         {
-          "asset": "Saudi Arabian equities (Tadawul)",
+          "asset": "EM currencies",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo regional presiona divisas de economías importadoras de energía",
+            "en": "Regional risk pressures energy-importing EM currencies"
+          }
+        },
+        {
+          "asset": "Saudi equities (Tadawul)",
           "direction": "down",
           "magnitude": "high",
           "note": {
-            "es": "Amenaza directa a infraestructura y confianza inversora",
-            "en": "Direct infrastructure threat undermines investor confidence"
-          }
-        },
-        {
-          "asset": "Shipping/freight rates",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Mayor inseguridad en rutas del Mar Rojo encarece fletes",
-            "en": "Increased Red Sea insecurity raises freight costs"
+            "es": "Ataques directos a capital saudí golpean confianza inversora local",
+            "en": "Direct strikes on Saudi capital hit local investor confidence"
           }
         }
       ],
-      "confidence": 92,
+      "confidence": 90,
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "published_at": "2026-12-07",
-      "time": "17h"
+      "published_at": "2026-12-08",
+      "time": "14h"
     },
     {
       "id": 2,
       "tag": "CRITICAL",
       "region": "EU",
       "title": {
-        "es": "Rumanía rechaza las demandas de Rusia de retirar tropas de la OTAN del este de Europa",
-        "en": "Romania rejects Russia's demands for NATO troops to leave Eastern Europe"
+        "es": "Zelensky pide presión sobre Rusia tras la amenaza de Trump de recortar la financiación",
+        "en": "Zelensky urges pressure on Russia after Trump threatens funding cut"
       },
       "summary": {
-        "es": "Rumanía ha rechazado explícitamente las exigencias de Moscú de remodelar la presencia de la OTAN en el flanco oriental, en un momento en que Rusia intenta incluir la arquitectura de seguridad europea en las conversaciones de paz mediadas por EE.UU. sobre Ucrania. Esta postura refleja la fragmentación de las negociaciones y la dificultad de un acuerdo que satisfaga a los aliados del este. Las implicaciones para los mercados europeos de defensa y el euro son significativas.",
-        "en": "Romania has explicitly rejected Moscow's demands to reshape NATO's eastern flank presence, as Russia seeks to fold broader European security architecture into U.S.-brokered Ukraine peace talks. This stance highlights fragmentation in negotiations and the difficulty of any settlement acceptable to Eastern Allies. Implications for European defense spending and the euro remain significant."
+        "es": "El presidente ucraniano Zelensky respondió a la amenaza de Trump de cortar la ayuda a Kyiv si el Congreso no evita el cierre del gobierno antes del viernes, exigiendo que Washington presione a Moscú. Esta dinámica expone la creciente fragilidad del respaldo estadounidense a Ucrania y la posible ruptura del frente occidental de apoyo. Los mercados europeos de defensa, el euro y los activos de riesgo relacionados con la guerra seguirán este desarrollo con atención.",
+        "en": "Ukrainian President Zelensky pushed back against Trump's threat to cut aid to Kyiv tied to a US government shutdown deadline on Friday, redirecting focus toward pressuring Moscow instead. This dynamic exposes the growing fragility of US backing for Ukraine and potential fractures in the Western support coalition. European defense markets, the euro, and war-related risk assets will closely track this development."
       },
       "impact": "high",
       "market_impact": [
+        {
+          "asset": "EUR/USD",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Incertidumbre en ayuda a Ucrania debilita la narrativa de estabilidad europea",
+            "en": "Ukraine aid uncertainty weakens European stability narrative"
+          }
+        },
         {
           "asset": "European defense equities",
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Tensión sostenida impulsa gasto en defensa europeo",
-            "en": "Sustained tension drives European defense spending"
+            "es": "Riesgo de menor apoyo de EEUU impulsa demanda de defensa autónoma europea",
+            "en": "Risk of reduced US support drives European autonomous defense demand"
           }
         },
         {
-          "asset": "EUR/USD",
+          "asset": "US 10Y Treasury",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Estancamiento en paz Ucrania pesa sobre sentimiento euro",
-            "en": "Ukraine peace deadlock weighs on euro sentiment"
-          }
-        },
-        {
-          "asset": "Eastern European sovereign bonds",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Mayor riesgo de seguridad en flanco este presiona yields",
-            "en": "Elevated eastern flank security risk pressures yields"
+            "es": "Riesgo de cierre de gobierno genera presión adicional sobre deuda soberana",
+            "en": "Government shutdown risk adds pressure on sovereign debt"
           }
         }
       ],
-      "confidence": 88,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss",
-      "published_at": "2026-12-07",
+      "confidence": 87,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
+      "published_at": "2026-12-08",
       "time": "1h"
     },
     {
       "id": 3,
-      "tag": "ALERT",
-      "region": "EU",
+      "tag": "CRITICAL",
+      "region": "EURASIA",
       "title": {
-        "es": "La diplomacia germano-china se estanca por tensiones comerciales y el apoyo de Pekín a Rusia",
-        "en": "Germany-China diplomacy stuck on trade tensions, Russia support"
+        "es": "China y Rusia prometen estrechar lazos de seguridad en conversaciones en Pekín",
+        "en": "China and Russia pledge closer security ties at Beijing talks"
       },
       "summary": {
-        "es": "La visita del canciller alemán a Pekín pone de manifiesto el impasse estructural entre la UE y China: desequilibrios comerciales persistentes, restricciones al acceso de tierras raras y el respaldo chino a Rusia en la guerra de Ucrania. Para los mercados, esto implica mayor riesgo de fragmentación en las cadenas de suministro críticas y potenciales medidas comerciales europeas con consecuencias para los sectores industrial y automotriz.",
-        "en": "Germany's foreign minister's visit to Beijing highlights a structural impasse between the EU and China: persistent trade imbalances, rare earth access restrictions, and China's continued support for Russia. For markets, this signals escalating supply chain fragmentation risk and potential European trade measures with consequences for industrial and automotive sectors."
+        "es": "China y Rusia reafirmaron su alianza estratégica en Pekín, oponiéndose conjuntamente al refuerzo militar de Japón y buscando mayor coordinación en la ONU. Este eje sino-ruso refuerza la polarización geopolítica global y complica las perspectivas de resolución del conflicto ucraniano. Los mercados interpretarán este movimiento como un endurecimiento del bloque anti-occidental con implicaciones para la seguridad en el Indo-Pacífico.",
+        "en": "China and Russia reaffirmed their strategic partnership in Beijing, jointly opposing Japan's military build-up and seeking closer coordination at the UN. This Sino-Russian axis deepens global geopolitical polarization and complicates prospects for resolution of the Ukraine conflict. Markets will read this as a hardening of the anti-Western bloc with significant Indo-Pacific security implications."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "European equities (auto/industrial)",
-          "direction": "down",
+          "asset": "Japanese yen",
+          "direction": "mixed",
           "magnitude": "medium",
           "note": {
-            "es": "Tensión comercial UE-China pesa en exportadores europeos",
-            "en": "EU-China trade friction weighs on European exporters"
+            "es": "Oposición sino-rusa al rearme japonés eleva tensión regional en Asia",
+            "en": "Sino-Russian opposition to Japan rearmament raises regional Asia tension"
           }
         },
         {
-          "asset": "Rare earth futures",
+          "asset": "Gold",
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Restricciones chinas a tierras raras elevan precios",
-            "en": "Chinese rare earth restrictions push prices higher"
+            "es": "Mayor polarización geopolítica global refuerza activos de refugio",
+            "en": "Deepening global geopolitical polarization supports safe-haven assets"
+          }
+        },
+        {
+          "asset": "Asian equities",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Señal de bloque sino-ruso pesa sobre mercados regionales asiáticos",
+            "en": "Sino-Russian bloc signal weighs on regional Asian markets"
+          }
+        }
+      ],
+      "confidence": 85,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+      "published_at": "2026-12-08",
+      "time": "<1h"
+    },
+    {
+      "id": 4,
+      "tag": "ALERT",
+      "region": "EU",
+      "title": {
+        "es": "AfD asume el poder en parte de Alemania: primera vez para un partido de extrema derecha desde la Segunda Guerra Mundial",
+        "en": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II"
+      },
+      "summary": {
+        "es": "El partido AfD ganó la jefatura de gobierno del estado de Sajonia-Anhalt, rompiendo ocho décadas de dominio de partidos centristas en la política alemana estatal y federal. Este hito político señala una transformación estructural en el panorama político alemán con implicaciones para la cohesión de la coalición gobernante federal y la política europea. Los mercados vigilarán el impacto sobre la estabilidad política alemana y el proyecto europeo.",
+        "en": "Germany's AfD party secured the premiership of Saxony-Anhalt, breaking eight decades of centrist party dominance of German state and federal politics. This political milestone signals a structural transformation in the German political landscape with implications for federal coalition cohesion and European policy direction. Markets will monitor the impact on German political stability and the broader European project."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "EUR/USD",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Avance de extrema derecha en Alemania genera incertidumbre sobre política europea",
+            "en": "Far-right advance in Germany creates uncertainty over European policy"
+          }
+        },
+        {
+          "asset": "European equities",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Señal política negativa para cohesión UE y estabilidad fiscal alemana",
+            "en": "Negative political signal for EU cohesion and German fiscal stability"
+          }
+        },
+        {
+          "asset": "German Bunds",
+          "direction": "mixed",
+          "magnitude": "low",
+          "note": {
+            "es": "Tensión política interna presiona prima de riesgo de deuda alemana",
+            "en": "Domestic political tension pressures German debt risk premium"
+          }
+        }
+      ],
+      "confidence": 83,
+      "source": "New York Times",
+      "source_url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+      "published_at": "2026-12-08",
+      "time": "<1h"
+    },
+    {
+      "id": 5,
+      "tag": "ALERT",
+      "region": "EU",
+      "title": {
+        "es": "Presupuesto de la Seguridad Social: Lecornu activa el 49.3 y PS y LFI presentan moción de censura",
+        "en": "Social Security budget: Lecornu invokes Article 49.3, PS and LFI file motion of no-confidence"
+      },
+      "summary": {
+        "es": "El primer ministro francés Sébastien Lecornu recurrió al artículo 49.3 de la Constitución para aprobar la primera parte del presupuesto de la Seguridad Social, desencadenando una moción de censura del PS y LFI. El gobierno abandonó la desindexación de las pensiones y apunta a un déficit de la Seguridad Social de 14.000 millones de euros frente a los 21.800 millones de 2026. La inestabilidad política francesa y el deterioro fiscal siguen siendo factores de presión sobre los activos europeos.",
+        "en": "French Prime Minister Sébastien Lecornu invoked Article 49.3 to push through the first part of the Social Security budget, triggering a no-confidence motion from the PS and LFI. The government abandoned pension de-indexation and targets a social security deficit of €14 billion versus €21.8 billion in 2026. Ongoing French political instability and fiscal slippage continue to pressure European assets."
+      },
+      "impact": "medium",
+      "market_impact": [
+        {
+          "asset": "French OATs",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Inestabilidad política y déficit persistente elevan el spread OAT-Bund",
+            "en": "Political instability and persistent deficit widen OAT-Bund spread"
           }
         },
         {
@@ -235,141 +322,63 @@
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Riesgo de escalada comercial debilita perspectiva euro",
-            "en": "Trade escalation risk weakens euro outlook"
-          }
-        }
-      ],
-      "confidence": 85,
-      "source": "Deutsche Welle",
-      "source_url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2026-12-07",
-      "time": "5h"
-    },
-    {
-      "id": 4,
-      "tag": "ALERT",
-      "region": "LATAM",
-      "title": {
-        "es": "Delcy Rodríguez, líder de Venezuela, busca evitar la confrontación con EE.UU.",
-        "en": "Delcy Rodríguez, Venezuela's Leader, Aims to Avoid Confrontation With U.S."
-      },
-      "summary": {
-        "es": "La presidenta interina Delcy Rodríguez señala un giro pragmático en la política exterior venezolana tras la captura de Nicolás Maduro, buscando distensión con Washington. Este cambio de postura abre potenciales implicaciones para las sanciones sobre el petróleo venezolano, el retorno de inversión extranjera en el sector energético y la estabilidad del mercado latinoamericano de crudo. Los mercados de bonos soberanos venezolanos y las empresas petroleras con exposición al país observan de cerca.",
-        "en": "Interim president Delcy Rodríguez signals a pragmatic shift in Venezuelan foreign policy following the capture of Nicolás Maduro, seeking détente with Washington. This posture change carries implications for Venezuelan oil sanctions relief, foreign investment returns to the energy sector, and Latin American crude market dynamics. Venezuelan sovereign bond markets and oil firms with country exposure are watching closely."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "Venezuelan sovereign bonds",
-          "direction": "up",
-          "magnitude": "high",
-          "note": {
-            "es": "Distensión con EE.UU. puede impulsar alivio de sanciones",
-            "en": "U.S. détente may catalyze sanctions relief"
+            "es": "Fragilidad política francesa añade presión bajista sobre el euro",
+            "en": "French political fragility adds downward pressure on the euro"
           }
         },
         {
-          "asset": "Brent crude",
+          "asset": "European equities",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Posible retorno de oferta venezolana presiona crudo",
-            "en": "Potential Venezuelan supply return pressures crude"
-          }
-        },
-        {
-          "asset": "EM currencies (Latin America)",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Estabilización venezolana mejora sentimiento regional",
-            "en": "Venezuelan stabilization improves regional sentiment"
+            "es": "Riesgo político en Francia pesa sobre el sentimiento inversor europeo",
+            "en": "French political risk weighs on broader European investor sentiment"
           }
         }
       ],
-      "confidence": 82,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-      "published_at": "2026-12-07",
-      "time": "4h"
-    },
-    {
-      "id": 5,
-      "tag": "WATCH",
-      "region": "APAC",
-      "title": {
-        "es": "Corea del Norte pide a sus ciudadanos financiar colectivamente la construcción de buques de guerra",
-        "en": "North Korea calls on its citizens to crowdfund warship construction"
-      },
-      "summary": {
-        "es": "Pyongyang ha lanzado una campaña de financiación ciudadana para la construcción de buques de guerra, señal de la presión económica extrema a la que está sometido el régimen y su determinación de expandir la capacidad naval a pesar de las sanciones. Esta medida indica que la modernización militar norcoreana continúa a ritmo acelerado, con potenciales implicaciones para la estabilidad en el Mar Amarillo y el estrecho de Corea, así como para la postura defensiva de Corea del Sur y Japón.",
-        "en": "Pyongyang has launched a citizen crowdfunding campaign for warship construction, signaling extreme economic pressure on the regime alongside its determination to expand naval capacity despite sanctions. This indicates North Korean military modernization continues at pace, with implications for Yellow Sea and Korean Strait stability and the defensive posture of South Korea and Japan."
-      },
-      "impact": "medium",
-      "market_impact": [
-        {
-          "asset": "South Korean equities (KOSPI)",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Escalada naval DPRK añade prima de riesgo a Corea del Sur",
-            "en": "DPRK naval buildup adds risk premium to South Korea"
-          }
-        },
-        {
-          "asset": "Japanese defense equities",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Amenaza naval norcoreana apoya gasto defensivo japonés",
-            "en": "North Korean naval threat supports Japanese defense spending"
-          }
-        }
-      ],
-      "confidence": 72,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-      "published_at": "2026-12-07",
-      "time": "12h"
+      "confidence": 78,
+      "source": "Le Monde",
+      "source_url": "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-sebastien-lecornu-engage-par-un-49-3-la-responsabilite-de-son-gouvernement-sur-la-premiere-partie-du-texte-le-ps-et-lfi-deposent-une-motion-de-censure_6819389_823448.html",
+      "published_at": "2026-12-08",
+      "time": "<1h"
     },
     {
       "id": 6,
       "tag": "WATCH",
-      "region": "EU",
+      "region": "APAC",
       "title": {
-        "es": "Los fabricantes de drones británicos aspiran a crecer pero se enredan en la burocracia",
-        "en": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape"
+        "es": "Corea del Norte ordena a sus ciudadanos usar una app para donar a la construcción de buques de guerra",
+        "en": "North Koreans told to use app to donate for warships"
       },
       "summary": {
-        "es": "Empresas y emprendedores del sector de defensa en el Reino Unido señalan que la regulación excesiva frena la inversión en drones y sistemas autónomos en un momento de alta demanda geopolítica. La incapacidad de escalar la industria de defensa nacional constituye un riesgo de dependencia estratégica y una oportunidad perdida en la carrera tecnológica de seguridad europea. Las implicaciones afectan a cadenas de suministro de defensa y al atractivo inversor del sector en UK.",
-        "en": "UK defense sector entrepreneurs signal that excessive regulation is hampering investment in drones and autonomous systems at a time of acute geopolitical demand. Failure to scale domestic defense industry represents a strategic dependency risk and a missed opportunity in the European security technology race. Implications span defense supply chains and UK sector investment attractiveness."
+        "es": "Corea del Norte está movilizando contribuciones forzadas de la población a través de una aplicación para financiar la construcción de nuevos buques de guerra, en un contexto de expansión militar acelerada. Esta medida refleja la presión fiscal interna del régimen y su determinación de expandir capacidades navales pese al aislamiento económico. El patrón sugiere una escalada planificada de la proyección de poder marítimo norcoreano con implicaciones para la seguridad regional.",
+        "en": "North Korea is mobilizing forced public contributions via an app to finance warship construction, amid an accelerated military expansion drive. This measure reflects the regime's internal fiscal pressures and its determination to expand naval capabilities despite economic isolation. The pattern suggests a planned escalation of North Korean maritime power projection with regional security implications."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "UK defense equities",
-          "direction": "mixed",
-          "magnitude": "low",
-          "note": {
-            "es": "Trabas regulatorias limitan upside en defensa UK",
-            "en": "Regulatory barriers cap upside for UK defense stocks"
-          }
-        },
-        {
-          "asset": "GBP/USD",
+          "asset": "South Korean won (KRW)",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Pérdida de competitividad tecnológica pesa en libra",
-            "en": "Loss of tech competitiveness weighs on sterling"
+            "es": "Señales de expansión militar norcoreana generan presión sobre activos surcoreanos",
+            "en": "North Korean military expansion signals pressure South Korean assets"
+          }
+        },
+        {
+          "asset": "Asian defense equities",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "Amenaza naval norcoreana apoya demanda regional de defensa",
+            "en": "North Korean naval threat supports regional defense demand"
           }
         }
       ],
       "confidence": 68,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
-      "published_at": "2026-12-07",
+      "source": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08",
       "time": "13h"
     }
   ],
