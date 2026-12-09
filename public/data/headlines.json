@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:36:37.330Z",
+  "generated_at": "2026-12-09T19:54:52.541Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -98,12 +98,12 @@
       "tag": "CRITICAL",
       "region": "MENA",
       "title": {
-        "es": "Los hutíes atacan la Torre Al Faisaliah de Riad y una planta eléctrica en la isla saudí de Farasan",
-        "en": "Houthis strike Riyadh's Al Faisaliah Tower and power plant on Saudi resort island"
+        "es": "Los hutíes golpean la Torre Kingdom de Arabia Saudí en el último ataque a Riad",
+        "en": "Houthis hit Saudi Arabia's Kingdom Tower in latest attack on Riyadh"
       },
       "summary": {
-        "es": "Los hutíes respaldados por Irán atacaron un rascacielos emblemático en Riad y una planta eléctrica en la isla de Farasan en el Mar Rojo, escalando significativamente las tensiones en la región. El ataque a infraestructura crítica y simbólica saudí eleva el riesgo de una respuesta militar saudí y amenaza la estabilidad del suministro energético regional. Los mercados de energía y activos de refugio reaccionarán ante esta escalada que involucra directamente a Arabia Saudita.",
-        "en": "Iran-backed Houthis struck a landmark Riyadh skyscraper and a power plant on Saudi Arabia's Farasan Island in the Red Sea, representing a significant escalation in the conflict. The attack on symbolic and critical Saudi infrastructure raises the risk of a Saudi military response and threatens regional energy supply stability. Energy markets and safe-haven assets are likely to react to this direct targeting of Saudi territory."
+        "es": "Los rebeldes hutíes respaldados por Irán atacaron la Torre Kingdom, uno de los rascacielos más emblemáticos de Riad, hiriendo a 13 personas en el segundo ataque a un rascacielos de la capital en una semana. La escalada marca una nueva fase de riesgo para la infraestructura simbólica y comercial saudí, con implicaciones directas para la prima de riesgo energético regional. Los mercados de petróleo y los activos del Golfo deberán incorporar un riesgo geopolítico más elevado y persistente.",
+        "en": "Iran-backed Houthi rebels struck Kingdom Tower, one of Riyadh's most iconic skyscrapers, injuring 13 people in the second attack on a Saudi capital skyscraper in a week. The escalation marks a new phase of risk to Saudi Arabia's symbolic and commercial infrastructure, with direct implications for regional energy risk premiums. Oil markets and Gulf assets will need to price a higher, more persistent geopolitical risk."
       },
       "impact": "high",
       "market_impact": [
@@ -112,8 +112,8 @@
           "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Escalada en Arabia Saudita eleva prima de riesgo geopolítico del petróleo",
-            "en": "Saudi escalation raises oil geopolitical risk premium"
+            "es": "Escalada en el Golfo eleva prima de riesgo energético",
+            "en": "Gulf escalation lifts energy risk premium"
           }
         },
         {
@@ -121,8 +121,74 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Mayor tensión en Oriente Medio impulsa demanda de refugio seguro",
-            "en": "Rising Middle East tensions boost safe-haven demand"
+            "es": "Demanda de refugio seguro por tensión en Oriente Medio",
+            "en": "Safe-haven demand on Middle East tension"
+          }
+        },
+        {
+          "asset": "Saudi Tadawul equities",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo de seguridad pesa sobre activos saudíes",
+            "en": "Security risk weighs on Saudi assets"
+          }
+        },
+        {
+          "asset": "EM currencies",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Aversión al riesgo global afecta divisas emergentes",
+            "en": "Global risk-off pressures EM currencies"
+          }
+        }
+      ],
+      "confidence": 88,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "published_at": "2026-12-09",
+      "time": "<1h"
+    },
+    {
+      "id": 2,
+      "tag": "CRITICAL",
+      "region": "US",
+      "title": {
+        "es": "La Fed sube las tasas de interés mientras Trump exige un recorte",
+        "en": "Fed raises interest rates as Trump demands a cut"
+      },
+      "summary": {
+        "es": "La Reserva Federal elevó las tasas de interés en su última reunión del año, en abierta contradicción con las presiones públicas de la Casa Blanca para recortarlas. Esta divergencia institucional entre la Fed y el ejecutivo de Trump agudiza la incertidumbre sobre la independencia del banco central, con repercusiones directas sobre el dólar, los bonos del Tesoro y el crédito global. Los mercados deberán evaluar el riesgo político sobre la política monetaria estadounidense.",
+        "en": "The Federal Reserve raised interest rates at its final meeting of the year, in open contradiction to public pressure from the White House to cut them. This institutional divergence between the Fed and the Trump administration sharpens uncertainty over central bank independence, with direct repercussions for the dollar, Treasuries, and global credit. Markets must now price political risk into US monetary policy."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "US 10Y Treasury",
+          "direction": "up",
+          "magnitude": "high",
+          "note": {
+            "es": "Subida de tasas eleva rendimientos del bono a 10 años",
+            "en": "Rate hike pushes 10Y Treasury yields higher"
+          }
+        },
+        {
+          "asset": "EUR/USD",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Dólar se fortalece ante diferencial de tasas ampliado",
+            "en": "Dollar strengthens on widened rate differential"
+          }
+        },
+        {
+          "asset": "Gold",
+          "direction": "mixed",
+          "magnitude": "medium",
+          "note": {
+            "es": "Tensión Fed-Casa Blanca crea incertidumbre de doble vía",
+            "en": "Fed-White House tension creates two-way uncertainty"
           }
         },
         {
@@ -130,256 +196,190 @@
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Riesgo regional presiona divisas de economías importadoras de energía",
-            "en": "Regional risk pressures energy-importing EM currencies"
-          }
-        },
-        {
-          "asset": "Saudi equities (Tadawul)",
-          "direction": "down",
-          "magnitude": "high",
-          "note": {
-            "es": "Ataques directos a capital saudí golpean confianza inversora local",
-            "en": "Direct strikes on Saudi capital hit local investor confidence"
+            "es": "Dólar más alto presiona divisas de mercados emergentes",
+            "en": "Higher dollar pressures emerging market currencies"
           }
         }
       ],
-      "confidence": 90,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "published_at": "2026-12-08",
-      "time": "14h"
+      "confidence": 92,
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09",
+      "time": "<1h"
     },
     {
-      "id": 2,
-      "tag": "CRITICAL",
+      "id": 3,
+      "tag": "ALERT",
       "region": "EU",
       "title": {
-        "es": "Zelensky pide presión sobre Rusia tras la amenaza de Trump de recortar la financiación",
-        "en": "Zelensky urges pressure on Russia after Trump threatens funding cut"
+        "es": "Trump insiste en que Putin quiere la paz. Europa no lo cree.",
+        "en": "Trump Insists Putin Wants Peace. Europe Isn't Buying It."
       },
       "summary": {
-        "es": "El presidente ucraniano Zelensky respondió a la amenaza de Trump de cortar la ayuda a Kyiv si el Congreso no evita el cierre del gobierno antes del viernes, exigiendo que Washington presione a Moscú. Esta dinámica expone la creciente fragilidad del respaldo estadounidense a Ucrania y la posible ruptura del frente occidental de apoyo. Los mercados europeos de defensa, el euro y los activos de riesgo relacionados con la guerra seguirán este desarrollo con atención.",
-        "en": "Ukrainian President Zelensky pushed back against Trump's threat to cut aid to Kyiv tied to a US government shutdown deadline on Friday, redirecting focus toward pressuring Moscow instead. This dynamic exposes the growing fragility of US backing for Ukraine and potential fractures in the Western support coalition. European defense markets, the euro, and war-related risk assets will closely track this development."
+        "es": "Los líderes europeos están dispuestos a poner fin a la guerra en Ucrania pero rechazan los términos de Moscú, y pese a las garantías de Trump, preparan planes para continuar el conflicto. La divergencia transatlántica sobre la estrategia de paz profundiza la fractura entre Washington y Bruselas, con consecuencias para el gasto en defensa europeo, la cohesión de la OTAN y los activos de riesgo del continente. La incertidumbre prolongada sobre el fin del conflicto mantiene elevada la prima de riesgo en Europa del Este.",
+        "en": "European leaders are willing to end the war in Ukraine but reject Moscow's terms, and despite Trump's assurances, are making plans for continued fighting. The transatlantic divergence over peace strategy deepens the fracture between Washington and Brussels, with consequences for European defense spending, NATO cohesion, and continental risk assets. Prolonged uncertainty over the conflict's end keeps Eastern European risk premiums elevated."
       },
       "impact": "high",
       "market_impact": [
+        {
+          "asset": "European equities",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo de conflicto prolongado pesa sobre mercados europeos",
+            "en": "Prolonged conflict risk weighs on European markets"
+          }
+        },
         {
           "asset": "EUR/USD",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Incertidumbre en ayuda a Ucrania debilita la narrativa de estabilidad europea",
-            "en": "Ukraine aid uncertainty weakens European stability narrative"
+            "es": "Fractura transatlántica y riesgo bélico presionan el euro",
+            "en": "Transatlantic rift and war risk pressure the euro"
           }
         },
         {
-          "asset": "European defense equities",
+          "asset": "Defense sector equities (EU)",
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Riesgo de menor apoyo de EEUU impulsa demanda de defensa autónoma europea",
-            "en": "Risk of reduced US support drives European autonomous defense demand"
-          }
-        },
-        {
-          "asset": "US 10Y Treasury",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Riesgo de cierre de gobierno genera presión adicional sobre deuda soberana",
-            "en": "Government shutdown risk adds pressure on sovereign debt"
-          }
-        }
-      ],
-      "confidence": 87,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
-      "published_at": "2026-12-08",
-      "time": "1h"
-    },
-    {
-      "id": 3,
-      "tag": "CRITICAL",
-      "region": "EURASIA",
-      "title": {
-        "es": "China y Rusia prometen estrechar lazos de seguridad en conversaciones en Pekín",
-        "en": "China and Russia pledge closer security ties at Beijing talks"
-      },
-      "summary": {
-        "es": "China y Rusia reafirmaron su alianza estratégica en Pekín, oponiéndose conjuntamente al refuerzo militar de Japón y buscando mayor coordinación en la ONU. Este eje sino-ruso refuerza la polarización geopolítica global y complica las perspectivas de resolución del conflicto ucraniano. Los mercados interpretarán este movimiento como un endurecimiento del bloque anti-occidental con implicaciones para la seguridad en el Indo-Pacífico.",
-        "en": "China and Russia reaffirmed their strategic partnership in Beijing, jointly opposing Japan's military build-up and seeking closer coordination at the UN. This Sino-Russian axis deepens global geopolitical polarization and complicates prospects for resolution of the Ukraine conflict. Markets will read this as a hardening of the anti-Western bloc with significant Indo-Pacific security implications."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "Japanese yen",
-          "direction": "mixed",
-          "magnitude": "medium",
-          "note": {
-            "es": "Oposición sino-rusa al rearme japonés eleva tensión regional en Asia",
-            "en": "Sino-Russian opposition to Japan rearmament raises regional Asia tension"
-          }
-        },
-        {
-          "asset": "Gold",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Mayor polarización geopolítica global refuerza activos de refugio",
-            "en": "Deepening global geopolitical polarization supports safe-haven assets"
-          }
-        },
-        {
-          "asset": "Asian equities",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Señal de bloque sino-ruso pesa sobre mercados regionales asiáticos",
-            "en": "Sino-Russian bloc signal weighs on regional Asian markets"
+            "es": "Europa incrementa gasto en defensa ante guerra prolongada",
+            "en": "Europe raises defense spending amid prolonged war"
           }
         }
       ],
       "confidence": 85,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
-      "published_at": "2026-12-08",
-      "time": "<1h"
+      "source": "New York Times",
+      "source_url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+      "published_at": "2026-12-09",
+      "time": "7h"
     },
     {
       "id": 4,
       "tag": "ALERT",
-      "region": "EU",
+      "region": "APAC",
       "title": {
-        "es": "AfD asume el poder en parte de Alemania: primera vez para un partido de extrema derecha desde la Segunda Guerra Mundial",
-        "en": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II"
+        "es": "Megaspeed niega vínculos con hombre acusado de desviar chips Nvidia hacia China",
+        "en": "Megaspeed denies links to man accused of diverting Nvidia chips to China"
       },
       "summary": {
-        "es": "El partido AfD ganó la jefatura de gobierno del estado de Sajonia-Anhalt, rompiendo ocho décadas de dominio de partidos centristas en la política alemana estatal y federal. Este hito político señala una transformación estructural en el panorama político alemán con implicaciones para la cohesión de la coalición gobernante federal y la política europea. Los mercados vigilarán el impacto sobre la estabilidad política alemana y el proyecto europeo.",
-        "en": "Germany's AfD party secured the premiership of Saxony-Anhalt, breaking eight decades of centrist party dominance of German state and federal politics. This political milestone signals a structural transformation in the German political landscape with implications for federal coalition cohesion and European policy direction. Markets will monitor the impact on German political stability and the broader European project."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "EUR/USD",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Avance de extrema derecha en Alemania genera incertidumbre sobre política europea",
-            "en": "Far-right advance in Germany creates uncertainty over European policy"
-          }
-        },
-        {
-          "asset": "European equities",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Señal política negativa para cohesión UE y estabilidad fiscal alemana",
-            "en": "Negative political signal for EU cohesion and German fiscal stability"
-          }
-        },
-        {
-          "asset": "German Bunds",
-          "direction": "mixed",
-          "magnitude": "low",
-          "note": {
-            "es": "Tensión política interna presiona prima de riesgo de deuda alemana",
-            "en": "Domestic political tension pressures German debt risk premium"
-          }
-        }
-      ],
-      "confidence": 83,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
-      "published_at": "2026-12-08",
-      "time": "<1h"
-    },
-    {
-      "id": 5,
-      "tag": "ALERT",
-      "region": "EU",
-      "title": {
-        "es": "Presupuesto de la Seguridad Social: Lecornu activa el 49.3 y PS y LFI presentan moción de censura",
-        "en": "Social Security budget: Lecornu invokes Article 49.3, PS and LFI file motion of no-confidence"
-      },
-      "summary": {
-        "es": "El primer ministro francés Sébastien Lecornu recurrió al artículo 49.3 de la Constitución para aprobar la primera parte del presupuesto de la Seguridad Social, desencadenando una moción de censura del PS y LFI. El gobierno abandonó la desindexación de las pensiones y apunta a un déficit de la Seguridad Social de 14.000 millones de euros frente a los 21.800 millones de 2026. La inestabilidad política francesa y el deterioro fiscal siguen siendo factores de presión sobre los activos europeos.",
-        "en": "French Prime Minister Sébastien Lecornu invoked Article 49.3 to push through the first part of the Social Security budget, triggering a no-confidence motion from the PS and LFI. The government abandoned pension de-indexation and targets a social security deficit of €14 billion versus €21.8 billion in 2026. Ongoing French political instability and fiscal slippage continue to pressure European assets."
+        "es": "Una empresa niega estar vinculada a un individuo acusado de redirigir chips Nvidia hacia China, en un caso que pone de relieve la persistencia del contrabando tecnológico para eludir los controles de exportación estadounidenses. El incidente subraya la vulnerabilidad de los regímenes de control de exportaciones de semiconductores y las presiones sobre la cadena de suministro de IA en el contexto de la rivalidad tecnológica EE.UU.-China. Las acciones de Nvidia y el sector de semiconductores podrían verse afectadas por mayor escrutinio regulatorio.",
+        "en": "A company denies links to an individual accused of diverting Nvidia chips to China, a case that highlights the persistence of technology smuggling to circumvent US export controls. The incident underscores the vulnerability of semiconductor export control regimes and pressures on the AI supply chain amid the US-China tech rivalry. Nvidia shares and the semiconductor sector could face increased regulatory scrutiny."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "French OATs",
+          "asset": "Nvidia (NVDA)",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Inestabilidad política y déficit persistente elevan el spread OAT-Bund",
-            "en": "Political instability and persistent deficit widen OAT-Bund spread"
+            "es": "Mayor escrutinio regulatorio sobre exportaciones de chips",
+            "en": "Heightened regulatory scrutiny on chip exports"
           }
         },
         {
-          "asset": "EUR/USD",
+          "asset": "Philadelphia Semiconductor Index (SOX)",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Fragilidad política francesa añade presión bajista sobre el euro",
-            "en": "French political fragility adds downward pressure on the euro"
+            "es": "Riesgo de restricciones adicionales pesa sobre el sector",
+            "en": "Risk of additional restrictions weighs on sector"
           }
         },
         {
-          "asset": "European equities",
-          "direction": "down",
+          "asset": "Chinese tech equities",
+          "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Riesgo político en Francia pesa sobre el sentimiento inversor europeo",
-            "en": "French political risk weighs on broader European investor sentiment"
+            "es": "Acceso limitado a chips avanzados afecta competitividad",
+            "en": "Limited access to advanced chips affects competitiveness"
           }
         }
       ],
       "confidence": 78,
-      "source": "Le Monde",
-      "source_url": "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-sebastien-lecornu-engage-par-un-49-3-la-responsabilite-de-son-gouvernement-sur-la-premiere-partie-du-texte-le-ps-et-lfi-deposent-une-motion-de-censure_6819389_823448.html",
-      "published_at": "2026-12-08",
-      "time": "<1h"
+      "source": "BBC Business",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09",
+      "time": "2h"
     },
     {
-      "id": 6,
+      "id": 5,
       "tag": "WATCH",
-      "region": "APAC",
+      "region": "AFRICA",
       "title": {
-        "es": "Corea del Norte ordena a sus ciudadanos usar una app para donar a la construcción de buques de guerra",
-        "en": "North Koreans told to use app to donate for warships"
+        "es": "Civiles heridos en ataques en el este del Congo",
+        "en": "Civilians wounded in strikes on eastern DRC"
       },
       "summary": {
-        "es": "Corea del Norte está movilizando contribuciones forzadas de la población a través de una aplicación para financiar la construcción de nuevos buques de guerra, en un contexto de expansión militar acelerada. Esta medida refleja la presión fiscal interna del régimen y su determinación de expandir capacidades navales pese al aislamiento económico. El patrón sugiere una escalada planificada de la proyección de poder marítimo norcoreano con implicaciones para la seguridad regional.",
-        "en": "North Korea is mobilizing forced public contributions via an app to finance warship construction, amid an accelerated military expansion drive. This measure reflects the regime's internal fiscal pressures and its determination to expand naval capabilities despite economic isolation. The pattern suggests a planned escalation of North Korean maritime power projection with regional security implications."
+        "es": "Nuevos ataques en Luvungi, en el este de la República Democrática del Congo, hirieron a civiles y dañaron viviendas, en el contexto del conflicto armado vinculado al movimiento M23 respaldado por Ruanda. La escalada continua en el este del Congo mantiene la presión sobre las cadenas de suministro de minerales críticos —coltán, cobalto— con implicaciones directas para las industrias de baterías y tecnología globales. Los inversores en transición energética y cadenas de suministro de vehículos eléctricos deben monitorear el riesgo de disrupciones.",
+        "en": "New strikes in Luvungi, eastern Democratic Republic of the Congo, wounded civilians and damaged homes, amid the armed conflict linked to the Rwanda-backed M23 movement. The continued escalation in eastern DRC maintains pressure on critical mineral supply chains — coltan, cobalt — with direct implications for global battery and technology industries. Investors in energy transition and EV supply chains must monitor disruption risk."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "South Korean won (KRW)",
-          "direction": "down",
-          "magnitude": "low",
+          "asset": "Cobalt futures",
+          "direction": "up",
+          "magnitude": "medium",
           "note": {
-            "es": "Señales de expansión militar norcoreana generan presión sobre activos surcoreanos",
-            "en": "North Korean military expansion signals pressure South Korean assets"
+            "es": "Conflicto en DRC amenaza suministro global de cobalto",
+            "en": "DRC conflict threatens global cobalt supply"
           }
         },
         {
-          "asset": "Asian defense equities",
-          "direction": "up",
+          "asset": "EV/battery sector equities",
+          "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Amenaza naval norcoreana apoya demanda regional de defensa",
-            "en": "North Korean naval threat supports regional defense demand"
+            "es": "Riesgo de disrupciones en insumos clave para baterías",
+            "en": "Risk of disruptions to key battery inputs"
           }
         }
       ],
-      "confidence": 68,
-      "source": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-08",
-      "time": "13h"
+      "confidence": 74,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
+      "published_at": "2026-12-09",
+      "time": "2h"
+    },
+    {
+      "id": 6,
+      "tag": "WATCH",
+      "region": "GLOBAL",
+      "title": {
+        "es": "Cumbre del G20: ¿Puede superar las crecientes divisiones geopolíticas?",
+        "en": "G20 summit: Can it overcome growing geopolitical divisions?"
+      },
+      "summary": {
+        "es": "Expertos advierten que el G20 sigue siendo vital para la cooperación económica global, pero las disputas comerciales y tensiones geopolíticas en profundización cuestionan su capacidad para producir resultados significativos. El fracaso del G20 en alcanzar acuerdos concretos sobre comercio, deuda soberana o clima agravaría la fragmentación económica global y la incertidumbre para los mercados. Las conclusiones de la cumbre serán una señal clave sobre el estado de la coordinación multilateral en 2026.",
+        "en": "Experts warn that the G20 remains vital for global economic cooperation, but deepening trade disputes and geopolitical tensions question its ability to deliver meaningful results. A failure of the G20 to reach concrete agreements on trade, sovereign debt, or climate would aggravate global economic fragmentation and market uncertainty. Summit conclusions will be a key signal of the state of multilateral coordination in 2026."
+      },
+      "impact": "medium",
+      "market_impact": [
+        {
+          "asset": "Global equities",
+          "direction": "mixed",
+          "magnitude": "low",
+          "note": {
+            "es": "Falta de acuerdos G20 profundiza fragmentación económica global",
+            "en": "G20 failure to agree deepens global economic fragmentation"
+          }
+        },
+        {
+          "asset": "EM currencies",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Incertidumbre multilateral pesa sobre mercados emergentes",
+            "en": "Multilateral uncertainty weighs on emerging markets"
+          }
+        }
+      ],
+      "confidence": 63,
+      "source": "Deutsche Welle",
+      "source_url": "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf",
+      "published_at": "2026-12-09",
+      "time": "8h"
     }
   ],
   "market_updated_at": "2026-12-09T19:30:37.155Z"
