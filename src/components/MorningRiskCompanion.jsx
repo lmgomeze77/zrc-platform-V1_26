@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { C } from "../theme/palette";
 
-const API = "https://zenith-risecapital.lmgomeze77.workers.dev/api/georisk-morning-risk";
+export const MORNING_RISK_API = "https://zenith-risecapital.lmgomeze77.workers.dev/api/georisk-morning-risk";
 const BODY = "var(--zrc-font-body, 'Outfit', sans-serif)";
 
 export default function MorningRiskCompanion({ lang = "es" }) {
@@ -11,7 +11,7 @@ export default function MorningRiskCompanion({ lang = "es" }) {
   const [windowDays, setWindowDays] = useState(30);
   useEffect(() => {
     const controller = new AbortController();
-    fetch(API, { signal: controller.signal }).then(r => {
+    fetch(MORNING_RISK_API, { signal: controller.signal }).then(r => {
       if (!r.ok) throw new Error("Morning Intelligence feed unavailable");
       return r.json();
     }).then(setResult).catch(e => { if (e.name !== "AbortError") setError(true); });

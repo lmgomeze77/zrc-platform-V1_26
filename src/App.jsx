@@ -1,6 +1,7 @@
 import { IcLocaleProvider } from "./pages/innercircle/icLocale";
 import { useState, useEffect, useRef, useCallback, createContext, useContext, lazy, Suspense, Component } from "react";
 import GeoRiskDashboard from "./pages/intelligence/GeoRiskDashboard";
+import { MORNING_RISK_API } from "./components/MorningRiskCompanion";
 import Observatory, { ObservatoryReader, OBSERVATORY_PUBLICATIONS } from "./pages/intelligence/Observatory";
 import RealEstateVisor from "./pages/labs/RealEstateVisor";
 import FinancialIntelligenceSystem from "./pages/labs/FinancialIntelligenceSystem";
@@ -215,18 +216,18 @@ const LEGAL_TEXT = {
 
 const T = {
   es: {
-    nav: ["Observatorio", "Intelligence", "GeoRisk Index", "World Map", "Oportunidades", "Asesoramiento", "Academia", "Inner Circle"],
+    nav: ["Observatorio", "Toolkit", "GeoRisk Index", "World Map", "Oportunidades", "Asesoramiento", "Academia", "Inner Circle", "Morning Intelligence"],
     hero: {
-      tag: "ASESORAMIENTO CORPORATIVO · ZENITH RISE CAPITAL",
-      h1: "Vender tu empresa, captar capital o preparar su crecimiento",
-      sub: "Te ayudamos a preparar y negociar operaciones empresariales e inmobiliarias. Nuestro Observatorio muestra cómo los cambios en el mundo pueden afectar a tu negocio.",
-      cta1: "Hablar de una operación",
-      cta2: "Explorar el Observatorio",
-      paths: [
-        { eyebrow: "01 · ASESORAMIENTO", title: "Preparar una operación", text: "Compraventa de empresas, captación de capital y crecimiento.", target: "advisory" },
-        { eyebrow: "02 · OPORTUNIDADES", title: "Explorar operaciones", text: "Empresas y activos inmobiliarios. Información bajo solicitud.", target: "brokerage" },
-        { eyebrow: "03 · INTELLIGENCE", title: "Analizar el impacto", text: "Analiza escenarios de riesgo y prevé necesidades de caja.", target: "intelligence" },
-      ],
+      tag: "ZRC INTELLIGENCE",
+      h1: "Inteligencia macroeconómica y geopolítica para decidir dónde invertir y cómo crecer.",
+      sub: "Sigue los cambios que afectan a tu negocio y mide su impacto en costes, caja y valoración.",
+      cta1: "Explorar el Observatorio",
+      cta2: "Ver las herramientas",
+      label: "Inteligencia ZRC",
+      observatory: { eyebrow: "01 · ACCESO ABIERTO", title: "Observatorio Macro-Geopolítico", text: "Indicadores, mapas y fichas país con fuentes y metodología.", cta: "Abrir el Observatorio" },
+      morning: { eyebrow: "02 · BRIEFING DIARIO", title: "Morning Intelligence", text: "Qué ha cambiado, por qué importa y qué conviene vigilar.", cta: "Ver el briefing" },
+      toolkit: { eyebrow: "03 · APLICACIONES", title: "Intelligence Toolkit", text: "Compara países, simula escenarios y mide el impacto financiero.", question: "¿Qué pasa si el tránsito se alarga 15 días?", example: "Caso ilustrativo: a 8.000 € al día, son 120.000 € adicionales inmovilizados en circulante." },
+      advisory: { eyebrow: "TRABAJO A MEDIDA", title: "Corporate Advisory", text: "M&A, captación de capital y expansión internacional.", cta: "Ver asesoramiento" },
     },
     obs: {
       label: "01 — OBSERVATORIO GEOPOLÍTICO",
@@ -309,18 +310,18 @@ const T = {
     live: "EN VIVO",
   },
   en: {
-    nav: ["Observatory", "Intelligence", "GeoRisk Index", "World Map", "Opportunities", "Advisory", "Academia", "Inner Circle"],
+    nav: ["Observatory", "Toolkit", "GeoRisk Index", "World Map", "Opportunities", "Advisory", "Academia", "Inner Circle", "Morning Intelligence"],
     hero: {
-      tag: "CORPORATE ADVISORY · ZENITH RISE CAPITAL",
-      h1: "Sell your business, raise capital or plan for growth",
-      sub: "We help you prepare and negotiate business and real estate transactions. Our Observatory explains how global developments can affect your business.",
-      cta1: "Discuss a transaction",
-      cta2: "Explore the Observatory",
-      paths: [
-        { eyebrow: "01 · ADVISORY", title: "Prepare a transaction", text: "Business sales and acquisitions, fundraising and growth.", target: "advisory" },
-        { eyebrow: "02 · OPPORTUNITIES", title: "Explore opportunities", text: "Businesses and real estate assets. Further details on request.", target: "brokerage" },
-        { eyebrow: "03 · INTELLIGENCE", title: "Assess the impact", text: "Test risk scenarios and forecast cash needs.", target: "intelligence" },
-      ],
+      tag: "ZRC INTELLIGENCE",
+      h1: "Macroeconomic and geopolitical intelligence for investment and growth decisions.",
+      sub: "Track the changes that affect your business and measure their impact on costs, cash flow and valuation.",
+      cta1: "Explore the Observatory",
+      cta2: "Explore the Toolkit",
+      label: "ZRC Intelligence",
+      observatory: { eyebrow: "01 · OPEN ACCESS", title: "Macro & Geopolitical Observatory", text: "Indicators, maps and country profiles with sources and methodology.", cta: "Open the Observatory" },
+      morning: { eyebrow: "02 · DAILY BRIEFING", title: "Morning Intelligence", text: "What changed, why it matters and what to watch next.", cta: "Read the briefing" },
+      toolkit: { eyebrow: "03 · APPLICATIONS", title: "Intelligence Toolkit", text: "Compare countries, test scenarios and quantify the financial impact.", question: "What if transit takes 15 days longer?", example: "Illustrative case: at €8,000 a day, an additional €120,000 is tied up in working capital." },
+      advisory: { eyebrow: "TAILORED ADVICE", title: "Corporate Advisory", text: "M&A, fundraising and international expansion.", cta: "Explore advisory services" },
     },
     obs: {
       label: "01 — GEOPOLITICAL OBSERVATORY",
@@ -1076,14 +1077,16 @@ const MarketTicker = ({ lang }) => {
   );
 };
 
+const MORNING_HOME = "https://zenith-news-room.netlify.app/";
+
 const Nav = ({ lang, setLang, onNav }) => {
   const { user, openLogin, logout, openPricing } = useAuth();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
-  const ids = ["observatory", "intelligence", "georisk-index", "mapa-geopolitico", "brokerage", "advisory", "academia", "inner-circle"];
-  const primaryNav = [5, 4, 0, 1, 6];
-  const secondaryNav = [7, 2, 3];
+  const ids = ["observatory", "intelligence", "georisk-index", "mapa-geopolitico", "brokerage", "advisory", "academia", "inner-circle", "morning-intelligence"];
+  const primaryNav = [0, 8, 1, 5];
+  const secondaryNav = [4, 6, 7, 2, 3];
   const labels = T[lang].nav;
 
   useEffect(() => {
@@ -1112,7 +1115,11 @@ const Nav = ({ lang, setLang, onNav }) => {
   };
 
   const go = (id) => { onNav(id); setMobileOpen(false); setMoreOpen(false); };
-  const renderNavItem = (index, extraClass = "") => (
+  const renderNavItem = (index, extraClass = "") => ids[index] === "morning-intelligence" ? (
+    <a key={ids[index]} className={`zrc-nav-link ${extraClass}`.trim()} href={MORNING_HOME} target="_blank" rel="noopener noreferrer" onClick={() => { setMobileOpen(false); setMoreOpen(false); }}>
+      {labels[index]}
+    </a>
+  ) : (
     <button key={ids[index]} className={`zrc-nav-link ${extraClass}`.trim()} onClick={() => go(ids[index])}>
       {labels[index]}
     </button>
@@ -1170,9 +1177,41 @@ const Nav = ({ lang, setLang, onNav }) => {
   );
 };
 
-const Hero = ({ lang, onNav, onContact }) => {
+const Hero = ({ lang, onNav }) => {
   const t = T[lang].hero;
   const es = lang === "es";
+  const [signals, setSignals] = useState({});
+  useEffect(() => {
+    const controller = new AbortController();
+    const get = path => fetch(path, { signal: controller.signal }).then(r => {
+      if (!r.ok) throw new Error("Signal unavailable");
+      return r.json();
+    });
+    get("/data/georisk-fred-cpi.json").then(data => {
+      const byDate = new Map((data.points || [])
+        .filter(p => /^\d{4}-\d{2}-01$/.test(p.date) && Number.isFinite(p.value) && p.value > 0)
+        .map(p => [p.date, p.value]));
+      const date = [...byDate.keys()].sort().at(-1);
+      const prior = date && byDate.get(String(Number(date.slice(0, 4)) - 1) + date.slice(4));
+      if (prior && !controller.signal.aborted) setSignals(s => ({ ...s, cpi: { date, value: byDate.get(date) / prior - 1 } }));
+    }).catch(() => {});
+    get(MORNING_RISK_API).then(({ latest }) => {
+      if (latest && /^\d{4}-\d{2}-\d{2}$/.test(latest.date) &&
+          Number.isFinite(latest.value) && latest.value >= 0 && latest.value <= 100 && !controller.signal.aborted) {
+        setSignals(s => ({ ...s, morning: latest }));
+      }
+    }).catch(() => {});
+    return () => controller.abort();
+  }, []);
+  const locale = es ? "es-ES" : "en-GB";
+  const formatDate = (date, monthly) => new Intl.DateTimeFormat(locale,
+    { ...(monthly ? {} : { day: "numeric" }), month: "short", year: "numeric", timeZone: "UTC" })
+    .format(new Date(date + "T00:00:00Z"));
+  const cpi = signals.cpi && (es ? "IPC de EE. UU.: " : "US CPI: ") + new Intl.NumberFormat(locale,
+    { style: "percent", signDisplay: "always", minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(signals.cpi.value)
+    + (es ? " interanual · " : " year on year · ") + formatDate(signals.cpi.date, true) + " · BLS/FRED";
+  const morning = signals.morning && (es ? "Riesgo de mercado: " : "Market risk: ") + signals.morning.value
+    + " / 100 · " + formatDate(signals.morning.date, false);
   return (
     <section id="hero" className="zrc-advisory-hero">
       <div className="zrc-hero-layout">
@@ -1181,22 +1220,42 @@ const Hero = ({ lang, onNav, onContact }) => {
           <h1>{t.h1}</h1>
           <p>{t.sub}</p>
           <div className="zrc-hero-actions">
-            <button type="button" onClick={onContact} className="zrc-hero-button zrc-hero-primary">{t.cta1}</button>
-            <button type="button" onClick={() => onNav("observatory")} className="zrc-hero-button zrc-hero-secondary">{t.cta2}</button>
+            <button type="button" onClick={() => onNav("observatory")} className="zrc-hero-button zrc-hero-primary">{t.cta1}</button>
+            <button type="button" onClick={() => onNav("intelligence")} className="zrc-hero-button zrc-hero-secondary">{t.cta2}</button>
           </div>
         </div>
         <figure className="zrc-hero-photo">
-          <img src="/images/zrc-madrid-cuatro-torres.webp" width="563" height="480" fetchPriority="high" alt={es ? "Las Cuatro Torres de Madrid" : "Madrid's Cuatro Torres skyline"} />
-          <figcaption>{es ? "Distrito financiero de Madrid" : "Madrid financial district"}</figcaption>
+          <img src="/images/zrc-rotterdam-port.webp" width="1440" height="1008" fetchPriority="high"
+            alt={es ? "Grúas y luces del puerto de Róterdam al anochecer" : "Cranes and harbour lights at the Port of Rotterdam at dusk"} />
+          <figcaption>{es ? "Europoort · Róterdam" : "Europoort · Rotterdam"}</figcaption>
         </figure>
       </div>
-      <div className="zrc-hero-paths" aria-label={es ? "Qué puedes hacer con ZRC" : "What you can do with ZRC"}>
-        {t.paths.map(path => <button key={path.target} type="button" className="zrc-hero-path" onClick={() => onNav(path.target)}>
-          <span className="zrc-hero-path-eyebrow">{path.eyebrow}</span>
-          <span className="zrc-hero-path-title">{path.title}</span>
-          <span className="zrc-hero-path-text">{path.text}</span>
-        </button>)}
-      </div>
+      <section className="zrc-home-intelligence" aria-labelledby="zrc-home-intel-title">
+        <h2 id="zrc-home-intel-title">{t.label}</h2>
+        <div className="zrc-hero-paths">
+          {[{ ...t.observatory, signal: cpi }, { ...t.morning, signal: morning }].map((item, index) => (
+            <article key={item.title} className="zrc-hero-path zrc-home-card">
+              <span className="zrc-hero-path-eyebrow">{item.eyebrow}</span>
+              <h3 className="zrc-hero-path-title">{item.title}</h3>
+              <p className="zrc-hero-path-text">{item.text}</p>
+              {item.signal && <p className="zrc-home-signal">{item.signal}</p>}
+              {index === 0
+                ? <button type="button" className="zrc-home-link" onClick={() => onNav("observatory")}>{item.cta} <span aria-hidden="true">→</span></button>
+                : <a className="zrc-home-link" href={MORNING_HOME} target="_blank" rel="noopener noreferrer">{item.cta} <span aria-hidden="true">↗</span></a>}
+            </article>
+          ))}
+        </div>
+        <div className="zrc-home-toolkit">
+          <div><span className="zrc-home-kicker">{t.toolkit.eyebrow}</span><h3>{t.toolkit.title}</h3><p>{t.toolkit.text}</p></div>
+          <div className="zrc-home-scenario"><strong>{t.toolkit.question}</strong><p>{t.toolkit.example}</p>
+            <button type="button" className="zrc-home-link" onClick={() => onNav("intelligence")}>{t.cta2} <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+        <div className="zrc-home-advisory">
+          <div><span className="zrc-home-kicker">{t.advisory.eyebrow}</span><h3>{t.advisory.title}</h3><p>{t.advisory.text}</p></div>
+          <button type="button" className="zrc-home-link" onClick={() => onNav("advisory")}>{t.advisory.cta} <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
     </section>
   );
 };
@@ -2086,9 +2145,27 @@ const ZRCPlatform = () => {
         .zrc-hero-layout .zrc-hero-content > p { margin:20px 0 0; }
         .zrc-hero-layout .zrc-hero-actions { justify-content:flex-start; }
         .zrc-hero-photo { position:relative; margin:0; overflow:hidden; min-width:0; border-radius:12px; background:${C.surface}; }
-        .zrc-hero-photo img { width:100%; height:auto; aspect-ratio:563/480; display:block; object-fit:cover; }
+        .zrc-hero-photo img { width:100%; height:auto; aspect-ratio:10/7; display:block; object-fit:cover; }
         .zrc-hero-photo figcaption { position:absolute; inset:auto 0 0; padding:24px 18px 12px; background:linear-gradient(transparent,rgba(8,15,23,.9)); color:#fff; font:500 12px ${F.body}; }
         .zrc-advisory-hero .zrc-hero-paths { max-width:1220px; grid-template-columns:repeat(3,minmax(0,1fr)); margin-inline:auto; }
+        .zrc-home-intelligence { max-width:1220px; margin:34px auto 0; padding-top:20px; border-top:1px solid ${C.border}; }
+        .zrc-home-intelligence h2,.zrc-home-intelligence h3 { font:400 clamp(23px,2.4vw,32px)/1.15 ${F.display}; margin:0; }
+        .zrc-advisory-hero .zrc-home-intelligence .zrc-hero-paths { grid-template-columns:repeat(2,minmax(0,1fr)); margin:12px 0 0; }
+        .zrc-home-intelligence .zrc-home-card { border-left:1px solid var(--zrc-hero-card-border); border-top:3px solid var(--zrc-hero-card-accent); cursor:default; transform:none; }
+        .zrc-home-intelligence .zrc-home-card p { margin:8px 0 0; }
+        .zrc-home-signal { color:${C.text}; font:600 12px/1.5 ${F.body}; }
+        .zrc-home-link { display:inline-flex; align-items:center; gap:7px; min-height:44px; margin-top:auto; padding:5px 0; border:0; background:none; color:inherit; font:600 13px ${F.body}; text-decoration:none; text-align:left; cursor:pointer; }
+        .zrc-home-link:hover { text-decoration:underline; }
+        .zrc-home-kicker { font:600 10px ${F.mono}; letter-spacing:.12em; }
+        .zrc-home-toolkit { display:grid; grid-template-columns:1fr 1fr; gap:22px; align-items:center; margin-top:16px; padding:20px; border-radius:8px; color:#fff; background:#172e4d; }
+        .zrc-home-toolkit h3,.zrc-home-advisory h3 { margin-top:5px; }
+        .zrc-home-toolkit p,.zrc-home-advisory p { margin:6px 0 0; font:400 13px/1.55 ${F.body}; }
+        .zrc-home-toolkit .zrc-home-kicker { color:#e7d0a6; }
+        .zrc-home-scenario { border:1px solid #6a7c93; background:#223b5b; border-radius:6px; padding:12px; font-family:${F.body}; }
+        .zrc-home-advisory { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 20px; margin-top:16px; padding:12px 0; border-bottom:1px solid ${C.border}; }
+        .zrc-home-advisory .zrc-home-link { margin:0; }
+        .zrc-nav-link[href] { text-decoration:none; }
+        @media(max-width:700px) { .zrc-advisory-hero .zrc-home-intelligence .zrc-hero-paths,.zrc-home-toolkit { grid-template-columns:1fr; } .zrc-home-toolkit { gap:12px; padding:16px; } }
         .zrc-services-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
         .zrc-academia-sample { padding:24px; margin-bottom:22px; background:${C.surface}; border:1px solid ${C.goldBorder}; border-radius:18px; color:${C.text}; }
         .zrc-academia-sample summary { cursor:pointer; color:${C.gold}; }
@@ -2191,7 +2268,7 @@ const ZRCPlatform = () => {
       {publication ? <ObservatoryReader key={publication} id={publication} lang={lang} setLang={setLang} useAuth={useAuth} /> : <div inert={icPage ? "" : undefined} aria-hidden={icPage ? true : undefined}>
       <Nav lang={lang} setLang={setLang} onNav={onNav} />
       <MarketTicker lang={lang} />
-      <Hero lang={lang} onNav={onNav} onContact={() => setAdvisoryContact(true)} />
+      <Hero lang={lang} onNav={onNav} />
       <Modal open={advisoryContact} onClose={() => setAdvisoryContact(false)} title={lang === "es" ? "Hablar de una operación" : "Discuss a transaction"}>
         <ContactForm context="Advisory Mandate" onClose={() => setAdvisoryContact(false)} lang={lang} />
       </Modal>
