@@ -1,296 +1,105 @@
-import { useState } from "react";
-import { C, alpha } from "../theme/palette";
+import { useEffect, useRef, useState } from "react";
+import { C } from "../theme/palette";
 
-const F = {
-  display: "var(--zrc-font-display)", figures: "var(--zrc-font-figures)",
-  body: "'Outfit', 'Helvetica Neue', sans-serif",
-  mono: "'IBM Plex Mono', 'Fira Code', monospace",
-};
-
-const PLANS = [
-  {
-    id: "intelligence",
-    name: "Intelligence",
-    tagline: { es: "Para inversores y analistas", en: "For investors & analysts" },
-    monthly: { price: "€99", period: "/mo", url: "https://buy.stripe.com/dRm3cwd5q5wEaEM1Mm2Nq0d" },
-    annual:  { price: "€948", period: "/yr", url: "https://buy.stripe.com/7sYbJ22qMaQY5ksfDc2Nq0e", saving: { es: "Ahorra €240", en: "Save €240" } },
-    highlight: false,
-    features: {
-      es: [
-        "GeoRisk Dashboard · escenarios ilimitados",
-        "GeoRisk Predictive ML · forecast IA, NLP y decision engine",
-        "Real Estate Visor · referencias ilimitadas",
-        "Financial Intelligence System",
-        "Informe AI board-ready semanal",
-        "Motor de riesgos 13-semanas",
-        "Feed de inteligencia completo",
-        "Acceso a Academia ZRC",
-      ],
-      en: [
-        "GeoRisk Dashboard · unlimited scenarios",
-        "GeoRisk Predictive ML · AI forecast, NLP and decision engine",
-        "Real Estate Visor · unlimited references",
-        "Financial Intelligence System",
-        "Weekly AI board-ready report",
-        "13-week risk engine",
-        "Full intelligence feed",
-        "ZRC Academia access",
-      ],
-    },
-  },
-  {
-    id: "institutional",
-    name: "Institutional",
-    tagline: { es: "Para family offices y equipos", en: "For family offices & teams" },
-    monthly: { price: "€299", period: "/mo", url: "https://buy.stripe.com/9B67sM5CY4sA5kscr02Nq02" },
-    annual:  { price: "€2,868", period: "/yr", url: "https://buy.stripe.com/bJe9AU9TecZ6cMU8aK2Nq03", saving: { es: "Ahorra €720", en: "Save €720" } },
-    highlight: true,
-    features: {
-      es: [
-        "Todo lo de Intelligence",
-        "Deal Flow Radar · ML-enhanced",
-        "Valuation Engine · DCF automatizado",
-        "Macro Pulse · bancos centrales NLP",
-        "Matching con mandatos ZRC",
-        "5 usuarios incluidos",
-        "Acceso prioritario a oportunidades",
-        "Briefing Inner Circle semanal",
-        "Línea directa con equipo ZRC",
-      ],
-      en: [
-        "Everything in Intelligence",
-        "Deal Flow Radar · ML-enhanced",
-        "Valuation Engine · automated DCF",
-        "Macro Pulse · central bank NLP",
-        "ZRC mandate matching",
-        "5 users included",
-        "Priority access to opportunities",
-        "Weekly Inner Circle briefing",
-        "Direct line to ZRC team",
-      ],
-    },
-  },
-];
-
-const FOUNDING = {
-  monthly: {
-    price: "€29",
-    period: "/mo",
-    url: "https://buy.stripe.com/00waEYd5q3ow8wEgHg2Nq0h",
-    priceId: "price_1UL8c0JXE9tayTtoodrqRvr9",
-  },
-  annual: {
-    price: "€299",
-    period: "/yr",
-    url: "https://buy.stripe.com/eVq6oI7L6cZ6fZ60Ii2Nq0g",
-    priceId: "price_1UL8d8JXE9tayTtoiDOKOT6T",
-  },
+const plans = {
+  intelligence: { monthly: [99, "https://buy.stripe.com/dRm3cwd5q5wEaEM1Mm2Nq0d"], annual: [948, "https://buy.stripe.com/7sYbJ22qMaQY5ksfDc2Nq0e"] },
+  institutional: { monthly: [299, "https://buy.stripe.com/9B67sM5CY4sA5kscr02Nq02"], annual: [2868, "https://buy.stripe.com/bJe9AU9TecZ6cMU8aK2Nq03"] },
+  founding: { monthly: [29, "https://buy.stripe.com/00waEYd5q3ow8wEgHg2Nq0h"], annual: [299, "https://buy.stripe.com/eVq6oI7L6cZ6fZ60Ii2Nq0g"] },
 };
 
 export default function PricingPage({ onClose, lang = "es", onRegister }) {
-  const [billing, setBilling] = useState("annual");
+  const [billing, setBilling] = useState("monthly");
+  const closeButton = useRef(null);
+  const closeRef = useRef(onClose);
+  closeRef.current = onClose;
+  const es = lang === "es";
+  const cycle = billing === "monthly" ? (es ? "/mes" : "/month") : (es ? "/año" : "/year");
+  const money = n => new Intl.NumberFormat(es ? "es-ES" : "en-IE", { style:"currency", currency:"EUR", maximumFractionDigits:0 }).format(n);
+  useEffect(() => {
+    const opener = document.activeElement;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    closeButton.current?.focus();
+    const dismiss = e => { if (e.key === "Escape") closeRef.current(); };
+    window.addEventListener("keydown", dismiss);
+    return () => {
+      window.removeEventListener("keydown", dismiss);
+      document.body.style.overflow = prevOverflow;
+      opener?.focus();
+    };
+  }, []);
+  const button = {
+    display:"inline-flex", alignItems:"center", justifyContent:"center", minHeight:44,
+    padding:"8px 14px", textDecoration:"none", color:C.text, background:C.surface,
+    border:`1px solid ${C.goldBorder}`, borderRadius:6, cursor:"pointer", font:"inherit",
+  };
+  const accent = { ...button, background:C.gold, color:C.bg };
+  const card = { minWidth:0, padding:"clamp(16px,3vw,26px)", background:C.surface, border:`1px solid ${C.border}`, borderRadius:12 };
+  const checkout = (plan, label, highlighted=false) => (
+    <a href={plans[plan][billing][1]} target="_blank" rel="noopener noreferrer" style={highlighted ? accent : button}>{label}</a>
+  );
+  const price = (plan) => <p style={{margin:"12px 0", color:C.text}}><strong style={{fontSize:35,letterSpacing:"-.04em"}}>{money(plans[plan][billing][0])}</strong> <span>{cycle}</span></p>;
 
   return (
-    <div
-      onClick={onClose}
-      style={{
-        position: "fixed", inset: 0, zIndex: 350,
-        background: "var(--zrc-nav-bg)", backdropFilter: "blur(20px)",
-        overflowY: "auto", display: "flex", flexDirection: "column",
-        alignItems: "center", padding: "80px clamp(16px,4vw,48px) 60px",
-      }}
-    >
-      <div onClick={(e) => e.stopPropagation()} style={{ width: "100%", maxWidth: 900 }}>
-        <div style={{ marginBottom: 28, padding: "18px 22px", border: `1px solid ${C.goldBorder}`, background: C.goldDim }}>
-          <div style={{ fontFamily: F.mono, fontSize: 9, color: C.gold, letterSpacing: "0.16em", marginBottom: 7 }}>
-            {lang === "es" ? "FOUNDING INTELLIGENCE · PRIMEROS 100 MIEMBROS" : "FOUNDING INTELLIGENCE · FIRST 100 MEMBERS"}
-          </div>
-          <div style={{ display: "flex", alignItems: "baseline", gap: 8, flexWrap: "wrap" }}>
-            <span style={{ fontFamily: F.figures, fontSize: 32, color: C.text }}>{billing === "annual" ? FOUNDING.annual.price : FOUNDING.monthly.price}</span>
-            <span style={{ fontFamily: F.mono, fontSize: 10, color: C.textMuted }}>{billing === "annual" ? FOUNDING.annual.period : FOUNDING.monthly.period}</span>
-            <span style={{ fontFamily: F.body, fontSize: 13, color: C.textSec }}>
-              {lang === "es" ? "· tarifa bloqueada mientras mantengas la suscripción" : "· rate locked while your subscription remains active"}
-            </span>
-          </div>
-          <p style={{ fontFamily: F.body, fontSize: 13, color: C.textSec, lineHeight: 1.55, margin: "8px 0 14px" }}>
-            {lang === "es"
-              ? "Oferta fundadora limitada a los primeros 100 miembros. Acceso completo a ZRC Intelligence a una tarifa preferente bloqueada mientras mantengas activa la suscripción."
-              : "Founding offer limited to the first 100 members. Full ZRC Intelligence access at a preferential rate locked while your subscription remains active."}
-          </p>
-          <a
-            href={billing === "annual" ? FOUNDING.annual.url : FOUNDING.monthly.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ display: "inline-block", fontFamily: F.mono, fontSize: 10, letterSpacing: "0.1em", fontWeight: 600, padding: "11px 18px", cursor: "pointer", background: C.gold, color: C.bg, border: `1px solid ${C.gold}`, textDecoration: "none" }}
-          >
-            {lang === "es" ? "UNIRME COMO FOUNDER →" : "JOIN AS A FOUNDER →"}
-          </a>
-        </div>
-        {/* Header */}
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 48 }}>
+    <div role="dialog" aria-modal="true" aria-labelledby="zrc-plans-title" onClick={onClose} onKeyDown={e => {
+      if(e.key !== "Tab") return;
+      const focusable = [...e.currentTarget.querySelectorAll("button:not(:disabled), a[href]")];
+      if (!focusable.length) return;
+      const first = focusable[0], last = focusable.at(-1);
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }} style={{position:"fixed",inset:0,zIndex:350,overflowY:"auto",background:"var(--zrc-nav-bg)",backdropFilter:"blur(20px)",padding:"clamp(22px,6vh,70px) clamp(14px,4vw,48px) 50px",fontFamily:"var(--zrc-font-body, Outfit, sans-serif)",color:C.text}}>
+      <div onClick={e => e.stopPropagation()} style={{maxWidth:1040,margin:"auto",lineHeight:1.55}}>
+        <div style={{display:"flex",justifyContent:"space-between",gap:12,alignItems:"start"}}>
           <div>
-            <div style={{ fontFamily: F.mono, fontSize: 10, color: C.gold, letterSpacing: "0.2em", marginBottom: 12 }}>
-              ZRC · INVESTOR INTELLIGENCE
-            </div>
-            <h1 style={{ fontFamily: F.display, fontSize: "clamp(32px,5vw,52px)", fontWeight: 500, color: C.text, margin: 0, lineHeight: 1.2 }}>
-              {lang === "es" ? "Acceso a Inteligencia Institucional" : "Institutional Intelligence Access"}
-            </h1>
-            <p style={{ fontFamily: F.body, fontSize: 15, color: C.textSec, marginTop: 12, maxWidth: 560, lineHeight: 1.65, fontWeight: 300 }}>
-              {lang === "es"
-                ? "Herramientas propietarias, señales macro y deal flow curado para inversores y equipos que operan con grado institucional."
-                : "Proprietary tools, macro signals and curated deal flow for investors and teams operating at institutional grade."}
-            </p>
+            <h1 id="zrc-plans-title" style={{fontFamily:"var(--zrc-font-display)",fontSize:"clamp(32px,5vw,52px)",fontWeight:500,margin:0,lineHeight:1.12}}>{es?"Planes ZRC":"ZRC plans"}</h1>
+            <p style={{color:C.textSec}}>{es?"Elige entre consultar el Observatorio gratis, trabajar con las herramientas de ZRC o equipar a tu equipo.":"Browse the Observatory for free, work with ZRC tools or give your team access."}</p>
           </div>
-          <button
-            onClick={onClose}
-            style={{ background: "none", border: `1px solid ${C.border}`, color: C.textMuted, fontSize: 18, cursor: "pointer", padding: "6px 14px", flexShrink: 0, marginLeft: 24 }}
-          >
-            ✕
-          </button>
+          <button type="button" ref={closeButton} onClick={onClose} aria-label={es?"Cerrar planes":"Close plans"} style={button}>✕</button>
         </div>
+        <section style={{...card,marginBottom:20}}>
+          <h2 style={{margin:"0 0 6px"}}>{es?"Gratis · Explora":"Free · Explore"}</h2>
+          <p style={{margin:"0 0 12px",color:C.textSec}}>{es?"Observatorio, mapa y fichas país sin registro. Crea una cuenta gratuita para usar el Visor Inmobiliario.":"Browse the Observatory, map and country profiles without signing up. Create a free account to use the Real Estate Visor."}</p>
+          <button type="button" onClick={() => { if (onRegister) { onClose(); onRegister(); } }} style={button}>{es?"Crear cuenta gratuita":"Create a free account"}</button>
+        </section>
 
-        {/* Billing toggle */}
-        <div style={{ display: "flex", justifyContent: "center", marginBottom: 40, gap: 0 }}>
-          {["monthly", "annual"].map((b) => (
-            <button
-              key={b}
-              onClick={() => setBilling(b)}
-              style={{
-                fontFamily: F.mono, fontSize: 10, letterSpacing: "0.12em",
-                padding: "8px 24px", cursor: "pointer", border: `1px solid ${C.border}`,
-                background: billing === b ? C.gold : "transparent",
-                color: billing === b ? C.bg : C.textSec,
-                fontWeight: billing === b ? 600 : 400,
-                transition: "all 0.2s",
-              }}
-            >
-              {b === "monthly"
-                ? (lang === "es" ? "MENSUAL" : "MONTHLY")
-                : (lang === "es" ? "ANUAL · -20%" : "ANNUAL · -20%")}
-            </button>
-          ))}
+        <div role="group" aria-label={es?"Periodo de facturación":"Billing period"} style={{display:"flex",gap:8,flexWrap:"wrap",marginBottom:16}}>
+          {["monthly","annual"].map(value => <button type="button" key={value} aria-pressed={billing===value} style={billing===value?accent:button} onClick={()=>setBilling(value)}>{value==="monthly"?(es?"Mensual":"Monthly"):(es?"Anual":"Annual")}</button>)}
         </div>
-
-        {/* Plan cards */}
-        <p style={{ color: C.textMuted, fontSize: 12, lineHeight: 1.7 }}>
-          {lang === "es" ? "Los datos de divisas del BCE incluidos en GeoRisk también se pueden obtener gratuitamente en la web del BCE. La suscripción corresponde a las herramientas y al análisis de ZRC." : "ECB foreign exchange data included in GeoRisk are also freely available on the ECB website. Your subscription covers ZRC tools and analysis."}
-          {" "}<a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer" style={{ color: C.gold }}>BCE / ECB</a>
-        </p>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(340px, 1fr))", gap: 1 }}>
-          {PLANS.map((plan) => {
-            const billing_ = billing === "annual" ? plan.annual : plan.monthly;
-            return (
-              <div
-                key={plan.id}
-                style={{
-                  padding: 36, background: plan.highlight ? C.surface2 : C.surface,
-                  border: `1px solid ${plan.highlight ? alpha(C.gold, 0.33) : C.border}`,
-                  position: "relative", display: "flex", flexDirection: "column",
-                }}
-              >
-                {plan.highlight && (
-                  <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 2, background: C.gold }} />
-                )}
-                {plan.highlight && (
-                  <div style={{
-                    position: "absolute", top: 16, right: 16,
-                    fontFamily: F.mono, fontSize: 8, color: C.bg, background: C.gold,
-                    padding: "3px 10px", letterSpacing: "0.12em", fontWeight: 600,
-                  }}>
-                    {lang === "es" ? "MÁS POPULAR" : "MOST POPULAR"}
-                  </div>
-                )}
-
-                <div style={{ fontFamily: F.body, fontSize: 24, color: C.text, marginBottom: 4 }}>{plan.name}</div>
-                <div style={{ fontFamily: F.mono, fontSize: 9, color: C.textMuted, letterSpacing: "0.1em", marginBottom: 28 }}>
-                  {plan.tagline[lang].toUpperCase()}
-                </div>
-
-                <div style={{ display: "flex", alignItems: "baseline", gap: 4, marginBottom: 4 }}>
-                  <span style={{ fontFamily: F.figures, fontSize: 44, color: C.gold, fontWeight: 300 }}>{billing_.price}</span>
-                  <span style={{ fontFamily: F.mono, fontSize: 11, color: C.textMuted }}>{billing_.period}</span>
-                </div>
-                {billing === "annual" && billing_.saving && (
-                  <div style={{ fontFamily: F.mono, fontSize: 9, color: C.green, letterSpacing: "0.1em", marginBottom: 28 }}>
-                    {billing_.saving[lang].toUpperCase()}
-                  </div>
-                )}
-                {billing === "monthly" && (
-                  <div style={{ height: 22, marginBottom: 28 }} />
-                )}
-
-                <a
-                  href={billing_.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{
-                    display: "block", textAlign: "center",
-                    fontFamily: F.mono, fontSize: 10, letterSpacing: "0.12em", fontWeight: 600,
-                    padding: "13px 24px", textDecoration: "none",
-                    background: plan.highlight ? C.gold : "transparent",
-                    color: plan.highlight ? C.bg : C.gold,
-                    border: `1px solid ${plan.highlight ? C.gold : C.goldBorder}`,
-                    marginBottom: 28,
-                    transition: "opacity 0.2s",
-                  }}
-                >
-                  {lang === "es" ? "SUSCRIBIRME →" : "SUBSCRIBE →"}
-                </a>
-
-                <div style={{ height: 1, background: C.border, marginBottom: 24 }} />
-
-                <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: 10, flex: 1 }}>
-                  {plan.features[lang].map((f, i) => (
-                    <li key={i} style={{ display: "flex", alignItems: "flex-start", gap: 10 }}>
-                      <span style={{ color: C.gold, fontSize: 10, marginTop: 2, flexShrink: 0 }}>◆</span>
-                      <span style={{ fontFamily: F.body, fontSize: 13, color: C.textSec, lineHeight: 1.5, fontWeight: 300 }}>{f}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            );
-          })}
-        </div>
-
-        {/* Free tier note */}
-        <div style={{
-          marginTop: 32, padding: "20px 24px",
-          border: `1px solid ${C.border}`,
-          background: C.surface,
-          display: "flex", alignItems: "center", justifyContent: "space-between",
-          flexWrap: "wrap", gap: 12,
-        }}>
-          <div>
-            <div style={{ fontFamily: F.mono, fontSize: 9, color: C.textMuted, letterSpacing: "0.12em", marginBottom: 4 }}>
-              {lang === "es" ? "ACCESO GRATUITO" : "FREE ACCESS"}
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,340px),1fr))",gap:14}}>
+          <section style={card}>
+            <h2 style={{margin:0}}>Intelligence</h2>
+            <p style={{color:C.textSec}}>{es?"Para analizar riesgos y preparar decisiones financieras.":"For analysing risks and preparing financial decisions."}</p>
+            {price("intelligence")}
+            {checkout("intelligence",es?"Suscribirme a Intelligence":"Subscribe to Intelligence")}
+            <ul style={{paddingInlineStart:20,color:C.textSec}}>
+              <li>{es?"Compara escenarios geopolíticos por región y sector con GeoRisk.":"Compare geopolitical scenarios by region and sector with GeoRisk."}</li>
+              <li>{es?"Prepara tu previsión de tesorería a 13 semanas.":"Build a 13-week cash flow forecast."}</li>
+              <li>{es?"Lee el análisis completo y sigue a los bancos centrales con Macro Pulse (beta).":"Read the full analysis and track central banks with Macro Pulse (beta)."}</li>
+            </ul>
+            <div style={{padding:14,background:C.goldDim,border:`1px solid ${C.goldBorder}`,borderRadius:8}}>
+              <h3 style={{margin:0}}>Founding Members</h3>
+              <p style={{margin:"6px 0",color:C.textSec}}>{es?"Tarifa de lanzamiento del mismo plan Intelligence para los primeros 100 miembros. Se mantiene mientras la suscripción siga activa.":"A launch rate for the same Intelligence plan, for the first 100 members. The rate stays in place while your subscription is active."}</p>
+              {price("founding")}
+              {checkout("founding",es?"Elegir la tarifa fundadora":"Choose the founding rate",true)}
             </div>
-            <div style={{ fontFamily: F.body, fontSize: 13, color: C.textSec, fontWeight: 300 }}>
-              {lang === "es"
-                ? "Real Estate Visor disponible con cuenta gratuita. GeoRisk Dashboard y GeoRisk Predictive ML requieren plan Intelligence o Institutional."
-                : "Real Estate Visor available with a free account. GeoRisk Dashboard and GeoRisk Predictive ML require an Intelligence or Institutional plan."}
-            </div>
-          </div>
-          <button
-            onClick={() => { if (onRegister) { onClose(); onRegister(); } }}
-            style={{
-              fontFamily: F.mono, fontSize: 9, letterSpacing: "0.08em",
-              color: C.gold, background: "none", border: `1px solid ${C.goldBorder}`,
-              padding: "8px 18px", cursor: "pointer", whiteSpace: "nowrap",
-              transition: "background 0.2s",
-            }}
-          >
-            {lang === "es" ? "REGISTRATE GRATIS →" : "REGISTER FREE →"}
-          </button>
+          </section>
+          <section style={card}>
+            <h2 style={{margin:0}}>Institutional</h2>
+            <p style={{color:C.textSec}}>{es?"Para departamentos financieros, family offices y equipos de análisis.":"For finance departments, family offices and research teams."}</p>
+            {price("institutional")}
+            {checkout("institutional",es?"Suscribir a mi equipo":"Subscribe my team")}
+            <ul style={{paddingInlineStart:20,color:C.textSec}}>
+              <li>{es?"Todo lo de Intelligence.":"Everything in Intelligence."}</li>
+              <li>{es?"Cinco usuarios incluidos.":"Five users included."}</li>
+              <li>{es?"Contacto directo con el equipo de ZRC.":"Direct contact with the ZRC team."}</li>
+            </ul>
+          </section>
         </div>
 
-        {/* Trust */}
-        <div style={{ marginTop: 24, textAlign: "center" }}>
-          <span style={{ fontFamily: F.mono, fontSize: 9, color: C.textMuted, letterSpacing: "0.1em" }}>
-            {lang === "es"
-              ? "PAGO SEGURO VÍA STRIPE · CANCELA EN CUALQUIER MOMENTO · FACTURA DISPONIBLE"
-              : "SECURE PAYMENT VIA STRIPE · CANCEL ANYTIME · INVOICE AVAILABLE"}
-          </span>
-        </div>
+        <p style={{margin:"22px 0 10px",color:C.textSec,fontSize:14}}>{es?"Inner Circle se solicita por separado. Suscribirse a un plan no garantiza el acceso a operaciones.":"Inner Circle has a separate application. A subscription does not guarantee access to transactions."}</p>
+        <p style={{color:C.textMuted,fontSize:13}}>{es?"Los datos de divisas del BCE también están disponibles gratuitamente en su web. La suscripción cubre las herramientas y el análisis de ZRC.":"ECB foreign exchange data is also available for free on its website. Your subscription covers ZRC tools and analysis."}{" "}<a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer" style={{color:C.gold}}>BCE / ECB</a></p>
+        <p style={{color:C.textMuted,fontSize:13}}>{es?"Pago mediante Stripe. Revisa las condiciones y el importe final antes de confirmar.":"Payment via Stripe. Review the terms and final amount before confirming."}</p>
       </div>
     </div>
   );

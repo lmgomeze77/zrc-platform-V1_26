@@ -215,36 +215,31 @@ const LEGAL_TEXT = {
 
 const T = {
   es: {
-    nav: ["Observatorio", "Intelligence", "GeoRisk Index", "World Map", "Oportunidades", "Advisory", "Academia", "Inner Circle"],
+    nav: ["Observatorio", "Intelligence", "GeoRisk Index", "World Map", "Oportunidades", "Asesoramiento", "Academia", "Inner Circle"],
     hero: {
-      tag: "INTELIGENCIA GEOPOLÍTICA · MACRO · MERCADOS",
-      h1: "De la señal global",
-      h2: "a la decisión",
-      h3: "con inteligencia",
-      sub: "Observatorio, análisis propietario y herramientas interactivas para entender riesgos geopolíticos y anticipar su impacto en mercados y decisiones de inversión.",
-      cta1: "EXPLORAR EL OBSERVATORIO",
-      cta1Target: "observatory",
-      cta2: "VER INTELLIGENCE SUITE",
-      cta2Target: "intelligence",
+      tag: "ASESORAMIENTO CORPORATIVO · ZENITH RISE CAPITAL",
+      h1: "Vender tu empresa, captar capital o preparar su crecimiento",
+      sub: "Te ayudamos a preparar y negociar operaciones empresariales e inmobiliarias. Nuestro Observatorio muestra cómo los cambios en el mundo pueden afectar a tu negocio.",
+      cta1: "Hablar de una operación",
+      cta2: "Explorar el Observatorio",
       paths: [
-        { eyebrow: "01 · OBSERVATORIO", title: "Señales que importan", text: "Lectura geopolítica y macro con contexto e implicaciones para los mercados.", target: "observatory" },
-        { eyebrow: "02 · INTELLIGENCE SUITE", title: "Analizar escenarios", text: "Herramientas propietarias para convertir señales en análisis accionable.", target: "intelligence" },
-        { eyebrow: "03 · MAPA INTERACTIVO", title: "Explorar conexiones", text: "Relaciones y alineamientos geopolíticos entre 42 economías clave.", target: "mapa-geopolitico" },
-        { eyebrow: "04 · GEORISK INDEX", title: "Medir el riesgo", text: "Un indicador semanal del riesgo geopolítico y su posible impacto en activos.", target: "georisk-index" },
+        { eyebrow: "01 · ASESORAMIENTO", title: "Preparar una operación", text: "Compraventa de empresas, captación de capital y crecimiento.", target: "advisory" },
+        { eyebrow: "02 · OPORTUNIDADES", title: "Explorar operaciones", text: "Empresas y activos inmobiliarios. Información bajo solicitud.", target: "brokerage" },
+        { eyebrow: "03 · INTELLIGENCE", title: "Analizar el impacto", text: "Analiza escenarios de riesgo y prevé necesidades de caja.", target: "intelligence" },
       ],
     },
     obs: {
       label: "01 — OBSERVATORIO GEOPOLÍTICO",
-      title: "Feed de Inteligencia en Tiempo Real",
-      sub: "Señales macro filtradas con lente de inversión. Cada señal mapeada a implicaciones de cartera.",
+      title: "Observatorio de economía y geopolítica",
+      sub: "Noticias y análisis fechados, con contexto sobre su posible impacto en empresas y mercados.",
       full: "ANÁLISIS COMPLETO →",
       share: "COMPARTIR",
       locked: "Registrate para acceder al análisis completo",
     },
     intel: {
       label: "02 — INVESTOR INTELLIGENCE",
-      title: "Aplicaciones Analíticas Propietarias",
-      sub: "Herramientas que transforman inteligencia bruta en señales de inversión accionables.",
+      title: "Herramientas para analizar riesgos y caja",
+      sub: "Prueba escenarios, prepara tu previsión de tesorería o consulta un activo inmobiliario.",
       mlBadge: "MACHINE LEARNING · MODELOS PROPIETARIOS",
       mlText: "Nuestros protocolos de screening y forecasting están potenciados por modelos de machine learning propietarios en desarrollo continuo.",
       locked: "Acceso exclusivo para miembros registrados",
@@ -259,13 +254,13 @@ const T = {
     },
     adv: {
       label: "05 — ADVISORY",
-      title: "M&A & Growth Strategy",
-      sub: "Advisory institucional para empresas navegando complejidad.",
+      title: "Asesoramiento para empresas",
+      sub: "Te ayudamos a valorar opciones, preparar la documentación y negociar.",
     },
     acad: {
       label: "06 — ZENITH ACADEMIA",
-      title: "Educación Impulsada por Inteligencia",
-      sub: "Programas de nivel postgraduado impartidos por practitioners.",
+      title: "Formación práctica en finanzas y riesgo",
+      sub: "Lecciones cortas con casos que puedes aplicar en tu empresa.",
     },
     comm: {
       label: "07 — THE INNER CIRCLE",
@@ -301,7 +296,7 @@ const T = {
       send: "ENVIAR SOLICITUD →",
       sent: "Solicitud enviada correctamente",
       teaserTitle: "Solicitar Investment Teaser",
-      enrollTitle: "Solicitar Inscripción",
+      enrollTitle: "Avisadme cuando abra",
       contactTitle: "Contactar Advisory",
       applyTitle: "Solicitar Membresía — Inner Circle",
     },
@@ -316,34 +311,29 @@ const T = {
   en: {
     nav: ["Observatory", "Intelligence", "GeoRisk Index", "World Map", "Opportunities", "Advisory", "Academia", "Inner Circle"],
     hero: {
-      tag: "GEOPOLITICAL INTELLIGENCE · MACRO · MARKETS",
-      h1: "From global signals",
-      h2: "to better decisions",
-      h3: "through intelligence",
-      sub: "A geopolitical observatory, proprietary analysis and interactive tools to understand risk and anticipate its impact on markets and investment decisions.",
-      cta1: "EXPLORE THE OBSERVATORY",
-      cta1Target: "observatory",
-      cta2: "VIEW INTELLIGENCE SUITE",
-      cta2Target: "intelligence",
+      tag: "CORPORATE ADVISORY · ZENITH RISE CAPITAL",
+      h1: "Sell your business, raise capital or plan for growth",
+      sub: "We help you prepare and negotiate business and real estate transactions. Our Observatory explains how global developments can affect your business.",
+      cta1: "Discuss a transaction",
+      cta2: "Explore the Observatory",
       paths: [
-        { eyebrow: "01 · OBSERVATORY", title: "Signals that matter", text: "Geopolitical and macro analysis with context and market implications.", target: "observatory" },
-        { eyebrow: "02 · INTELLIGENCE SUITE", title: "Analyze scenarios", text: "Proprietary tools that turn signals into actionable analysis.", target: "intelligence" },
-        { eyebrow: "03 · INTERACTIVE MAP", title: "Explore connections", text: "Geopolitical relationships and alignments across 42 key economies.", target: "mapa-geopolitico" },
-        { eyebrow: "04 · GEORISK INDEX", title: "Measure risk", text: "A weekly geopolitical risk indicator and its potential asset impact.", target: "georisk-index" },
+        { eyebrow: "01 · ADVISORY", title: "Prepare a transaction", text: "Business sales and acquisitions, fundraising and growth.", target: "advisory" },
+        { eyebrow: "02 · OPPORTUNITIES", title: "Explore opportunities", text: "Businesses and real estate assets. Further details on request.", target: "brokerage" },
+        { eyebrow: "03 · INTELLIGENCE", title: "Assess the impact", text: "Test risk scenarios and forecast cash needs.", target: "intelligence" },
       ],
     },
     obs: {
       label: "01 — GEOPOLITICAL OBSERVATORY",
-      title: "Real-Time Intelligence Feed",
-      sub: "Macro signals filtered through an investment lens. Every signal mapped to portfolio implications.",
+      title: "Economics and geopolitics observatory",
+      sub: "Dated news and analysis on what global developments could mean for businesses and markets.",
       full: "FULL ANALYSIS →",
       share: "SHARE",
       locked: "Register to access full analysis",
     },
     intel: {
       label: "02 — INVESTOR INTELLIGENCE",
-      title: "Proprietary Analytical Applications",
-      sub: "Tools that transform raw intelligence into actionable investment signals.",
+      title: "Tools for risk and cash flow analysis",
+      sub: "Test scenarios, forecast cash flow or research a property.",
       mlBadge: "MACHINE LEARNING · PROPRIETARY MODELS",
       mlText: "Our screening and forecasting protocols are powered by proprietary machine learning models under continuous development.",
       locked: "Exclusive access for registered members",
@@ -358,13 +348,13 @@ const T = {
     },
     adv: {
       label: "05 — ADVISORY",
-      title: "M&A & Growth Strategy",
-      sub: "Institutional advisory for companies navigating complexity.",
+      title: "Corporate advisory",
+      sub: "We help you assess options, prepare information and negotiate.",
     },
     acad: {
       label: "06 — ZENITH ACADEMIA",
-      title: "Intelligence-Driven Education",
-      sub: "Postgraduate programs taught by practitioners.",
+      title: "Practical training in finance and risk",
+      sub: "Short lessons with cases you can apply in your business.",
     },
     comm: {
       label: "07 — THE INNER CIRCLE",
@@ -400,7 +390,7 @@ const T = {
       send: "SEND REQUEST →",
       sent: "Request sent successfully",
       teaserTitle: "Request Investment Teaser",
-      enrollTitle: "Request Enrollment",
+      enrollTitle: "Notify me when it opens",
       contactTitle: "Contact Advisory",
       applyTitle: "Apply for Membership — Inner Circle",
     },
@@ -677,26 +667,26 @@ const FEED = [
 ];
 
 const OPS = [
-  { id: 1, type: "REAL ESTATE", name: "Automotive Platform Madrid", loc: "Chamberí, Madrid", size: "320m² · Active License", yield: "5.2%", status: "EXCLUSIVE", price: "€8.2M" },
-  { id: 2, type: "AGRI-LAND", name: "Finca Cabrerizas", loc: "Vilches, Jaén", size: "337 hectares", yield: "Agri + Dev", status: "EXCLUSIVE", price: "€2.8M" },
+  { id: 1, type: "REAL ESTATE", name: "Automotive Platform Madrid", loc: "Chamberí, Madrid" },
+  { id: 2, type: "AGRI-LAND", name: "Finca Cabrerizas", loc: "Vilches, Jaén" },
 ];
 
 const ADVISORY_MANDATES = [
  {id:"agri",sector:["AGROALIMENTACIÓN","AGRIFOOD"],title:["Empresa hortofrutícola","Fruit and vegetable company"],area:["España · Exportación","Spain · Export business"],service:["M&A · Crecimiento","M&A · Growth"],description:["Operador consolidado con actividad internacional y oportunidades de expansión.","Established international operator with expansion potential."]},
  {id:"restaurant",sector:["HOSTELERÍA","HOSPITALITY"],title:["Restaurante emblemático en Madrid","Landmark restaurant in Madrid"],area:["Comunidad de Madrid","Madrid region"],service:["Transmisión · Operador estratégico","Transaction · Strategic operator"],description:["Negocio de restauración reconocido y consolidado. Operación bajo confidencialidad.","Established landmark restaurant business. Confidential transaction."]},
- {id:"asian",sector:["RESTAURACIÓN","RESTAURANTS"],title:["Participación del 30% en restaurante asiático","30% stake in Asian restaurant"],area:["Madrid · Participación minoritaria","Madrid · Minority equity"],service:["Inversión minoritaria","Minority investment"],description:["Participación minoritaria en negocio de restauración con atractivo perfil de rentabilidad, sujeto a verificación.","Minority stake in restaurant business with an attractive return profile, subject to verification."]},
+ {id:"asian",sector:["RESTAURACIÓN","RESTAURANTS"],title:["Participación del 30% en restaurante asiático","30% stake in Asian restaurant"],area:["Madrid · Participación minoritaria","Madrid · Minority equity"],service:["Inversión minoritaria","Minority investment"],description:["Participación minoritaria en negocio de restauración con condiciones y documentación por confirmar.","Minority stake in restaurant business with terms and documentation subject to confirmation."]},
  {id:"saas",sector:["SAAS · LEGALTECH","SAAS · LEGALTECH"],title:["Startup SaaS de optimización fiscal","Tax optimization SaaS startup"],area:["España · Tecnología B2B","Spain · B2B technology"],service:["Fundraising · Capital crecimiento","Fundraising · Growth capital"],description:["Plataforma de automatización y cumplimiento fiscal para autónomos y pymes en captación de capital.","Tax automation and compliance platform for SMEs and self-employed professionals, raising capital."]}
 ];
 
 const TOOLS = [
   {
     name: "GeoRisk Dashboard",
-    desc: { es: "Scoring de riesgo geopolítico en tiempo real con sliders de escenario.", en: "Real-time geopolitical risk scoring with scenario sliders." },
+    desc: { es: "Compara escenarios geopolíticos y explora su sensibilidad por región y sector.", en: "Compare geopolitical scenarios and assess sensitivity by region and sector." },
     icon: "◈", status: "LIVE", ml: true, requiredTier: "intelligence",
   },
   {
     name: "GeoRisk Predictive ML",
-    desc: { es: "Análisis geopolítico predictivo con IA: forecast 12M, NLP analyzer, matriz de correlaciones y decision engine institucional.", en: "Predictive geopolitical intelligence with AI: 12M forecast, NLP analyzer, correlation matrix and institutional decision engine." },
+    desc: { es: "Modelos experimentales para contrastar escenarios. Las previsiones se muestran solo si los datos superan las comprobaciones.", en: "Experimental models for comparing scenarios. Forecasts are shown only when the data pass validation checks." },
     icon: "◈", status: "LIVE", ml: true, requiredTier: "intelligence",
   },
   {
@@ -734,21 +724,9 @@ const TOOLS_SOON = [
 ];
 
 const SERVICES = [
-  {
-    title: "M&A Advisory",
-    desc: { es: "Soporte transaccional end-to-end. Especializado en mid-market cross-border en Europa del Sur.", en: "End-to-end transaction support. Specialized in cross-border mid-market deals across Southern Europe." },
-    metric: "€50M+",
-  },
-  {
-    title: "Growth Advisory",
-    desc: { es: "Consultoría estratégica para empresas en puntos de inflexión. Framework cuantitativo.", en: "Strategic consulting for companies at inflection points. Quantitative framework." },
-    metric: "12 mandates",
-  },
-  {
-    title: "Capital Raising",
-    desc: { es: "Soluciones de capital estructurado conectando empresas con inversores institucionales.", en: "Structured capital solutions connecting companies with institutional investors." },
-    metric: "3 sectors",
-  },
+  { title: {es:"Vender o comprar una empresa", en:"Sell or acquire a business"}, desc:{es:"Valoramos la compañía, preparamos la operación y te acompañamos en la negociación.",en:"We value the business, prepare the transaction and support you through negotiations."} },
+  { title: {es:"Captar capital", en:"Raise capital"}, desc:{es:"Definimos cuánto capital necesitas, para qué y cómo presentar la oportunidad.",en:"We define how much capital you need, what it is for and how to present the opportunity."} },
+  { title: {es:"Preparar el crecimiento", en:"Plan for growth"}, desc:{es:"Comparamos opciones de expansión, sus riesgos y su impacto en caja.",en:"We compare expansion options, their risks and their impact on cash flow."} },
 ];
 
 const COURSES = [
@@ -1104,8 +1082,8 @@ const Nav = ({ lang, setLang, onNav }) => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
   const ids = ["observatory", "intelligence", "georisk-index", "mapa-geopolitico", "brokerage", "advisory", "academia", "inner-circle"];
-  const primaryNav = [0, 1, 4, 5];
-  const secondaryNav = [2, 3, 6, 7];
+  const primaryNav = [5, 4, 0, 1, 6];
+  const secondaryNav = [7, 2, 3];
   const labels = T[lang].nav;
 
   useEffect(() => {
@@ -1192,56 +1170,32 @@ const Nav = ({ lang, setLang, onNav }) => {
   );
 };
 
-const Hero = ({ lang, onNav }) => {
+const Hero = ({ lang, onNav, onContact }) => {
   const t = T[lang].hero;
-  const [loaded, setLoaded] = useState(false);
-
-  useEffect(() => {
-    const timer = setTimeout(() => setLoaded(true), 150);
-    return () => clearTimeout(timer);
-  }, []);
-
+  const es = lang === "es";
   return (
-    <section
-      id="hero"
-      style={{
-        minHeight: "100svh",
-        display: "flex",
-        flexDirection: "column",
-        justifyContent: "center",
-        alignItems: "center",
-        position: "relative",
-        overflow: "hidden",
-        padding: "152px clamp(18px,4vw,48px) 64px",
-        background: "var(--zrc-hero-bg)",
-      }}
-    >
-      <img
-        className="zrc-hero-globe"
-        src="/globe-bg.png"
-        aria-hidden="true"
-        style={{ position:"absolute", inset:0, width:"100%", height:"100%", objectFit:"cover", objectPosition:"center", display:"block", userSelect:"none", pointerEvents:"none" }}
-      />
-      <div style={{ position:"absolute", inset:0, background:"var(--zrc-hero-veil)", pointerEvents:"none" }} />
-      <div className="zrc-hero-content" style={{ position: "relative", zIndex: 1, textAlign: "center", maxWidth: 920, opacity: loaded ? 1 : 0, transform: loaded ? "none" : "translateY(20px)", transition: "opacity 0.8s ease, transform 0.8s cubic-bezier(0.16,1,0.3,1)" }}>
-        <div className="zrc-hero-eyebrow" style={{ fontFamily: F.mono, fontSize: 10, color: "var(--zrc-label)", letterSpacing: "0.25em", marginBottom: 28, fontWeight: 400, opacity: 0.96 }}>{t.tag}</div>
-        <h1 style={{ fontFamily: F.display, fontSize: "clamp(36px,5.5vw,68px)", fontWeight: 400, color: C.text, margin: 0, lineHeight: 1.16, letterSpacing: "-0.02em" }}>
-          {t.h1}<br />{t.h2}<br /><span style={{ color: "var(--zrc-hero-emphasis)", fontStyle: "italic", fontWeight: 400 }}>{t.h3}</span>
-        </h1>
-        <p style={{ fontFamily: F.body, fontSize: 16, color: C.textSec, maxWidth: 620, margin: "26px auto 0", lineHeight: 1.75, fontWeight: 300 }}>{t.sub}</p>
-        <div className="zrc-hero-actions">
-          <button onClick={() => onNav(t.cta1Target)} className="zrc-hero-button zrc-hero-primary">{t.cta1}</button>
-          <button onClick={() => onNav(t.cta2Target)} className="zrc-hero-button zrc-hero-secondary">{t.cta2}</button>
+    <section id="hero" className="zrc-advisory-hero">
+      <div className="zrc-hero-layout">
+        <div className="zrc-hero-content">
+          <div className="zrc-hero-eyebrow">{t.tag}</div>
+          <h1>{t.h1}</h1>
+          <p>{t.sub}</p>
+          <div className="zrc-hero-actions">
+            <button type="button" onClick={onContact} className="zrc-hero-button zrc-hero-primary">{t.cta1}</button>
+            <button type="button" onClick={() => onNav("observatory")} className="zrc-hero-button zrc-hero-secondary">{t.cta2}</button>
+          </div>
         </div>
-        <div className="zrc-hero-paths" aria-label={lang === "es" ? "Herramientas de inteligencia ZRC" : "ZRC intelligence tools"}>
-          {t.paths.map((path) => (
-            <button key={path.eyebrow} className="zrc-hero-path" onClick={() => onNav(path.target)}>
-              <span className="zrc-hero-path-eyebrow">{path.eyebrow}</span>
-              <span className="zrc-hero-path-title">{path.title}</span>
-              <span className="zrc-hero-path-text">{path.text}</span>
-            </button>
-          ))}
-        </div>
+        <figure className="zrc-hero-photo">
+          <img src="/images/zrc-madrid-cuatro-torres.webp" width="563" height="480" fetchPriority="high" alt={es ? "Las Cuatro Torres de Madrid" : "Madrid's Cuatro Torres skyline"} />
+          <figcaption>{es ? "Distrito financiero de Madrid" : "Madrid financial district"}</figcaption>
+        </figure>
+      </div>
+      <div className="zrc-hero-paths" aria-label={es ? "Qué puedes hacer con ZRC" : "What you can do with ZRC"}>
+        {t.paths.map(path => <button key={path.target} type="button" className="zrc-hero-path" onClick={() => onNav(path.target)}>
+          <span className="zrc-hero-path-eyebrow">{path.eyebrow}</span>
+          <span className="zrc-hero-path-title">{path.title}</span>
+          <span className="zrc-hero-path-text">{path.text}</span>
+        </button>)}
       </div>
     </section>
   );
@@ -1510,7 +1464,7 @@ const Intelligence = ({ lang, countryContext }) => {
                     onClick={openLogin}
                     style={{ marginTop: 20, padding: "12px 16px", background: C.goldDim, border: `1px solid ${C.goldBorder}`, textAlign: "center", width: "100%", cursor: "pointer" }}
                   >
-                    <span style={{ fontFamily: F.mono, fontSize: 9, color: C.gold, letterSpacing: "0.1em" }}><LockIcon size={12} style={{ marginRight: 8 }} />{t.locked}</span>
+                    <span style={{ fontFamily: F.mono, fontSize: 9, color: C.gold, letterSpacing: "0.1em" }}><LockIcon size={12} style={{ marginRight: 8 }} />{!tool.requiredTier ? (lang === "es" ? "Gratis con una cuenta" : "Free with an account") : (lang === "es" ? "Disponible con Intelligence" : "Available with Intelligence")}</span>
                   </button>
                 )}
               </div>
@@ -1730,8 +1684,7 @@ const Brokerage = ({ lang }) => {
               <div className="zrc-advisory-mandate-body">
                 <span className="zrc-advisory-index">{String(i+1).padStart(2,"0")} / {String(OPS.length).padStart(2,"0")}</span>
                 <h4>{op.name}</h4><p className="zrc-advisory-location">{op.loc}</p>
-                <p className="zrc-advisory-detail">{op.size} · {op.yield}</p>
-                <span className="zrc-advisory-service">{op.price}</span>
+                <p className="zrc-advisory-detail">{lang === "es" ? "Disponibilidad y datos del activo por confirmar." : "Availability and asset details subject to confirmation."}</p>
               </div>
               <button type="button" className="zrc-advisory-cta" onClick={() => openTeaser(op)}>{lang === "es" ? "SOLICITAR INFORMACIÓN" : "REQUEST DETAILS"}</button>
             </article>
@@ -1753,41 +1706,36 @@ const Brokerage = ({ lang }) => {
   );
 };
 
-const Advisory = ({ lang }) => {
+const Advisory = ({ lang, onContact }) => {
   const t = T[lang].adv;
-  const [modal, setModal] = useState(false);
 
   return (
     <Sec id="advisory">
       <div className="zrc-advisory-intro">
       <SH label={t.label} title={t.title} sub={t.sub} />
       </div>
-      <CardRail label={lang === "es" ? "Servicios de advisory" : "Advisory services"} lang={lang}>
+      <div className="zrc-services-grid">
         {SERVICES.map((s, i) => (
           <FadeIn key={i} delay={i * 0.08}>
             <div style={{ padding: "28px 24px", background: C.surface, border: `1px solid ${C.border}`, borderRadius: 18, position: "relative" }}>
-              <div style={{ fontFamily: F.body, fontSize: 28, color: C.gold, opacity: 0.4, marginBottom: 12 }}>{s.metric}</div>
-              <h3 style={{ fontFamily: F.body, fontSize: 20, fontWeight: 600, color: C.text, margin: "0 0 10px" }}>{s.title}</h3>
+              <h3 style={{ fontFamily: F.body, fontSize: 20, fontWeight: 600, color: C.text, margin: "0 0 10px" }}>{s.title[lang]}</h3>
               <p style={{ fontFamily: F.body, fontSize: 13, color: C.textSec, lineHeight: 1.6, fontWeight: 300 }}>{s.desc[lang]}</p>
             </div>
           </FadeIn>
         ))}
-      </CardRail>
+      </div>
       <a href="#brokerage" className="zrc-opportunities-link">{lang === "es" ? "Ver todas las oportunidades de inversión →" : "Explore all investment opportunities →"}</a>
       <FadeIn delay={0.2}>
         <div style={{ marginTop: 32, padding: "24px", background: C.surface, border: `1px solid ${C.border}`, borderRadius: 18, display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 16 }}>
           <div>
-            <div style={{ fontFamily: F.mono, fontSize: 10, color: C.gold, letterSpacing: "0.1em", marginBottom: 4 }}>MANDATE INQUIRY</div>
-            <p style={{ fontFamily: F.body, fontSize: 13, color: C.textSec, margin: 0 }}>{lang === "es" ? "Consulta de mandato confidencial. Respuesta en 48h." : "Confidential mandate inquiry. Response within 48h."}</p>
+            <div style={{ fontFamily: F.mono, fontSize: 10, color: C.gold, letterSpacing: "0.1em", marginBottom: 4 }}>{lang === "es" ? "TU OPERACIÓN" : "YOUR TRANSACTION"}</div>
+            <p style={{ fontFamily: F.body, fontSize: 13, color: C.textSec, margin: 0 }}>{lang === "es" ? "Cuéntanos qué estás valorando. Trataremos tu consulta de forma confidencial." : "Tell us what you are considering. We will treat your enquiry confidentially."}</p>
           </div>
-          <button onClick={() => setModal(true)} style={{ fontFamily: F.mono, fontSize: 10, letterSpacing: "0.1em", padding: "10px 24px", background: C.gold, color: C.bg, border: "none", borderRadius: 10, cursor: "pointer", fontWeight: 600, whiteSpace: "nowrap" }}>
+          <button onClick={onContact} style={{ fontFamily: F.mono, fontSize: 10, letterSpacing: "0.1em", padding: "10px 24px", background: C.gold, color: C.bg, border: "none", borderRadius: 10, cursor: "pointer", fontWeight: 600, whiteSpace: "nowrap" }}>
             {lang === "es" ? "CONSULTAR →" : "INQUIRE →"}
           </button>
         </div>
       </FadeIn>
-      <Modal open={modal} onClose={() => setModal(false)} title={T[lang].form.contactTitle}>
-        <ContactForm context="Advisory Mandate" onClose={() => setModal(false)} lang={lang} />
-      </Modal>
     </Sec>
   );
 };
@@ -1809,22 +1757,27 @@ const Academia = ({ lang }) => {
   return (
     <Sec id="academia">
       <SH label={t.label} title={t.title} sub={t.sub} />
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 16 }}>
+      <article className="zrc-academia-sample">
+        <span>{lang === "es" ? "LECCIÓN DE MUESTRA" : "SAMPLE LESSON"}</span>
+        <h3>{lang === "es" ? "Del titular geopolítico al flujo de caja" : "From geopolitical headlines to cash flow"}</h3>
+        <p>{lang === "es" ? "Caso ficticio: una importadora paga 8.000 € al día al embarcar. El tránsito pasa de 30 a 45 días. ¿Cuánta caja adicional queda inmovilizada?" : "Fictional case: an importer pays €8,000 a day at shipment. Transit time rises from 30 to 45 days. How much more cash is tied up?"}</p>
+        <details><summary>{lang === "es" ? "Ver cálculo y cómo usarlo" : "See the calculation and how to use it"}</summary>
+          <p>{lang === "es" ? "8.000 € × 15 días = 120.000 € más en tránsito, con compras y plazos de pago constantes. No es una pérdida ni un pago único. Usa la previsión de caja semanal para saber cuándo faltará liquidez y valorar si conviene renegociar plazos." : "€8,000 × 15 days = €120,000 more in transit, with constant purchases and payment terms. This is neither a loss nor a one-off payment. Use a weekly cash forecast to see when liquidity could run short and assess whether to renegotiate terms."}</p>
+        </details>
+      </article>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 260px), 1fr))", gap: 16 }}>
         {COURSES.map((c, i) => (
           <FadeIn key={c.id} delay={i * 0.06}>
             <div style={{ padding: "24px", background: C.surface, border: `1px solid ${C.border}`, borderRadius: 18, display: "flex", flexDirection: "column", gap: 12 }}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
-                <Badge label={c.status} variant={c.status === "ENROLLING" ? "live" : "monitor"} />
-                <span style={{ fontFamily: F.mono, fontSize: 9, color: C.textMuted }}>{c.level}</span>
+                <Badge label={lang === "es" ? "EN PREPARACIÓN" : "IN DEVELOPMENT"} variant="monitor" />
+
               </div>
               <h3 style={{ fontFamily: F.body, fontSize: 18, fontWeight: 600, color: C.text, margin: 0, lineHeight: 1.3 }}>{c.title[lang]}</h3>
-              <div style={{ display: "flex", gap: 16 }}>
-                <span style={{ fontFamily: F.mono, fontSize: 9, color: C.textMuted }}>{c.mod} {lang === "es" ? "módulos" : "modules"}</span>
-                <span style={{ fontFamily: F.mono, fontSize: 9, color: C.textMuted }}>{c.hrs}h</span>
-              </div>
+
               {c.status === "ENROLLING" && (
                 <button onClick={() => openEnroll(c)} style={{ fontFamily: F.mono, fontSize: 9, letterSpacing: "0.1em", padding: "7px 14px", background: "transparent", color: C.gold, border: `1px solid ${C.goldBorder}`, borderRadius: 10, cursor: "pointer", alignSelf: "flex-start" }}>
-                  {lang === "es" ? "INSCRIBIRSE →" : "ENROLL →"}
+                  {lang === "es" ? "AVISADME CUANDO ABRA →" : "NOTIFY ME WHEN IT OPENS →"}
                 </button>
               )}
             </div>
@@ -1939,6 +1892,7 @@ const ZRCPlatform = () => {
     else if (window.location.hash === "#observatory" || window.location.hash === "#intelligence") document.getElementById(window.location.hash.slice(1))?.scrollIntoView({block:"start"});
   }, [publication]);
   const [icPage, setIcPage] = useState(null);
+  const [advisoryContact, setAdvisoryContact] = useState(false);
   // Público, sin login — el mapa es el imán de tráfico/SEO de la familia
   // GeoRisk, así que su apertura no pasa por ningún gate de auth/tier
   // (a diferencia de showGeoRisk/showGeoRiskML, que solo se activan desde
@@ -2125,6 +2079,23 @@ const ZRCPlatform = () => {
         .nav-language { min-width:42px; background:${C.goldDim}; color:${C.gold}; }
         .nav-login { border-color:${C.gold}; background:${C.gold}; color:${C.bg}; }
         .nav-login:hover { background:${C.goldHover}; color:${C.bg}; }
+        .zrc-advisory-hero { padding:clamp(140px,14vw,178px) clamp(18px,5vw,70px) 52px; background:var(--zrc-hero-bg); }
+        .zrc-hero-layout { display:grid; grid-template-columns:1.13fr 1fr; align-items:center; gap:clamp(28px,5vw,78px); max-width:1220px; margin:auto; }
+        .zrc-hero-layout .zrc-hero-eyebrow { color:var(--zrc-label); font:600 11px/1.5 ${F.mono}; letter-spacing:.12em; margin:0 0 16px; }
+        .zrc-hero-layout h1 { font:400 clamp(35px,4.2vw,63px)/1.08 ${F.display}; letter-spacing:-.036em; margin:0; color:${C.text}; }
+        .zrc-hero-layout .zrc-hero-content > p { margin:20px 0 0; }
+        .zrc-hero-layout .zrc-hero-actions { justify-content:flex-start; }
+        .zrc-hero-photo { position:relative; margin:0; overflow:hidden; min-width:0; border-radius:12px; background:${C.surface}; }
+        .zrc-hero-photo img { width:100%; height:auto; aspect-ratio:563/480; display:block; object-fit:cover; }
+        .zrc-hero-photo figcaption { position:absolute; inset:auto 0 0; padding:24px 18px 12px; background:linear-gradient(transparent,rgba(8,15,23,.9)); color:#fff; font:500 12px ${F.body}; }
+        .zrc-advisory-hero .zrc-hero-paths { max-width:1220px; grid-template-columns:repeat(3,minmax(0,1fr)); margin-inline:auto; }
+        .zrc-services-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+        .zrc-academia-sample { padding:24px; margin-bottom:22px; background:${C.surface}; border:1px solid ${C.goldBorder}; border-radius:18px; color:${C.text}; }
+        .zrc-academia-sample summary { cursor:pointer; color:${C.gold}; }
+        @media(max-width:820px) {
+          .zrc-hero-layout,.zrc-advisory-hero .zrc-hero-paths,.zrc-services-grid { grid-template-columns:1fr; }
+          .zrc-hero-photo img { aspect-ratio:16/9; object-position:50% 48%; }
+        }
         .zrc-hero-actions { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin-top:34px; }
         .zrc-hero-button { display:inline-flex; align-items:center; justify-content:center; gap:12px; min-height:48px; padding:0 22px; border-radius:4px; cursor:pointer; font-family:${F.body}; font-size:13px; font-weight:600; letter-spacing:.025em; transition:transform .2s ease, background .2s ease, border-color .2s ease; }
         .zrc-hero-button:hover { transform:translateY(-2px); }
@@ -2220,7 +2191,10 @@ const ZRCPlatform = () => {
       {publication ? <ObservatoryReader key={publication} id={publication} lang={lang} setLang={setLang} useAuth={useAuth} /> : <div inert={icPage ? "" : undefined} aria-hidden={icPage ? true : undefined}>
       <Nav lang={lang} setLang={setLang} onNav={onNav} />
       <MarketTicker lang={lang} />
-      <Hero lang={lang} onNav={onNav} />
+      <Hero lang={lang} onNav={onNav} onContact={() => setAdvisoryContact(true)} />
+      <Modal open={advisoryContact} onClose={() => setAdvisoryContact(false)} title={lang === "es" ? "Hablar de una operación" : "Discuss a transaction"}>
+        <ContactForm context="Advisory Mandate" onClose={() => setAdvisoryContact(false)} lang={lang} />
+      </Modal>
       <GoldDivider />
       <Observatory lang={lang} useAuth={useAuth} useSubscription={useSubscription} useHeadlines={useHeadlines} FadeIn={FadeIn} Sec={Sec} SH={SH} GoldDivider={GoldDivider} T={T} />
       <GoldDivider />
@@ -2288,13 +2262,13 @@ const ZRCPlatform = () => {
       <GoldDivider />
       <Brokerage lang={lang} />
       <GoldDivider />
-      <Advisory lang={lang} />
+      <Advisory lang={lang} onContact={() => setAdvisoryContact(true)} />
       <GoldDivider />
       <Academia lang={lang} />
       <GoldDivider />
 
 
-      <Community lang={lang} onExplore={() => onNav("inner-circle")} />
+      <Community lang={lang} onExplore={() => openInnerCircle("inner-circle")} />
       <Footer lang={lang} />
       <ZenithAssistant lang={lang} onNav={onNav} hidden={!!icPage} />
       </div> }
