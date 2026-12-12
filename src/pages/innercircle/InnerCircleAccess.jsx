@@ -139,17 +139,17 @@ export default function InnerCircleAccess({ onBack, onApproved }) {
     <IcText><main className="ic-desk ic-entry" onClick={navigateIcSection}>
       <header><div><span className="ic-kicker">ZENITH RISE CAPITAL</span><div style={{fontSize:20}}>The Inner Circle</div></div>{onBack&&<button className="ic-button ic-button-quiet" onClick={onBack}>← Volver a ZRC</button>}<IcLanguageSwitch/><nav aria-label="Contenidos y membresía"><a href="#ic-preview">Contenidos de la edición</a><a href="#ic-benefits">Qué incluye</a><a href="#ic-access">Cómo acceder</a></nav></header>
       <section>
-        <span className="ic-kicker">CONOCE EL CÍRCULO · ANTES DE SOLICITAR ACCESO</span>
-        <h1>Una edición para entender.<br/><span style={{color:'var(--ic-gold)'}}>Un espacio para decidir.</span></h1>
-        <p className="ic-lead">Análisis internacional para empresarios, inversores y asesores. Descubre los temas de la edición y solicita acceso al espacio de miembros.</p>
+        <span className="ic-kicker">ACCESO PREFERENTE · POR SOLICITUD</span>
+        <h1>Oportunidades seleccionadas<br/><span style={{color:'var(--ic-gold)'}}>según tu perfil.</span></h1>
+        <p className="ic-lead">Comparte tu perfil para que podamos avisarte de determinadas operaciones antes de su difusión general, si hay encaje y autorización. Empezamos con información sin identificar a la empresa ni al propietario.</p>
         <div className="ic-actions"><button className="ic-button" onClick={()=>{setMode('request');setMessage('');}}>Solicitar membresía gratuita →</button><button className="ic-button ic-button-quiet" onClick={()=>{setMode('check');setMessage('');}}>Ya soy miembro · Iniciar sesión</button></div>
         <p className="ic-small">Acceso gratuito durante esta etapa · admisión por aprobación. No hay renovación de pago automática. Cualquier cambio futuro de precio requerirá información previa y tu aceptación.</p>
         <div id="ic-preview"><PublicReports lang={lang}/></div>
-        <p id="ic-benefits" className="ic-small">Dentro: análisis editorial, seguimiento de señales y herramientas de decisión.</p>
+        <p id="ic-benefits" className="ic-small">Los miembros también pueden consultar la edición editorial y las herramientas de análisis del círculo.</p>
         <h2 id="ic-access">Cómo funciona el acceso</h2>
-        <p>Presenta tu perfil. Revisamos la solicitud y, una vez aprobada, recibes tus credenciales. Al iniciar sesión, entras directamente a la edición, los dossiers y tu ficha de trabajo.</p>
+        <p>Indica sector, geografía y tamaño orientativo de operación. ZRC revisa cada solicitud. Si quieres conocer más de una operación concreta, confirmamos su vigencia y podemos solicitar un acuerdo de confidencialidad.</p>
         <div className="ic-actions"><button className="ic-button" onClick={()=>{setMode('request');setMessage('');}}>Solicitar acceso →</button></div>
-        <details><summary>¿Qué incluye y qué se contrata aparte?</summary><p>La membresía incluye la nota editorial, el comentario mensual con fuentes, los dossiers metodológicos y tu ficha de decisión personal. Intelligence, Institutional y los encargos de Advisory tienen condiciones separadas. No se garantiza acceso a operaciones ni presentaciones a inversores.</p></details>
+        <details><summary>¿Qué incluye y qué se contrata aparte?</summary><p>La admisión es independiente de las suscripciones. El acceso preferente no supone reserva, asignación, recomendación de inversión ni garantía de recibir operaciones.</p></details>
         <details><summary>¿Dónde se guarda mi ficha?</summary><p>En el navegador donde trabajas, con opción de descarga. Actualmente no se sincroniza entre dispositivos y la fecha de revisión no genera avisos.</p></details>
       </section>
     </main></IcText>
@@ -207,9 +207,9 @@ export default function InnerCircleAccess({ onBack, onApproved }) {
             </select>
           </label>
           <label style={{ display: "block" }}>
-            <span style={labelStyle}>Motivo de acceso (opcional)</span>
+            <span style={labelStyle}>Criterios de búsqueda (opcional)</span>
             <textarea rows={3} value={reason} onChange={(e) => setReason(e.target.value)}
-            placeholder="Describe brevemente tu interés estratégico..."
+            placeholder="Tipo de operación, sectores, geografía y rango de importe."
             style={{ ...inputStyle, resize: "none", paddingTop: 10 }} />
           </label>
           {message && <p style={{ fontFamily: "'IBM Plex Mono',monospace", fontSize: "clamp(11px,3vw,12px)", letterSpacing: "0.2em", color: "rgba(184,152,42,0.85)", textAlign: "center" }}>{message}</p>}
