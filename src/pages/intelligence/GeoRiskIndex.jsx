@@ -268,8 +268,57 @@ function WeeklyDigestCapture({ lang }) {
   );
 }
 
+const INVESTOR_READOUT = {
+  "es": {
+    "label": "Lectura para el inversor",
+    "title": "Del titular a la decisión",
+    "context": "Escenario ilustrativo, independiente del índice.",
+    "cards": [
+      [
+        "Señal",
+        "El EUR/USD baja de 1,10 a 1,05."
+      ],
+      [
+        "Impacto en caja",
+        "Una factura de 100.000 dólares cuesta más en euros.",
+        "Pasa de 90.909 a 95.238 euros, sin comisiones.",
+        "Son 4.329 euros más."
+      ],
+      [
+        "Decisión",
+        "¿Qué coste adicional justificaría cubrir el riesgo de cambio?"
+      ]
+    ],
+    "cta": "Explora las herramientas de GeoRisk",
+    "disclaimer": "No es una previsión ni una recomendación."
+  },
+  "en": {
+    "label": "Investor readout",
+    "title": "From headline to decision",
+    "context": "Illustrative scenario, independent of the index.",
+    "cards": [
+      [
+        "Signal",
+        "EUR/USD falls from 1.10 to 1.05."
+      ],
+      [
+        "Cash impact",
+        "A $100,000 invoice rises from €90,909 to €95,238.",
+        "That is €4,329 extra, excluding fees."
+      ],
+      [
+        "Decision",
+        "What extra cost would justify hedging your currency exposure?"
+      ]
+    ],
+    "cta": "Explore the GeoRisk tools",
+    "disclaimer": "This is neither a forecast nor a recommendation."
+  }
+};
+
 export default function GeoRiskIndex({ lang = "es", useAuth, FadeIn, Sec, SH, GoldDivider }) {
   const { openPricing } = useAuth();
+  const readout = INVESTOR_READOUT[lang] || INVESTOR_READOUT.es;
   const [history, setHistory] = useState([]);
   const [live, setLive] = useState(null);
   const [diagnostics, setDiagnostics] = useState(null);
@@ -392,21 +441,21 @@ export default function GeoRiskIndex({ lang = "es", useAuth, FadeIn, Sec, SH, Go
       <FadeIn delay={0.12}><MorningRiskCompanion lang={lang}/></FadeIn>
 
       <FadeIn delay={0.14}>
-        <div style={{background:C.surface,border:`1px solid ${C.border}`,borderRadius:18,padding:"17px 20px",marginBottom:16}}>
-          <div style={{fontFamily:F.mono,fontSize:10,color:C.gold,letterSpacing:".12em",marginBottom:11}}>{lang==="es"?"LECTURA PARA EL INVERSOR":"INVESTOR READOUT"}</div>
-          <div style={{fontSize:15,fontFamily:F.body,fontWeight:650,color:C.text,marginBottom:13}}>
-             {publicationOverdue?(lang==="es"?"Lectura histórica; pendiente de actualización editorial":"Historical reading; editorial refresh pending")
-               :displayValue===null?(lang==="es"?"Pendiente de una lectura verificable":"Awaiting verified reading")
-              :lang==="es"?`Riesgo ${riskLabel(displayValue).toLowerCase()}${latestTrend==="stable"?", sin cambios semanales relevantes":latestTrend==="rising"?", en aumento":latestTrend==="falling"?", en descenso":""}.`
-              :`${bandOf(displayValue).labelEn.toLowerCase()} risk${latestTrend==="stable"?", broadly stable":latestTrend==="rising"?", rising":latestTrend==="falling"?", falling":""}.`}
-          </div>
+        <article id="lectura-inversor" aria-labelledby="lectura-inversor-title" style={{scrollMarginTop:140,background:C.surface,border:`1px solid ${C.border}`,borderRadius:18,padding:"17px 20px",marginBottom:16}}>
+          <div style={{fontFamily:F.mono,fontSize:10,color:C.gold,letterSpacing:".12em",textTransform:"uppercase",marginBottom:11}}>{readout.label}</div>
+          <h3 id="lectura-inversor-title" style={{fontSize:17,fontFamily:F.body,fontWeight:650,color:C.text,margin:"0 0 6px"}}>{readout.title}</h3>
+          <p style={{fontSize:12,color:C.textSec,margin:"0 0 13px"}}>{readout.context}</p>
           <div className="zrc-gri-focus">
-            <div><strong style={{fontSize:12}}>{lang==="es"?"01 · Qué impulsa el índice":"01 · Main driver"}</strong><p style={{margin:"7px 0 0",fontSize:12,color:C.textSec}}>{displayScenario||"—"}</p></div>
-            <div><strong style={{fontSize:12}}>{lang==="es"?"02 · Qué vigilar":"02 · Watch"}</strong><p style={{margin:"7px 0 0",fontSize:12,color:C.textSec}}>{lang==="es"?"Energía, divisas y rendimientos soberanos":"Energy, FX and sovereign yields"}</p></div>
-            <div><strong style={{fontSize:12}}>{lang==="es"?"03 · Cómo usarlo":"03 · Next step"}</strong><p style={{margin:"7px 0 0",fontSize:12,color:C.textSec}}>{lang==="es"?"Contrastar exposición y evolución histórica de activos":"Review exposure and historical asset behavior"}</p></div>
+            {readout.cards.map(([heading,...sentences], index) => (
+              <div key={heading}>
+                <strong style={{fontSize:12}}>{`0${index + 1} · ${heading}`}</strong>
+                <p style={{margin:"7px 0 0",fontSize:12,color:C.textSec}}>{sentences.join(" ")}</p>
+              </div>
+            ))}
           </div>
-          <div style={{fontSize:11,color:C.textMuted,marginTop:11}}>{lang==="es"?"Activos para seguimiento, no recomendaciones ni impactos de precio pronosticados.":"Watchlist, not asset recommendations or price forecasts."}</div>
-        </div>
+          <a href="#intelligence" style={{display:"inline-block",color:C.gold,fontSize:13,fontWeight:650,marginTop:13,textUnderlineOffset:3}}>{readout.cta}</a>
+          <p style={{fontSize:11,color:C.textMuted,margin:"8px 0 0"}}>{readout.disclaimer}</p>
+        </article>
       </FadeIn>
 
       <FadeIn delay={0.17}>
