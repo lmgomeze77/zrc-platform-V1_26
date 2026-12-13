@@ -1225,9 +1225,8 @@ const Hero = ({ lang, onNav }) => {
           </div>
         </div>
         <figure className="zrc-hero-photo">
-          <img src="/images/zrc-rotterdam-port.webp" width="1440" height="1008" fetchPriority="high"
-            alt={es ? "Grúas y luces del puerto de Róterdam al anochecer" : "Cranes and harbour lights at the Port of Rotterdam at dusk"} />
-          <figcaption>{es ? "Europoort · Róterdam" : "Europoort · Rotterdam"}</figcaption>
+          <img src="/images/zrc-intelligence-globe.webp" width="1536" height="1024" fetchPriority="high"
+            alt={es ? "Ilustración de un globo oscuro con conexiones en dorado" : "Illustration of a dark globe with gold connections"} />
         </figure>
       </div>
       <section className="zrc-home-intelligence" aria-labelledby="zrc-home-intel-title">
@@ -2145,8 +2144,7 @@ const ZRCPlatform = () => {
         .zrc-hero-layout .zrc-hero-content > p { margin:20px 0 0; }
         .zrc-hero-layout .zrc-hero-actions { justify-content:flex-start; }
         .zrc-hero-photo { position:relative; margin:0; overflow:hidden; min-width:0; border-radius:12px; background:${C.surface}; }
-        .zrc-hero-photo img { width:100%; height:auto; aspect-ratio:10/7; display:block; object-fit:cover; }
-        .zrc-hero-photo figcaption { position:absolute; inset:auto 0 0; padding:24px 18px 12px; background:linear-gradient(transparent,rgba(8,15,23,.9)); color:#fff; font:500 12px ${F.body}; }
+        .zrc-hero-photo img { width:100%; height:auto; aspect-ratio:3/2; display:block; object-fit:cover; }
         .zrc-advisory-hero .zrc-hero-paths { max-width:1220px; grid-template-columns:repeat(3,minmax(0,1fr)); margin-inline:auto; }
         .zrc-home-intelligence { max-width:1220px; margin:34px auto 0; padding-top:20px; border-top:1px solid ${C.border}; }
         .zrc-home-intelligence h2,.zrc-home-intelligence h3 { font:400 clamp(23px,2.4vw,32px)/1.15 ${F.display}; margin:0; }
