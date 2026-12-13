@@ -1,0 +1,144 @@
+{
+  "title": [
+    "España 2027: invertir en los cuellos de botella",
+    "Spain 2027: invest in the bottlenecks"
+  ],
+  "sub": [
+    "Cinco tesis y doce sectores para identificar quién aporta la infraestructura y los servicios que escasean.",
+    "Five theses and twelve sectors to find who provides scarce infrastructure and services."
+  ],
+  "macro": [
+    [
+      "PIB real",
+      "Real GDP",
+      "2,1 %",
+      "2.1%"
+    ],
+    [
+      "Inflación armonizada",
+      "HICP inflation",
+      "3,3 %",
+      "3.3%"
+    ],
+    [
+      "Paro",
+      "Unemployment",
+      "9,6 %",
+      "9.6%"
+    ],
+    [
+      "Deuda pública / PIB",
+      "Public debt / GDP",
+      "97,9 %",
+      "97.9%"
+    ]
+  ],
+  "score": [
+    [
+      "Infraestructura energética y almacenamiento",
+      "Energy infrastructure and storage",
+      95
+    ],
+    [
+      "Centros de datos e infraestructura digital",
+      "Data centres and digital infrastructure",
+      94
+    ],
+    [
+      "IA, SaaS vertical y automatización",
+      "AI, vertical SaaS and automation",
+      92
+    ],
+    [
+      "Defensa y aeroespacial",
+      "Defence and aerospace",
+      91
+    ],
+    [
+      "Salud y economía sénior",
+      "Healthcare and silver economy",
+      89
+    ],
+    [
+      "Vivienda y alojamiento alternativo",
+      "Housing and alternative living",
+      88
+    ],
+    [
+      "Agua y tecnología hídrica",
+      "Water management and technology",
+      87
+    ],
+    [
+      "Ciberseguridad defensiva",
+      "Defensive cybersecurity",
+      86
+    ],
+    [
+      "Automatización industrial",
+      "Industrial automation",
+      84
+    ],
+    [
+      "Agroalimentación y agrotecnología",
+      "Agrifood and agtech",
+      82
+    ],
+    [
+      "Logística y cadenas de suministro",
+      "Logistics and supply chains",
+      80
+    ],
+    [
+      "Turismo y hostelería premium",
+      "Premium tourism and hospitality",
+      77
+    ]
+  ],
+  "theses": [
+    [
+      "Red eléctrica y capacidad de cómputo",
+      "Power grids and compute capacity",
+      "La AIE sitúa las renovables eléctricas en unos 119 GW en 2025. El cuello de botella pasa por la conexión, la flexibilidad y la capacidad de entregar potencia, no solo por añadir generación.",
+      "The IEA puts renewable power capacity at roughly 119 GW in 2025. The bottleneck is grid connection, flexibility and usable power, not just adding generation."
+    ],
+    [
+      "Autonomía estratégica europea",
+      "European strategic autonomy",
+      "Buscar proveedores industriales, trazabilidad de materiales y servicios de resiliencia. Distinguir programas anunciados de contratos; comprobar concentración de clientes y tiempos de homologación.",
+      "Look at industrial suppliers, materials traceability and resilience services. Separate announced programmes from contracts; check customer concentration and qualification lead times."
+    ],
+    [
+      "Economía demográfica",
+      "The demographic economy",
+      "Salud y vivienda cubren necesidades estructurales. La demanda no garantiza rentabilidad: importan el personal de cuidados, los permisos locales y el precio de entrada.",
+      "Healthcare and housing meet structural needs. Demand alone does not ensure returns: care staffing, local permits and entry prices matter."
+    ],
+    [
+      "Productividad impulsada por IA",
+      "AI-driven productivity",
+      "Priorizar software vertical para procesos recurrentes, como fiscalidad y contabilidad. Comprobar retención, costes de servicio y cuánto depende el producto de un proveedor de IA.",
+      "Prioritise vertical software for recurring work such as tax and accounting. Check retention, cost to serve, and dependence on an AI provider."
+    ],
+    [
+      "Agua, alimentación y clima",
+      "Water, food and climate",
+      "Buscar soluciones medibles de reúso, fugas y eficiencia agraria. Separar operación contratada de concesiones o inversiones todavía no adjudicadas.",
+      "Look for measurable solutions in water reuse, leak detection and farm efficiency. Separate contracted operations from investments or concessions not yet awarded."
+    ]
+  ],
+  "src": {
+    "commission": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/spain/economic-forecast-spain_en",
+    "iea": "https://www.iea.org/reports/spain-2026/executive-summary",
+    "aragon": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?BASE=BOLE&CMD=VERDOC&DOCN=007962943&SEC=BUSQUEDA_AVANZADA",
+    "housing": "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025_En.pdf#page=14",
+    "water": "https://commission.europa.eu/topics/environment/water-resilience-strategy_es",
+    "materials": "https://commission.europa.eu/topics/competitiveness/critical-raw-materials_en",
+    "hormuz": "https://www.iea.org/reports/oil-market-report-december-2026",
+    "suez": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/red-sea-diversion-tracker",
+    "freight": "https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry",
+    "fed": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "bls": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+    "ecb": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-graph-usd.en.html"
+  }
+}

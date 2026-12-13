@@ -35,6 +35,7 @@ export default function GeoRiskWeeklyBrief({onOpenTariffs}){
         <p style={{fontSize:14,lineHeight:1.5,margin:"0 0 12px"}}><b>Dato.</b> {item.fact}</p>
         <p style={{fontSize:14,lineHeight:1.5,color:"#C7D9E9",margin:"0 0 12px"}}><b>Para decidir.</b> {item.implication}</p>
         <a href={item.url} target="_blank" rel="noreferrer" style={{color:"#A6D3FC",fontSize:12}}>{item.source} · {item.date} ↗</a>
+        {item.related_sources?.map(source => <p key={source.url} style={{margin:"4px 0 0"}}><a href={source.url} target="_blank" rel="noreferrer" style={{color:"#A6D3FC",fontSize:12}}>{source.label} · {source.date} ↗</a></p>)}
       </article>)}
     </div>
     <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,300px),1fr))",gap:12,marginTop:14}}>
@@ -44,9 +45,8 @@ export default function GeoRiskWeeklyBrief({onOpenTariffs}){
       </section>
       <section style={card}>
         <h3 style={{fontSize:17,margin:"0 0 8px"}}>Índice ZRC · control editorial</h3>
-        <p style={{fontSize:14,lineHeight:1.55,margin:"0 0 9px"}}>Última observación indicada en el briefing: <b>{brief.proposed_index.previous.toFixed(2)}</b> ({brief.proposed_index.previous_date}). Su estado público debe comprobarse antes de citarla como vigente.</p>
-        <p style={{fontSize:14,lineHeight:1.55,margin:"0 0 9px"}}><b>{brief.proposed_index.value.toFixed(2)}</b> es una propuesta de actualización, <b>no un índice publicado</b>.</p>
-        <p style={{fontSize:12,lineHeight:1.5,color:"#B6C9DA",margin:0}}>{brief.proposed_index.note}</p>
+        <p style={{fontSize:14,lineHeight:1.55,margin:"0 0 9px"}}>Esta edición actualiza el contexto y las señales. No propone ni modifica una puntuación del ZRC-GRI.</p>
+        <a href="/#georisk-index" style={{color:"#A6D3FC",fontSize:12}}>Consultar la serie semanal verificada ↗</a>
       </section>
     </div>
     <details style={{...card,marginTop:14}}>

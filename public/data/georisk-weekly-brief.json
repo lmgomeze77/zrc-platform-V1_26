@@ -1,66 +1,73 @@
 {
-  "version": "2026-11-16-v1",
-  "published_at": "2026-11-16",
-  "valid_until": "2026-11-23",
-  "headline": "Más crudo disponible; la seguridad de las rutas sigue bajo presión",
-  "summary": "La recuperación de la oferta del Golfo alivia el petróleo, mientras los incidentes marítimos y la situación en Bab el-Mandeb impiden asumir una normalización logística.",
+  "version": "2026-12-13-v1",
+  "published_at": "2026-12-13",
+  "valid_until": "2026-12-20",
+  "headline": "Suez gana tráfico, pero fletes y financiación siguen bajo presión",
+  "summary": "La mejora del tránsito por Suez no se traslada automáticamente al coste logístico. La subida de la Fed refuerza la conveniencia de simular por separado el coste de la deuda y el tipo de cambio.",
   "signals": [
     {
-      "id": "hormuz",
-      "label": "Hormuz y petróleo",
-      "direction": "Mixto",
+      "id": "routes",
+      "label": "Suez y Ormuz",
+      "direction": "Distinta evolución",
       "tone": "amber",
-      "fact": "La AIE estima 105,4 mb/d de oferta mundial en octubre y señala que los ataques a buques siguen amenazando la recuperación.",
-      "date": "2026-11-13",
+      "fact": "Drewry contó 68 portacontenedores por Suez en la semana al 6 de diciembre, máximo de un año. La AIE sitúa los flujos de petróleo por Ormuz en 11,8 millones de barriles diarios. Son rutas y magnitudes distintas.",
+      "implication": "Antes de reducir inventario de seguridad, valida la ruta, el plazo y el recargo con la naviera.",
+      "date": "2026-12-11",
       "source": "AIE · Oil Market Report",
-      "url": "https://www.iea.org/reports/oil-market-report-november-2026",
-      "implication": "Separar disponibilidad de barriles y seguridad del tránsito al revisar costes y márgenes."
-    },
-    {
-      "id": "shipping",
-      "label": "Mar Rojo y Suez",
-      "direction": "Vigilancia",
-      "tone": "red",
-      "fact": "UKMTO indica que los tránsitos por Bab el-Mandeb siguen alrededor de un 24 % por debajo del nivel anterior al bloqueo.",
-      "date": "2026-11-13",
-      "source": "UKMTO · Weekly overview",
-      "url": "https://www.ukmto.org/-/media/ukmto/products/20261113-ukmto_vra_overview_u.pdf",
-      "implication": "Mantener una sensibilidad con ruta larga e inventario adicional; no presupuestar aún el ahorro de Suez."
+      "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+      "related_sources": [
+        {
+          "label": "Drewry · Tránsitos por Suez",
+          "date": "2026-12-08",
+          "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/red-sea-diversion-tracker"
+        }
+      ]
     },
     {
       "id": "freight",
-      "label": "Contenedores",
-      "direction": "↓ 2 %",
+      "label": "Flete de contenedores",
+      "direction": "↑ 1 %",
       "tone": "blue",
-      "fact": "El World Container Index bajó a 4.305 USD por contenedor de 40 pies el 12 de noviembre.",
-      "date": "2026-11-12",
+      "fact": "El índice de Drewry subió a 4.358 USD por contenedor de 40 pies el 10 de diciembre.",
+      "implication": "Presupuesta con cotizaciones de tu ruta y sus recargos, no con el promedio global.",
+      "date": "2026-12-10",
       "source": "Drewry · World Container Index",
-      "url": "https://www.drewry.co.uk/trackers-and-indices/latest-trackers-and-indices/world-container-index-assessed-by-drewry",
-      "implication": "El alivio semanal no equivale por sí solo a una reducción inmediata del coste contratado."
+      "url": "https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry"
     },
     {
-      "id": "inflation",
-      "label": "Inflación eurozona",
-      "direction": "4,0 %",
+      "id": "rates",
+      "label": "Tipos e inflación de EE. UU.",
+      "direction": "4,00–4,25 %",
       "tone": "amber",
-      "fact": "Eurostat estimó una inflación anual del 4,0 % en octubre; la cifra completa está prevista para el 18 de noviembre.",
-      "date": "2026-11-04",
-      "source": "Eurostat · Estimación preliminar",
-      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-04112026-ap",
-      "implication": "Revisar sensibilidad de financiación, energía y caja sin tratar la estimación como dato final."
+      "fact": "La Fed subió el rango en 25 puntos básicos. El IPC de noviembre bajó un 0,1 % mensual desestacionalizado y subió un 3,7 % interanual.",
+      "implication": "En el escenario de tipos altos durante más tiempo, contrasta el coste de refinanciación en USD y el margen disponible bajo tus convenios de deuda.",
+      "date": "2026-12-09",
+      "source": "Fed · FOMC",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "related_sources": [
+        {
+          "label": "BLS · IPC de noviembre",
+          "date": "2026-12-10",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+        }
+      ]
+    },
+    {
+      "id": "fx",
+      "label": "EUR/USD y caja",
+      "direction": "1,0820",
+      "tone": "blue",
+      "fact": "Referencia del BCE el 11 de diciembre: 1,0820 USD por euro. Una factura de 100.000 USD equivale a unos 92.421 €; a 1,05, a 95.238 €, antes de comisiones.",
+      "implication": "La diferencia de 2.817 € es un escenario de caja, no una previsión de divisas.",
+      "date": "2026-12-11",
+      "source": "BCE · Tipos de referencia",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-graph-usd.en.html"
     }
   ],
   "watch": [
-    "Nuevos incidentes y avisos de UKMTO en Hormuz y Bab el-Mandeb",
-    "Actualización de fletes de Drewry y rutas por Suez",
-    "Inflación definitiva de octubre en Eurostat",
-    "Publicación verificable del siguiente ZRC-GRI"
-  ],
-  "proposed_index": {
-    "value": 75.29,
-    "previous": 73.51,
-    "previous_date": "2026-10-19",
-    "status": "Propuesta editorial sin publicar",
-    "note": "Los pesos 45/27/16/12 y severidades 88/75/50/62 proceden del brief aportado; requieren validación del analista y no sustituyen el índice publicado."
-  }
+    "Tiempos de tránsito y recargos en las rutas contratadas.",
+    "Siguiente lectura de fletes por ruta y evolución de los flujos de Ormuz.",
+    "Cotizaciones de refinanciación en USD y exposición neta por vencimiento.",
+    "Siguiente lectura semanal verificada del ZRC-GRI, por separado."
+  ]
 }
