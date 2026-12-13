@@ -5,6 +5,7 @@
 import { useState } from "react";
 import { C, alpha } from "../../theme/palette";
 import LatamCountryStrategy from "./LatamCountryStrategy";
+import SpainOutlook from "./SpainOutlook.jsx";
 
 // ── DESIGN TOKENS (mirrors App.jsx) ─────────────────────────
 const F = {
@@ -210,9 +211,68 @@ function LockedOverlay({ lang, openRegister, openLogin, expired, openPricing }) 
 }
 
 // ── MAIN COMPONENT ───────────────────────────────────────────
-const currentBriefs=[["golfo-crudo-diesel","Energía y fletes","Energy and freight","El crudo baja; el diésel sigue caro","Crude falls; diesel stays costly","La recuperación de las exportaciones del Golfo no elimina la presión sobre el transporte.","Recovering Gulf exports have not removed pressure on transport costs.","2026-11-13","AIE / IEA","https://www.iea.org/reports/oil-market-report-november-2026","La AIE informó de que el crudo North Sea Dated pasó de 136 USD por barril a principios de octubre a unos 93 al redactar el informe. El diésel europeo seguía un 77 % por encima del nivel anterior a la guerra, y el flete de crudo del Golfo a Asia se mantenía cerca de máximos.","The IEA reported that North Sea Dated crude fell from USD 136 per barrel in early October to around USD 93 at the time of writing. European diesel remained 77% above pre-war levels, and Gulf-to-Asia crude freight was near record highs.","Para una empresa de transporte, una caída del crudo no se traduce necesariamente en el mismo ahorro en combustible. Revisar diésel, recargos y fletes por separado.","A fall in crude does not necessarily translate into equivalent fuel savings for a transport company. Track diesel, surcharges and freight separately."],["mar-negro-maiz","Guerra y agroalimentación","War and agrifood","Mar Negro: el cuello de botella del maíz","Black Sea: the corn export bottleneck","El USDA recorta su previsión de exportación de maíz ucraniano por las restricciones logísticas.","The USDA cuts its Ukrainian corn export forecast as logistics remain constrained.","2026-11-13","USDA · Feed Outlook","https://www.ers.usda.gov/media/30368/fds-26k.pdf?v=58318","El USDA recortó en dos millones de toneladas su previsión de exportaciones ucranianas de maíz, hasta 20 millones. Su informe atribuye el ajuste a las restricciones logísticas y señala que el ferrocarril no compensa por completo la pérdida de capacidad marítima.","The USDA cut its Ukrainian corn export forecast by two million tonnes to 20 million. It cited logistics constraints and noted that rail cannot fully offset lost seaborne capacity.","Para fabricantes de piensos, contrastar ofertas entregadas, plazos y orígenes alternativos. Un recorte de exportaciones no determina por sí solo el precio local.","Feed manufacturers can compare delivered quotes, lead times and alternative origins. A cut in exports does not determine local prices on its own."],["china-materiales-enero","Política comercial y materiales","Trade policy and materials","China aplaza parte de los controles","China extends a pause on some controls","La prórroga hasta enero da margen para revisar proveedores y plazos de entrega.","The extension through January gives buyers time to review suppliers and lead times.","2026-11-09","MOFCOM · Anuncio / Announcement 58","https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_2120417f1e21472bbe3efafdfcbd3f43.html","China prorrogó del 11 de noviembre al 10 de enero de 2027 la suspensión de seis anuncios del paquete de controles de octubre de 2025. La decisión se limita a esos seis anuncios.","China extended the suspension of six announcements from its October 2025 export control package from 11 November through 10 January 2027. The decision is limited to those six notices.","Para compras industriales, revisar qué referencias están afectadas, qué permisos siguen aplicando y cuánto tardaría en homologarse otro proveedor.","Industrial buyers can review affected parts, check which licences still apply and estimate how long it would take to qualify an alternative supplier."]];
+const currentBriefs=[[
+  "espana-2027-red-computo",
+  "Energía e infraestructura digital",
+  "Energy and digital infrastructure",
+  "Aragón: la potencia antes que el suelo",
+  "Aragón: secure the power before the land",
+  "La capacidad eléctrica disponible distingue un campus viable de un anuncio.",
+  "Available grid capacity separates a viable campus from an announcement.",
+  "2026-11-30",
+  "Boletín Oficial de Aragón",
+  "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?BASE=BOLE&CMD=VERDOC&DOCN=007962943&SEC=BUSQUEDA_AVANZADA",
+  "Aragón aprobó inicialmente el plan de consolidación regional de AWS. Es un hito de tramitación, no prueba de inversión desembolsada ni de potencia firme.",
+  "Aragón granted initial approval to AWS’s regional consolidation plan. It is a planning milestone, not proof of capital spent or firm power capacity.",
+  "Pedir acceso y calendario de conexión, permisos de agua y contratos de operación antes de valorar el suelo.",
+  "Ask for grid access and connection dates, water permits and operating contracts before valuing land."
+],[
+  "espana-2027-vivienda",
+  "Demografía y vivienda",
+  "Demographics and housing",
+  "La falta de vivienda no sustituye al análisis local",
+  "A housing shortage does not replace local diligence",
+  "Suelo, licencias y coste de construcción deciden si la demanda se convierte en proyecto.",
+  "Land, permits and construction costs determine whether demand becomes a viable project.",
+  "2026-12-13",
+  "Banco de España · Informe Anual 2025",
+  "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesAnuales/InformesAnuales/25/InfAnual_2025_En.pdf#page=14",
+  "El Banco de España identifica restricciones de oferta y un ritmo de construcción insuficiente frente a la formación de hogares y otros usos.",
+  "Banco de España identifies supply constraints and construction that falls short of household formation and other sources of demand.",
+  "Contrastar licencias, absorción y alquileres comparables por zona. Para atención a mayores, añadir disponibilidad de personal y modelo de reembolso.",
+  "Check permits, take-up and comparable rents locally. For senior care, also assess staffing availability and reimbursement."
+],[
+  "espana-2027-agua",
+  "Agua y seguridad alimentaria",
+  "Water and food security",
+  "Agua: el ahorro medido vale más que la promesa",
+  "Water: measured savings beat promises",
+  "Reutilización, detección de fugas y eficiencia industrial pueden responder a una demanda estructural.",
+  "Reuse, leak detection and industrial efficiency may meet structural demand.",
+  "2026-12-13",
+  "Comisión Europea · Resiliencia hídrica",
+  "https://commission.europa.eu/topics/environment/water-resilience-strategy_es",
+  "La estrategia europea contempla mejorar la eficiencia hídrica un 10 % para 2030. Es una orientación común, no una garantía de adjudicaciones o ayudas a un proyecto.",
+  "The EU strategy seeks a 10% improvement in water efficiency by 2030. It is a common direction, not a guarantee of project awards or subsidies.",
+  "Pedir ahorros por metro cúbico medidos, consumo energético, duración del contrato y reparto del riesgo de demanda.",
+  "Request independently measured savings per cubic metre, energy use, contract duration and demand-risk allocation."
+],["golfo-crudo-diesel","Energía y fletes","Energy and freight","El crudo baja; el diésel sigue caro","Crude falls; diesel stays costly","La recuperación de las exportaciones del Golfo no elimina la presión sobre el transporte.","Recovering Gulf exports have not removed pressure on transport costs.","2026-11-13","AIE / IEA","https://www.iea.org/reports/oil-market-report-november-2026","La AIE informó de que el crudo North Sea Dated pasó de 136 USD por barril a principios de octubre a unos 93 al redactar el informe. El diésel europeo seguía un 77 % por encima del nivel anterior a la guerra, y el flete de crudo del Golfo a Asia se mantenía cerca de máximos.","The IEA reported that North Sea Dated crude fell from USD 136 per barrel in early October to around USD 93 at the time of writing. European diesel remained 77% above pre-war levels, and Gulf-to-Asia crude freight was near record highs.","Para una empresa de transporte, una caída del crudo no se traduce necesariamente en el mismo ahorro en combustible. Revisar diésel, recargos y fletes por separado.","A fall in crude does not necessarily translate into equivalent fuel savings for a transport company. Track diesel, surcharges and freight separately."],["mar-negro-maiz","Guerra y agroalimentación","War and agrifood","Mar Negro: el cuello de botella del maíz","Black Sea: the corn export bottleneck","El USDA recorta su previsión de exportación de maíz ucraniano por las restricciones logísticas.","The USDA cuts its Ukrainian corn export forecast as logistics remain constrained.","2026-11-13","USDA · Feed Outlook","https://www.ers.usda.gov/media/30368/fds-26k.pdf?v=58318","El USDA recortó en dos millones de toneladas su previsión de exportaciones ucranianas de maíz, hasta 20 millones. Su informe atribuye el ajuste a las restricciones logísticas y señala que el ferrocarril no compensa por completo la pérdida de capacidad marítima.","The USDA cut its Ukrainian corn export forecast by two million tonnes to 20 million. It cited logistics constraints and noted that rail cannot fully offset lost seaborne capacity.","Para fabricantes de piensos, contrastar ofertas entregadas, plazos y orígenes alternativos. Un recorte de exportaciones no determina por sí solo el precio local.","Feed manufacturers can compare delivered quotes, lead times and alternative origins. A cut in exports does not determine local prices on its own."],["china-materiales-enero","Política comercial y materiales","Trade policy and materials","China aplaza parte de los controles","China extends a pause on some controls","La prórroga hasta enero da margen para revisar proveedores y plazos de entrega.","The extension through January gives buyers time to review suppliers and lead times.","2026-11-09","MOFCOM · Anuncio / Announcement 58","https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_2120417f1e21472bbe3efafdfcbd3f43.html","China prorrogó del 11 de noviembre al 10 de enero de 2027 la suspensión de seis anuncios del paquete de controles de octubre de 2025. La decisión se limita a esos seis anuncios.","China extended the suspension of six announcements from its October 2025 export control package from 11 November through 10 January 2027. The decision is limited to those six notices.","Para compras industriales, revisar qué referencias están afectadas, qué permisos siguen aplicando y cuánto tardaría en homologarse otro proveedor.","Industrial buyers can review affected parts, check which licences still apply and estimate how long it would take to qualify an alternative supplier."]];
 const archivePublications=[{"id":"ai-europa-iberoamerica","copy":["Tecnología y política industrial","Technology and industrial policy","España y la IA iberoamericana","Spain and Ibero-American AI","Qué tendría que ocurrir para que la cooperación se traduzca en proyectos.","What it would take to turn cooperation into projects."]},{"id":"ciberriesgo-continuidad","copy":["Ciberriesgo y continuidad","Cyber risk and continuity","Producir sin poder facturar","Producing without being able to invoice","Cómo un fallo tecnológico puede convertirse en un problema de caja.","How a technology failure can turn into a cash flow problem."]},{"id":"materias-primas-criticas","copy":["Materias primas críticas","Critical raw materials","El suministro europeo, a prueba","Testing Europe’s supply resilience","Qué mirar para saber si los proyectos reducen la dependencia europea.","What to watch to see whether projects reduce European dependence."]}];
-export const OBSERVATORY_PUBLICATIONS=[...currentBriefs.map(([id,...copy])=>({id,copy:copy.slice(0,6)})),...archivePublications];
+const featuredSpain = {
+  "id": "espana-2027-inversion",
+  "copy": [
+    "Informe destacado",
+    "Flagship outlook",
+    "España 2027: invertir en los cuellos de botella",
+    "Spain 2027: invest in the bottlenecks",
+    "Cinco tesis y doce sectores para identificar quién aporta la infraestructura y los servicios que escasean.",
+    "Five theses and twelve sectors to find who provides scarce infrastructure and services."
+  ]
+};
+const shortPublications=currentBriefs.map(([id,...copy])=>({id,copy:copy.slice(0,6)}));
+export const OBSERVATORY_PUBLICATIONS=[featuredSpain,...shortPublications,...archivePublications];
+const featuredPublications=[featuredSpain,...shortPublications.slice(0,3)];
+const olderPublications=[...shortPublications.slice(3),...archivePublications];
 export function ObservatoryReader({id,lang,setLang,useAuth}) {
  const {user,openRegister}=useAuth();
  return <main lang={lang} style={{maxWidth:760,margin:"0 auto",padding:"24px 20px 64px",fontFamily:F.body,color:C.textSec,fontSize:16,lineHeight:1.7,textSizeAdjust:"100%",WebkitTextSizeAdjust:"100%"}}>
@@ -221,6 +281,7 @@ export function ObservatoryReader({id,lang,setLang,useAuth}) {
  <button type="button" onClick={()=>setLang(lang==="es"?"en":"es")} lang={lang==="es"?"en":"es"} style={{padding:"8px 12px",minHeight:44,background:C.surface2,color:C.text,border:`1px solid ${C.border}`,borderRadius:8,cursor:"pointer"}}>{lang==="es"?"Read in English":"Leer en español"}</button>
  </header>
  <style>{`main section > h1 {font-size:clamp(27px,5vw,44px);line-height:1.12;} main section > p:first-child {margin-top:28px;} main section li {margin-bottom:8px;}`}</style>
+ {id===featuredSpain.id && <SpainOutlook lang={lang} />}
  {currentBriefs.filter(row=>row[0]===id).map(([key,topicEs,topicEn,titleEs,titleEn,teaserEs,teaserEn,date,source,url,factEs,factEn,watchEs,watchEn])=><section key={key}>
  <p style={{color:C.gold,fontFamily:F.mono,fontSize:11}}>{lang==="es"?topicEs:topicEn} · <time dateTime={date}>{date}</time></p>
  <h1 style={{color:C.text}}>{lang==="es"?titleEs:titleEn}</h1>
@@ -312,9 +373,13 @@ function PublicationsCarousel({lang}) {
  return <section aria-label={en?"ZRC publications":"Publicaciones ZRC"} style={{marginBottom:28}}>
  <header style={{display:"flex",justifyContent:"space-between",alignItems:"center",gap:10,marginBottom:12}}><h3 style={{margin:0,fontSize:19,fontFamily:F.body,fontWeight:600}}>{en?"ZRC publications":"Publicaciones ZRC"}</h3><div style={{display:"flex",gap:6}}>{[-1,1].map(n=><button key={n} type="button" aria-label={en?(n<0?"Previous publication":"Next publication"):(n<0?"Publicación anterior":"Publicación siguiente")} onClick={()=>step(n)} style={{minWidth:44,minHeight:44,border:`1px solid ${C.border}`,borderRadius:8,background:C.surface2,color:C.text,cursor:"pointer"}}>{n<0?"←":"→"}</button>)}</div></header>
  <ul ref={setTrack} style={{display:"flex",gap:14,overflowX:"auto",scrollSnapType:"x mandatory",listStyle:"none",margin:0,padding:"4px 4px 12px"}}>
- {OBSERVATORY_PUBLICATIONS.map(({id,copy})=><li key={id} style={{flex:"0 0 min(85%, 340px)",scrollSnapAlign:"start",display:"flex"}}><a href={`#${id}`} style={{width:"100%",background:"linear-gradient(145deg,#223C5B,#111F32)",border:"1px solid #344F70",borderRadius:14,padding:20,color:"#F4F7FC",textDecoration:"none",display:"flex",flexDirection:"column",gap:10}}>
+ {featuredPublications.map(({id,copy})=><li key={id} style={{flex:"0 0 min(85%, 340px)",scrollSnapAlign:"start",display:"flex"}}><a href={`#${id}`} style={{width:"100%",background:"linear-gradient(145deg,#223C5B,#111F32)",border:"1px solid #344F70",borderRadius:14,padding:20,color:"#F4F7FC",textDecoration:"none",display:"flex",flexDirection:"column",gap:10}}>
  <span style={{fontSize:11,color:"#B8D5F4",fontFamily:F.body,letterSpacing:".08em"}}>{copy[en?1:0]}</span><strong style={{fontSize:22,lineHeight:1.2,fontFamily:F.body,fontWeight:600}}>{copy[en?3:2]}</strong><span style={{fontSize:14,lineHeight:1.45,color:"#DFE7F2",marginBottom:5}}>{copy[en?5:4]}</span><span style={{marginTop:"auto",fontSize:13,color:"#C5DFFF"}}>{en?"Read analysis →":"Leer análisis →"}</span></a></li>)}
- </ul></section>;
+ </ul>
+ <details style={{marginTop:10,color:C.text}}>
+   <summary style={{cursor:"pointer",color:C.gold}}>{lang==="es"?"Archivo de publicaciones":"Publication archive"}</summary>
+   <ul>{olderPublications.map(({id,copy})=><li key={id}><a href={`#${id}`} style={{color:C.gold}}>{copy[lang==="es"?2:3]}</a></li>)}</ul>
+ </details></section>;
 }
 
 export default function Observatory({ lang, useAuth, useSubscription, useHeadlines, FadeIn, Sec, SH, GoldDivider, T }) {
