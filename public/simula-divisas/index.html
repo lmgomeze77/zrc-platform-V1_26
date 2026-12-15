@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Simula cuánto cambia el coste en euros de una factura en dólares. Sin registro.">
+<title>Del titular a tu caja | ZRC Intelligence</title>
+<style>
+:root{color-scheme:dark;--bg:#090f18;--card:#111b29;--line:#354155;--ink:#f6f7fa;--muted:#b7c1d0;--gold:#edca84;--rose:#ffaaa3;--green:#a4e1bc}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 87% 14%,#1c2633 0%,var(--bg) 42%);color:var(--ink);font:16px/1.58 system-ui,sans-serif}
+a{color:inherit}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1080px,calc(100% - 48px));margin:auto}header{border-bottom:1px solid var(--line);background:#090f18}nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{font-weight:750;letter-spacing:.08em;text-decoration:none}.brand span{color:var(--gold);margin-right:8px}.lang{color:var(--gold);font-size:.875rem;padding:8px 10px}
+main{padding:42px 0 52px}.overline{color:var(--gold);letter-spacing:.15em;font-size:.75rem;font-weight:750;margin:0 0 12px}
+h1,h2,p{margin:0}h1{font:400 clamp(2.55rem,6.6vw,5.25rem)/1.03 Georgia,serif;letter-spacing:-.043em}
+.intro{max-width:680px;color:var(--muted);margin:15px 0 27px;font-size:1.08rem}
+.sim{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.sim section{padding:clamp(20px,3.8vw,36px);min-width:0}.sim h2{font-size:1.18rem;line-height:1.35;margin-bottom:12px}.result{border-left:1px solid var(--line);background:#0d1622}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.wide{grid-column:1/-1}
+label{display:block;color:var(--muted);font-size:.84rem;margin-bottom:5px}
+input{width:100%;min-height:46px;color:var(--ink);background:#09121d;border:1px solid #495569;padding:8px 11px;border-radius:7px;font-variant-numeric:tabular-nums}
+input[aria-invalid=true]{border-color:var(--rose)}.note{font-size:.83rem;color:var(--muted);margin-top:11px}.notice{font-size:.86rem;color:var(--rose);margin-top:12px}.notice:empty{display:none}
+.total{font-size:clamp(2rem,4.2vw,3.5rem);line-height:1.18;font-weight:730;color:var(--gold);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;letter-spacing:-.025em}
+.total.more{color:var(--rose)}.total.less{color:var(--green)}.meaning{margin:5px 0 15px;color:var(--muted);font-size:.95rem;min-height:1.5em}
+dl{margin:0}.row{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:8px 0;border-top:1px solid var(--line)}dt{color:var(--muted);font-size:.87rem}dd{margin:0;font-variant-numeric:tabular-nums;text-align:right;font-size:.95rem;overflow-wrap:anywhere}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.actions button{min-height:42px;background:transparent;color:var(--ink);border:1px solid #566477;border-radius:7px;padding:7px 12px;font-size:.86rem}.actions button:disabled{opacity:.55;cursor:not-allowed}
+[hidden]{display:none!important}.status{min-height:1.5em;color:var(--muted);font-size:.84rem;margin-top:3px}
+.offer{display:flex;justify-content:space-between;align-items:center;gap:22px;border:1px solid #685434;background:linear-gradient(115deg,#161c25,#1d211f);border-radius:14px;margin-top:20px;padding:20px clamp(19px,3vw,30px)}
+.offer h2{font-size:1.2rem;margin-bottom:4px}.offer p{font-size:.92rem;color:var(--muted)}.cta{display:inline-flex;justify-content:center;align-items:center;background:var(--gold);color:#10141a;font-weight:760;text-decoration:none;border-radius:7px;min-height:46px;padding:9px 16px;text-align:center;flex-shrink:0}.cta:hover{background:#ffdf9f}
+footer{padding:17px 0 25px;color:var(--muted);font-size:.8rem}footer p+p{margin-top:5px}
+@media(max-width:700px){.wrap{width:calc(100% - 30px)}nav{min-height:60px}main{padding-top:29px}.intro{margin-bottom:20px}.sim{grid-template-columns:1fr}.result{border-left:0;border-top:1px solid var(--line)}.offer{align-items:stretch;flex-direction:column;gap:12px}}
+@media(max-width:330px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.brand{font-size:.86rem}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Zenith Rise Capital"><a class="brand" href="/"><span aria-hidden="true">◇</span> ZRC INTELLIGENCE</a><a id="language" class="lang" href="?lang=en" lang="en">English</a></nav></header>
+<main class="wrap">
+<p class="overline" data-copy="tag">DEL TITULAR A LA DECISIÓN</p>
+<h1 data-copy="heading">Del titular a tu caja</h1>
+<p class="intro" data-copy="intro">¿Cuánto te cuesta en euros una factura en dólares si cambia el tipo de cambio? Prueba con tus cifras. Sin registro.</p>
+<div class="sim">
+<section aria-labelledby="input-title">
+<h2 id="input-title" data-copy="inputs">Introduce tus cifras</h2>
+<div class="grid">
+<div class="wide"><label for="amount" data-copy="amount">Importe de la factura (USD)</label><input id="amount" type="text" inputmode="decimal" value="100000" maxlength="24" autocomplete="off" spellcheck="false" aria-describedby="hint validation"></div>
+<div><label for="base" data-copy="base">Cambio inicial (USD por EUR)</label><input id="base" type="text" inputmode="decimal" value="1,10" maxlength="18" autocomplete="off" spellcheck="false" aria-describedby="hint validation"></div>
+<div><label for="scenario" data-copy="scenario">Nuevo cambio (USD por EUR)</label><input id="scenario" type="text" inputmode="decimal" value="1,05" maxlength="18" autocomplete="off" spellcheck="false" aria-describedby="hint validation"></div>
+</div>
+<p class="note" id="hint" data-copy="hint">Usa coma o punto decimal, sin separadores de miles. Los tipos son ilustrativos.</p>
+<p class="notice" role="status" id="validation"></p>
+</section>
+<section class="result" aria-labelledby="result-title">
+<h2 id="result-title" data-copy="impact">Impacto en tu caja</h2>
+<div role="status" aria-atomic="true"><div class="total more" id="delta">+4.329,01 €</div><p class="meaning" id="meaning">Pagarías más en el nuevo escenario.</p></div>
+<dl>
+<div class="row"><dt data-copy="before">Coste inicial</dt><dd id="before">90.909,09 €</dd></div>
+<div class="row"><dt data-copy="after">Coste nuevo</dt><dd id="after">95.238,10 €</dd></div>
+</dl>
+<div class="actions">
+<button type="button" id="save" data-copy="save">Guardar en este dispositivo</button>
+<button type="button" id="reset" data-copy="reset">Volver al ejemplo</button>
+<button type="button" id="clear" data-copy="clear" hidden>Borrar guardado</button>
+</div>
+<p id="status" class="status" role="status"></p>
+</section>
+</div>
+<section class="offer" aria-labelledby="offer-title">
+<div><h2 id="offer-title" data-copy="offer">Sigue analizando con Intelligence</h2><p data-copy="pricing">Founding Members: 29 €/mes o 299 €/año. El anual ahorra 49 € frente a doce mensualidades.</p></div>
+<a id="offer" class="cta" href="/?offer=founder" data-copy="cta">Ver la tarifa Founding</a>
+</section>
+<footer><p data-copy="disclaimer">Simulación ilustrativa, sin comisiones, diferenciales ni coberturas. No utiliza cotizaciones en directo.</p><p data-copy="privacy">Las cifras se calculan aquí y no se envían. Solo se guardan en este navegador si pulsas «Guardar».</p></footer>
+<noscript><p>Activa JavaScript para calcular tu escenario. Enable JavaScript to calculate your scenario.</p></noscript>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const query=new URLSearchParams(location.search);
+const en=query.get("lang")==="en";
+const enCopy={
+tag:"FROM HEADLINE TO DECISION",heading:"From headline to cash flow",intro:"What happens to the euro cost of a dollar invoice when the exchange rate moves? Try your own numbers. No sign-up.",
+inputs:"Enter your figures",amount:"Invoice amount (USD)",base:"Initial exchange rate (USD per EUR)",scenario:"New exchange rate (USD per EUR)",hint:"Use a decimal point or comma, without thousands separators. Rates are illustrative.",
+impact:"Cash impact",before:"Initial cost",after:"New cost",save:"Save on this device",reset:"Reset example",clear:"Delete saved scenario",offer:"Keep analysing with Intelligence",pricing:"Founding Members: €29/month or €299/year. Save €49 annually compared with 12 monthly payments.",cta:"See the Founding price",disclaimer:"Illustrative scenario, before fees, spreads and hedging. No live exchange rates are used.",privacy:"Figures are calculated here and never sent. They are stored in this browser only if you choose Save."
+};
+const tr=(es,english)=>en?english:es;
+if(en){document.documentElement.lang="en";document.title="From headline to cash flow | ZRC Intelligence";for(const el of document.querySelectorAll("[data-copy]")){el.textContent=enCopy[el.dataset.copy]}}
+const labels=new URLSearchParams();
+for(const [key,fallback] of [["utm_source","zrc"],["utm_medium","website"],["utm_campaign","simula-divisas"],["utm_content","directo"]]){
+const supplied=query.get(key);labels.set(key,supplied&&/^[a-z0-9_-]{1,25}$/i.test(supplied)?supplied.toLowerCase():fallback);
+}
+const cta=new URLSearchParams(labels);cta.set("offer","founder");if(en)cta.set("lang","en");$("offer").href="/?"+cta.toString();
+const langLink=new URLSearchParams(labels);langLink.set("lang",en?"es":"en");$("language").href="?"+langLink.toString();$("language").lang=en?"es":"en";$("language").textContent=en?"Español":"English";
+const ids=["amount","base","scenario"], inputs=ids.map($), key="zrc.fxScenario.v1", defaults=[100000,1.10,1.05];
+const fmt=new Intl.NumberFormat(en?"en-IE":"es-ES",{style:"currency",currency:"EUR",useGrouping:"always"});
+const num=v=>typeof v==="string"&&/^\d{1,12}(?:[.,]\d{1,6})?$/.test(v.trim())?Number(v.trim().replace(",",".")):NaN;
+const valid=(v,i)=>Number.isFinite(v)&&(i===0?v>0&&v<=1e9:v>=0.0001&&v<=1000);
+const asText=n=>String(n).replace(".",en?".":",");
+function fill(arr){inputs.forEach((f,i)=>{f.value=asText(arr[i])})}
+function readSaved(){try{const v=JSON.parse(localStorage.getItem(key));return Array.isArray(v)&&v.length===3&&v.every(valid)?v:null}catch{return null}}
+function compute(){
+const values=inputs.map(f=>num(f.value));const checks=values.map(valid);
+inputs.forEach((f,i)=>{if(checks[i])f.removeAttribute("aria-invalid");else f.setAttribute("aria-invalid","true")});
+$("save").disabled=!checks.every(Boolean);
+if(!checks.every(Boolean)){
+$("validation").textContent=tr("Introduce un importe mayor que cero y hasta 1.000 millones, y tipos entre 0,0001 y 1.000.","Enter an amount above zero and up to 1 billion, and rates between 0.0001 and 1,000.");
+for(const id of ["delta","before","after"])$(id).textContent="…";
+$("meaning").textContent="";$("delta").className="total";return null;
+}
+$("validation").textContent="";
+const [usd,a,b]=values;
+const oldCents=Math.round(usd/a*100), nextCents=Math.round(usd/b*100);
+const old=oldCents/100, next=nextCents/100, delta=(nextCents-oldCents)/100;
+$("before").textContent=fmt.format(old);$("after").textContent=fmt.format(next);
+$("delta").textContent=(delta>0?"+":"")+fmt.format(delta);
+$("delta").className="total"+(delta>0?" more":delta<0?" less":"");
+$("meaning").textContent=delta>0?tr("Pagarías más en el nuevo escenario.","You would pay more in the new scenario."):delta<0?tr("Pagarías menos en el nuevo escenario.","You would pay less in the new scenario."):tr("No hay diferencia a céntimos.","No difference to the nearest cent.");
+return values;
+}
+let saved=readSaved();if(saved){$("clear").hidden=false}fill(saved??defaults);compute();
+inputs.forEach(f=>f.addEventListener("input",()=>{$("status").textContent="";compute()}));
+$("save").addEventListener("click",()=>{const v=compute();if(!v)return;try{localStorage.setItem(key,JSON.stringify(v));$("clear").hidden=false;$("status").textContent=tr("Escenario guardado en este dispositivo.","Scenario saved on this device.")}catch{$("status").textContent=tr("Este navegador no permite guardar el escenario.","This browser does not allow saving the scenario.")}});
+$("clear").addEventListener("click",()=>{try{localStorage.removeItem(key);$("clear").hidden=true;$("status").textContent=tr("Guardado eliminado de este dispositivo.","Saved scenario deleted from this device.")}catch{$("status").textContent=tr("No se pudo borrar el guardado.","The saved scenario could not be deleted.")}});
+$("reset").addEventListener("click",()=>{fill(defaults);compute();$("status").textContent=tr("Ejemplo restablecido.","Example reset.")});
+</script>
+</body>
+</html>
