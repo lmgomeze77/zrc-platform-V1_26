@@ -3,7 +3,7 @@ import { C } from "../theme/palette";
 
 const plans = {
   intelligence: { monthly: [99, "https://buy.stripe.com/dRm3cwd5q5wEaEM1Mm2Nq0d"], annual: [948, "https://buy.stripe.com/7sYbJ22qMaQY5ksfDc2Nq0e"] },
-  institutional: { monthly: [299, "https://buy.stripe.com/9B67sM5CY4sA5kscr02Nq02"], annual: [2868, "https://buy.stripe.com/bJe9AU9TecZ6cMU8aK2Nq03"] },
+  institutional: { monthly: [299, "https://buy.stripe.com/9B67sM5CY4sA5kscr02Nq02"], annual: [2868, "https://buy.stripe.com/dRm9AUghCcZ6dQYez82Nq0f"] },
   founding: { monthly: [29, "https://buy.stripe.com/00waEYd5q3ow8wEgHg2Nq0h"], annual: [299, "https://buy.stripe.com/eVq6oI7L6cZ6fZ60Ii2Nq0g"] },
 };
 
