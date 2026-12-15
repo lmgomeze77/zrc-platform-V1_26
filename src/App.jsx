@@ -2145,9 +2145,9 @@ const ZRCPlatform = () => {
         .zrc-hero-layout .zrc-hero-content > p { margin:20px 0 0; }
         .zrc-hero-layout .zrc-hero-actions { justify-content:flex-start; }
         .zrc-hero-photo { margin:0; overflow:hidden; min-width:0; background:#0a1019; }
-        .zrc-hero-photo img { width:100%; display:block; object-fit:cover; filter:brightness(1.38); }
+        .zrc-hero-photo img { width:100%; display:block; object-fit:cover; filter:brightness(1.62) contrast(.96); }
         @media(min-width:861px) {
-          .zrc-hero-layout::after { content:""; position:absolute; inset:0; z-index:1; pointer-events:none; background:linear-gradient(90deg,rgba(8,13,22,.95) 0%,rgba(8,13,22,.88) 27%,rgba(8,13,22,.68) 47%,rgba(8,13,22,.12) 72%,transparent 100%); }
+          .zrc-hero-layout::after { content:""; position:absolute; inset:0; z-index:1; pointer-events:none; background:linear-gradient(90deg,rgba(8,13,22,.93) 0%,rgba(8,13,22,.86) 27%,rgba(8,13,22,.60) 47%,rgba(8,13,22,.06) 72%,transparent 100%); }
           .zrc-hero-photo { position:absolute; inset:0; }
           .zrc-hero-photo img { height:100%; object-position:center 55%; }
           .zrc-hero-layout .zrc-hero-content { max-width:min(630px,57vw); }
