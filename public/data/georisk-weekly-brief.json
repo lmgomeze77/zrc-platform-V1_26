@@ -1,73 +1,73 @@
 {
-  "version": "2026-12-13-v1",
-  "published_at": "2026-12-13",
-  "valid_until": "2026-12-20",
-  "headline": "Suez gana tráfico, pero fletes y financiación siguen bajo presión",
-  "summary": "La mejora del tránsito por Suez no se traslada automáticamente al coste logístico. La subida de la Fed refuerza la conveniencia de simular por separado el coste de la deuda y el tipo de cambio.",
+  "version": "2026-12-21-v1",
+  "published_at": "2026-12-21",
+  "valid_until": "2026-12-28",
+  "headline": "Suben los fletes y el BCE encarece el dinero",
+  "summary": "Repuntan los fletes y el dólar encarece las facturas en euros frente al 11 de diciembre. El BCE sube tipos desde el 23. La firma UE–India no cambia por sí sola el arancel aplicable.",
   "signals": [
-    {
-      "id": "routes",
-      "label": "Suez y Ormuz",
-      "direction": "Distinta evolución",
-      "tone": "amber",
-      "fact": "Drewry contó 68 portacontenedores por Suez en la semana al 6 de diciembre, máximo de un año. La AIE sitúa los flujos de petróleo por Ormuz en 11,8 millones de barriles diarios. Son rutas y magnitudes distintas.",
-      "implication": "Antes de reducir inventario de seguridad, valida la ruta, el plazo y el recargo con la naviera.",
-      "date": "2026-12-11",
-      "source": "AIE · Oil Market Report",
-      "url": "https://www.iea.org/reports/oil-market-report-december-2026",
-      "related_sources": [
-        {
-          "label": "Drewry · Tránsitos por Suez",
-          "date": "2026-12-08",
-          "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/red-sea-diversion-tracker"
-        }
-      ]
-    },
     {
       "id": "freight",
       "label": "Flete de contenedores",
-      "direction": "↑ 1 %",
-      "tone": "blue",
-      "fact": "El índice de Drewry subió a 4.358 USD por contenedor de 40 pies el 10 de diciembre.",
-      "implication": "Presupuesta con cotizaciones de tu ruta y sus recargos, no con el promedio global.",
-      "date": "2026-12-10",
+      "direction": "↑ 6 % semanal",
+      "tone": "amber",
+      "fact": "El índice de Drewry subió a 4.609 USD por contenedor de 40 pies el 17 de diciembre.",
+      "implication": "Pide cotización para tu ruta con recargos y fecha de validez. El promedio mundial no es tu tarifa.",
+      "date": "2026-12-17",
       "source": "Drewry · World Container Index",
-      "url": "https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry"
+      "url": "https://www.drewry.co.uk/trackers-and-indices/latest-trackers-and-indices/world-container-index-assessed-by-drewry"
     },
     {
       "id": "rates",
-      "label": "Tipos e inflación de EE. UU.",
-      "direction": "4,00–4,25 %",
+      "label": "Tipos de interés en la eurozona",
+      "direction": "+25 pb decididos",
       "tone": "amber",
-      "fact": "La Fed subió el rango en 25 puntos básicos. El IPC de noviembre bajó un 0,1 % mensual desestacionalizado y subió un 3,7 % interanual.",
-      "implication": "En el escenario de tipos altos durante más tiempo, contrasta el coste de refinanciación en USD y el margen disponible bajo tus convenios de deuda.",
-      "date": "2026-12-09",
-      "source": "Fed · FOMC",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "related_sources": [
-        {
-          "label": "BLS · IPC de noviembre",
-          "date": "2026-12-10",
-          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
-        }
-      ]
+      "fact": "El BCE elevó el tipo de la facilidad de depósito al 2,75 %, con efecto desde el 23 de diciembre.",
+      "implication": "Revisa cuándo se actualiza tu deuda variable y qué índice fija el tipo de cada préstamo.",
+      "date": "2026-12-17",
+      "source": "BCE · Decisiones de política monetaria",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
     },
     {
       "id": "fx",
       "label": "EUR/USD y caja",
-      "direction": "1,0820",
+      "direction": "1,0704 USD/EUR",
       "tone": "blue",
-      "fact": "Referencia del BCE el 11 de diciembre: 1,0820 USD por euro. Una factura de 100.000 USD equivale a unos 92.421 €; a 1,05, a 95.238 €, antes de comisiones.",
-      "implication": "La diferencia de 2.817 € es un escenario de caja, no una previsión de divisas.",
-      "date": "2026-12-11",
-      "source": "BCE · Tipos de referencia",
-      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-graph-usd.en.html"
+      "fact": "A los tipos de referencia del BCE del 11 y del 18 de diciembre, una misma factura ilustrativa de 100.000 USD pasa de 92.421 € a 93.423 €: unos 1.002 € más antes de comisiones.",
+      "implication": "Mide por separado la parte de los pagos cubierta y la que sigue expuesta al dólar.",
+      "date": "2026-12-18",
+      "source": "BCE · Tipos de referencia EUR/USD",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.es.html",
+      "related_sources": [
+        {
+          "label": "BCE · Referencia del 11 de diciembre",
+          "date": "2026-12-11",
+          "url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261211.pdf"
+        }
+      ]
+    },
+    {
+      "id": "trade",
+      "label": "Acuerdo comercial UE–India",
+      "direction": "Firmado",
+      "tone": "blue",
+      "fact": "La UE e India firmaron el acuerdo el 16 de diciembre. El registro del Consejo aún no indica fecha de entrada en vigor.",
+      "implication": "Antes de presupuestar una preferencia, comprueba cuándo aplica a tu producto y qué prueba de origen exige.",
+      "date": "2026-12-16",
+      "source": "Consejo de la UE · Registro de tratados",
+      "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2026023",
+      "related_sources": [
+        {
+          "label": "Consejo de la UE · Firma y aplicación provisional",
+          "date": "2026-12-09",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+        }
+      ]
     }
   ],
   "watch": [
-    "Tiempos de tránsito y recargos en las rutas contratadas.",
-    "Siguiente lectura de fletes por ruta y evolución de los flujos de Ormuz.",
-    "Cotizaciones de refinanciación en USD y exposición neta por vencimiento.",
+    "Recargos y validez de las tarifas por ruta.",
+    "Próximas revisiones de deuda variable y pagos netos en dólares.",
+    "Calendario del acuerdo UE–India y requisitos de origen por producto.",
     "Siguiente lectura semanal verificada del ZRC-GRI, por separado."
   ]
 }
