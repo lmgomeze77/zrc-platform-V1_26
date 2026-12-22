@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:54:52.541Z",
+  "generated_at": "2026-12-22T13:25:14.208Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -98,12 +98,12 @@
       "tag": "CRITICAL",
       "region": "MENA",
       "title": {
-        "es": "Los hutíes golpean la Torre Kingdom de Arabia Saudí en el último ataque a Riad",
-        "en": "Houthis hit Saudi Arabia's Kingdom Tower in latest attack on Riyadh"
+        "es": "Irán jura venganza por 'asesinatos' en Irak",
+        "en": "Iran vows revenge over 'assassinations' in Iraq"
       },
       "summary": {
-        "es": "Los rebeldes hutíes respaldados por Irán atacaron la Torre Kingdom, uno de los rascacielos más emblemáticos de Riad, hiriendo a 13 personas en el segundo ataque a un rascacielos de la capital en una semana. La escalada marca una nueva fase de riesgo para la infraestructura simbólica y comercial saudí, con implicaciones directas para la prima de riesgo energético regional. Los mercados de petróleo y los activos del Golfo deberán incorporar un riesgo geopolítico más elevado y persistente.",
-        "en": "Iran-backed Houthi rebels struck Kingdom Tower, one of Riyadh's most iconic skyscrapers, injuring 13 people in the second attack on a Saudi capital skyscraper in a week. The escalation marks a new phase of risk to Saudi Arabia's symbolic and commercial infrastructure, with direct implications for regional energy risk premiums. Oil markets and Gulf assets will need to price a higher, more persistent geopolitical risk."
+        "es": "El máximo responsable de seguridad de Irán prometió represalias tras ataques con drones en el sur de Irak que mataron a figuras iraníes, con Estados Unidos señalado como responsable. La escalada amenaza con ampliar el conflicto EEUU-Irán-Israel al territorio iraquí y desestabilizar las rutas de suministro energético del Golfo. Los mercados de energía y activos refugio responderán a cualquier acción de represalia iraní.",
+        "en": "Iran's top security official vowed revenge following drone strikes in southern Iraq that killed Iranian figures, with the US reportedly responsible. The escalation risks widening the US-Iran-Israel conflict into Iraqi territory and destabilizing Gulf energy supply routes. Energy markets and safe-haven assets are sensitive to any Iranian retaliatory action."
       },
       "impact": "high",
       "market_impact": [
@@ -112,8 +112,8 @@
           "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Escalada en el Golfo eleva prima de riesgo energético",
-            "en": "Gulf escalation lifts energy risk premium"
+            "es": "Riesgo de escalada en región productora de petróleo",
+            "en": "Escalation risk in key oil-producing region"
           }
         },
         {
@@ -121,265 +121,283 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Demanda de refugio seguro por tensión en Oriente Medio",
-            "en": "Safe-haven demand on Middle East tension"
-          }
-        },
-        {
-          "asset": "Saudi Tadawul equities",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo de seguridad pesa sobre activos saudíes",
-            "en": "Security risk weighs on Saudi assets"
+            "es": "Demanda de refugio seguro por tensión geopolítica",
+            "en": "Safe-haven demand on geopolitical tension spike"
           }
         },
         {
           "asset": "EM currencies",
           "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Aversión al riesgo presiona monedas emergentes",
+            "en": "Risk-off sentiment pressures emerging market currencies"
+          }
+        },
+        {
+          "asset": "US 10Y Treasury",
+          "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Aversión al riesgo global afecta divisas emergentes",
-            "en": "Global risk-off pressures EM currencies"
+            "es": "Flujo refugio modera rendimientos",
+            "en": "Safe-haven flows moderate yields"
           }
         }
       ],
       "confidence": 88,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-      "published_at": "2026-12-09",
-      "time": "<1h"
+      "source": "Deutsche Welle",
+      "source_url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+      "published_at": "2026-12-22",
+      "time": "2h"
     },
     {
       "id": 2,
       "tag": "CRITICAL",
-      "region": "US",
+      "region": "GLOBAL",
       "title": {
-        "es": "La Fed sube las tasas de interés mientras Trump exige un recorte",
-        "en": "Fed raises interest rates as Trump demands a cut"
+        "es": "El Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA tras el escándalo de Nvidia",
+        "en": "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
       },
       "summary": {
-        "es": "La Reserva Federal elevó las tasas de interés en su última reunión del año, en abierta contradicción con las presiones públicas de la Casa Blanca para recortarlas. Esta divergencia institucional entre la Fed y el ejecutivo de Trump agudiza la incertidumbre sobre la independencia del banco central, con repercusiones directas sobre el dólar, los bonos del Tesoro y el crédito global. Los mercados deberán evaluar el riesgo político sobre la política monetaria estadounidense.",
-        "en": "The Federal Reserve raised interest rates at its final meeting of the year, in open contradiction to public pressure from the White House to cut them. This institutional divergence between the Fed and the Trump administration sharpens uncertainty over central bank independence, with direct repercussions for the dollar, Treasuries, and global credit. Markets must now price political risk into US monetary policy."
+        "es": "El Congreso estadounidense aprobó por unanimidad nuevos controles de exportación de semiconductores clave para la IA, provocando advertencias de represalias de Beijing y críticas de la Comisión Europea. La medida profundiza la fragmentación tecnológica global y presiona las cadenas de suministro de chips, con implicaciones directas para fabricantes de semiconductores, empresas de IA y relaciones comerciales transatlánticas. La reacción de China podría incluir restricciones sobre minerales críticos o activos estadounidenses.",
+        "en": "US Congress unanimously passed new export controls on AI-critical semiconductors, drawing retaliation warnings from Beijing and criticism from the European Commission. The measure deepens global tech fragmentation and pressures chip supply chains, with direct implications for semiconductor makers, AI firms, and transatlantic trade relations. China's response could include restrictions on critical minerals or US assets."
       },
       "impact": "high",
       "market_impact": [
-        {
-          "asset": "US 10Y Treasury",
-          "direction": "up",
-          "magnitude": "high",
-          "note": {
-            "es": "Subida de tasas eleva rendimientos del bono a 10 años",
-            "en": "Rate hike pushes 10Y Treasury yields higher"
-          }
-        },
-        {
-          "asset": "EUR/USD",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Dólar se fortalece ante diferencial de tasas ampliado",
-            "en": "Dollar strengthens on widened rate differential"
-          }
-        },
-        {
-          "asset": "Gold",
-          "direction": "mixed",
-          "magnitude": "medium",
-          "note": {
-            "es": "Tensión Fed-Casa Blanca crea incertidumbre de doble vía",
-            "en": "Fed-White House tension creates two-way uncertainty"
-          }
-        },
-        {
-          "asset": "EM currencies",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Dólar más alto presiona divisas de mercados emergentes",
-            "en": "Higher dollar pressures emerging market currencies"
-          }
-        }
-      ],
-      "confidence": 92,
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09",
-      "time": "<1h"
-    },
-    {
-      "id": 3,
-      "tag": "ALERT",
-      "region": "EU",
-      "title": {
-        "es": "Trump insiste en que Putin quiere la paz. Europa no lo cree.",
-        "en": "Trump Insists Putin Wants Peace. Europe Isn't Buying It."
-      },
-      "summary": {
-        "es": "Los líderes europeos están dispuestos a poner fin a la guerra en Ucrania pero rechazan los términos de Moscú, y pese a las garantías de Trump, preparan planes para continuar el conflicto. La divergencia transatlántica sobre la estrategia de paz profundiza la fractura entre Washington y Bruselas, con consecuencias para el gasto en defensa europeo, la cohesión de la OTAN y los activos de riesgo del continente. La incertidumbre prolongada sobre el fin del conflicto mantiene elevada la prima de riesgo en Europa del Este.",
-        "en": "European leaders are willing to end the war in Ukraine but reject Moscow's terms, and despite Trump's assurances, are making plans for continued fighting. The transatlantic divergence over peace strategy deepens the fracture between Washington and Brussels, with consequences for European defense spending, NATO cohesion, and continental risk assets. Prolonged uncertainty over the conflict's end keeps Eastern European risk premiums elevated."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "European equities",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo de conflicto prolongado pesa sobre mercados europeos",
-            "en": "Prolonged conflict risk weighs on European markets"
-          }
-        },
-        {
-          "asset": "EUR/USD",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Fractura transatlántica y riesgo bélico presionan el euro",
-            "en": "Transatlantic rift and war risk pressure the euro"
-          }
-        },
-        {
-          "asset": "Defense sector equities (EU)",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Europa incrementa gasto en defensa ante guerra prolongada",
-            "en": "Europe raises defense spending amid prolonged war"
-          }
-        }
-      ],
-      "confidence": 85,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
-      "published_at": "2026-12-09",
-      "time": "7h"
-    },
-    {
-      "id": 4,
-      "tag": "ALERT",
-      "region": "APAC",
-      "title": {
-        "es": "Megaspeed niega vínculos con hombre acusado de desviar chips Nvidia hacia China",
-        "en": "Megaspeed denies links to man accused of diverting Nvidia chips to China"
-      },
-      "summary": {
-        "es": "Una empresa niega estar vinculada a un individuo acusado de redirigir chips Nvidia hacia China, en un caso que pone de relieve la persistencia del contrabando tecnológico para eludir los controles de exportación estadounidenses. El incidente subraya la vulnerabilidad de los regímenes de control de exportaciones de semiconductores y las presiones sobre la cadena de suministro de IA en el contexto de la rivalidad tecnológica EE.UU.-China. Las acciones de Nvidia y el sector de semiconductores podrían verse afectadas por mayor escrutinio regulatorio.",
-        "en": "A company denies links to an individual accused of diverting Nvidia chips to China, a case that highlights the persistence of technology smuggling to circumvent US export controls. The incident underscores the vulnerability of semiconductor export control regimes and pressures on the AI supply chain amid the US-China tech rivalry. Nvidia shares and the semiconductor sector could face increased regulatory scrutiny."
-      },
-      "impact": "medium",
-      "market_impact": [
-        {
-          "asset": "Nvidia (NVDA)",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Mayor escrutinio regulatorio sobre exportaciones de chips",
-            "en": "Heightened regulatory scrutiny on chip exports"
-          }
-        },
         {
           "asset": "Philadelphia Semiconductor Index (SOX)",
-          "direction": "down",
-          "magnitude": "low",
+          "direction": "mixed",
+          "magnitude": "high",
           "note": {
-            "es": "Riesgo de restricciones adicionales pesa sobre el sector",
-            "en": "Risk of additional restrictions weighs on sector"
+            "es": "Restricciones recortan ingresos en China pero protegen liderazgo EE.UU.",
+            "en": "Curbs cut China revenues but reinforce US tech leadership"
           }
         },
         {
           "asset": "Chinese tech equities",
-          "direction": "mixed",
-          "magnitude": "low",
+          "direction": "down",
+          "magnitude": "high",
           "note": {
-            "es": "Acceso limitado a chips avanzados afecta competitividad",
-            "en": "Limited access to advanced chips affects competitiveness"
-          }
-        }
-      ],
-      "confidence": 78,
-      "source": "BBC Business",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09",
-      "time": "2h"
-    },
-    {
-      "id": 5,
-      "tag": "WATCH",
-      "region": "AFRICA",
-      "title": {
-        "es": "Civiles heridos en ataques en el este del Congo",
-        "en": "Civilians wounded in strikes on eastern DRC"
-      },
-      "summary": {
-        "es": "Nuevos ataques en Luvungi, en el este de la República Democrática del Congo, hirieron a civiles y dañaron viviendas, en el contexto del conflicto armado vinculado al movimiento M23 respaldado por Ruanda. La escalada continua en el este del Congo mantiene la presión sobre las cadenas de suministro de minerales críticos —coltán, cobalto— con implicaciones directas para las industrias de baterías y tecnología globales. Los inversores en transición energética y cadenas de suministro de vehículos eléctricos deben monitorear el riesgo de disrupciones.",
-        "en": "New strikes in Luvungi, eastern Democratic Republic of the Congo, wounded civilians and damaged homes, amid the armed conflict linked to the Rwanda-backed M23 movement. The continued escalation in eastern DRC maintains pressure on critical mineral supply chains — coltan, cobalt — with direct implications for global battery and technology industries. Investors in energy transition and EV supply chains must monitor disruption risk."
-      },
-      "impact": "medium",
-      "market_impact": [
-        {
-          "asset": "Cobalt futures",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Conflicto en DRC amenaza suministro global de cobalto",
-            "en": "DRC conflict threatens global cobalt supply"
+            "es": "Acceso reducido a chips avanzados frena desarrollo de IA china",
+            "en": "Reduced access to advanced chips hampers Chinese AI development"
           }
         },
         {
-          "asset": "EV/battery sector equities",
+          "asset": "EUR/USD",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Riesgo de disrupciones en insumos clave para baterías",
-            "en": "Risk of disruptions to key battery inputs"
+            "es": "Europa atrapada en medio de tensión tech EEUU-China",
+            "en": "Europe caught in US-China tech crossfire"
+          }
+        },
+        {
+          "asset": "Gold",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "Incertidumbre comercial favorece activos refugio",
+            "en": "Trade uncertainty supports safe-haven demand"
           }
         }
       ],
-      "confidence": 74,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
-      "published_at": "2026-12-09",
-      "time": "2h"
+      "confidence": 92,
+      "source": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22",
+      "time": "<1h"
     },
     {
-      "id": 6,
-      "tag": "WATCH",
-      "region": "GLOBAL",
+      "id": 3,
+      "tag": "CRITICAL",
+      "region": "LATAM",
       "title": {
-        "es": "Cumbre del G20: ¿Puede superar las crecientes divisiones geopolíticas?",
-        "en": "G20 summit: Can it overcome growing geopolitical divisions?"
+        "es": "Las crecientes amenazas de EE.UU. contra Cuba generan temores de un ataque sorpresa",
+        "en": "Escalating US threats against Cuba raise fears of surprise attack"
       },
       "summary": {
-        "es": "Expertos advierten que el G20 sigue siendo vital para la cooperación económica global, pero las disputas comerciales y tensiones geopolíticas en profundización cuestionan su capacidad para producir resultados significativos. El fracaso del G20 en alcanzar acuerdos concretos sobre comercio, deuda soberana o clima agravaría la fragmentación económica global y la incertidumbre para los mercados. Las conclusiones de la cumbre serán una señal clave sobre el estado de la coordinación multilateral en 2026.",
-        "en": "Experts warn that the G20 remains vital for global economic cooperation, but deepening trade disputes and geopolitical tensions question its ability to deliver meaningful results. A failure of the G20 to reach concrete agreements on trade, sovereign debt, or climate would aggravate global economic fragmentation and market uncertainty. Summit conclusions will be a key signal of the state of multilateral coordination in 2026."
+        "es": "Washington ha desplegado cientos de soldados para entrenamiento cerca de Cuba y ha intensificado las sanciones, generando temores de una acción militar durante las fiestas, en un esquema similar al precedente venezolano de enero. China ha advertido a EE.UU. dado su alianza estratégica con La Habana, complicando las tensiones sino-estadounidenses. Un conflicto en el Caribe afectaría las rutas marítimas, el turismo regional y los activos latinoamericanos.",
+        "en": "Washington deployed hundreds of troops for training near Cuba and escalated sanctions, raising fears of holiday-season military action modeled on the Venezuela precedent. China has warned the US given its strategic alliance with Havana, further complicating Sino-American tensions. Conflict in the Caribbean would affect maritime routes, regional tourism, and Latin American assets."
       },
-      "impact": "medium",
+      "impact": "high",
       "market_impact": [
         {
-          "asset": "Global equities",
-          "direction": "mixed",
+          "asset": "LATAM equities",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo regional sube por posible conflicto en el Caribe",
+            "en": "Regional risk premium rises on Caribbean conflict threat"
+          }
+        },
+        {
+          "asset": "Brent crude",
+          "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Falta de acuerdos G20 profundiza fragmentación económica global",
-            "en": "G20 failure to agree deepens global economic fragmentation"
+            "es": "Tensión en rutas marítimas del Caribe eleva prima de riesgo",
+            "en": "Caribbean maritime route tension adds risk premium"
           }
         },
         {
           "asset": "EM currencies",
           "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Aversión al riesgo golpea monedas latinoamericanas",
+            "en": "Risk-off sentiment hits Latin American currencies"
+          }
+        },
+        {
+          "asset": "Gold",
+          "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Incertidumbre multilateral pesa sobre mercados emergentes",
-            "en": "Multilateral uncertainty weighs on emerging markets"
+            "es": "Nueva escalada geopolítica EE.UU. impulsa refugio",
+            "en": "New US geopolitical escalation drives safe-haven flows"
           }
         }
       ],
-      "confidence": 63,
-      "source": "Deutsche Welle",
-      "source_url": "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2026-12-09",
-      "time": "8h"
+      "confidence": 82,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+      "published_at": "2026-12-21",
+      "time": "1d"
+    },
+    {
+      "id": 4,
+      "tag": "ALERT",
+      "region": "EURASIA",
+      "title": {
+        "es": "¿La UE o Moscú? Cómo los referéndums propuestos en Armenia podrían remodelar sus vínculos geopolíticos",
+        "en": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties"
+      },
+      "summary": {
+        "es": "El primer ministro armenio Pashinyan propone referéndums en 2027 sobre adhesión a la UE y salida de la órbita económica rusa, en un punto de inflexión geopolítico crítico para el Cáucaso. Una eventual orientación europeísta de Ereván reconfiguaría el corredor del Cáucaso Sur, con implicaciones para las rutas energéticas entre Asia Central y Europa. Rusia respondería previsiblemente con presión económica y posible desestabilización, mientras la UE deberá decidir cuánto apoyo ofrecer.",
+        "en": "Armenian PM Pashinyan proposes 2027 referendums on EU accession and exit from Russia's economic orbit, marking a critical geopolitical inflection point for the Caucasus. A westward pivot by Yerevan would reshape the South Caucasus corridor, with implications for Central Asia-to-Europe energy routes. Russia would likely respond with economic pressure and potential destabilization, forcing the EU to calibrate its level of support."
+      },
+      "impact": "medium",
+      "market_impact": [
+        {
+          "asset": "EUR/USD",
+          "direction": "mixed",
+          "magnitude": "low",
+          "note": {
+            "es": "Expansión UE genera expectativas mixtas de integración",
+            "en": "EU expansion creates mixed integration expectations"
+          }
+        },
+        {
+          "asset": "Russian ruble",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Pérdida de influencia en el Cáucaso debilita posición rusa",
+            "en": "Loss of Caucasus influence weakens Russia's regional position"
+          }
+        },
+        {
+          "asset": "European equities",
+          "direction": "mixed",
+          "magnitude": "low",
+          "note": {
+            "es": "Diversificación de rutas energéticas beneficia Europa a largo plazo",
+            "en": "Energy route diversification benefits Europe long-term"
+          }
+        }
+      ],
+      "confidence": 75,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties",
+      "published_at": "2026-12-22",
+      "time": "2h"
+    },
+    {
+      "id": 5,
+      "tag": "ALERT",
+      "region": "EURASIA",
+      "title": {
+        "es": "El multimillonario en el centro de los acuerdos de armas de Rusia con Irán",
+        "en": "The Billionaire at the Center of Russia's Weapons Deals With Iran"
+      },
+      "summary": {
+        "es": "El multimillonario Dzhamaldin Pashaev ha utilizado su flota naviera para facilitar la adquisición rusa de armas y tecnología de Irán, creando un corredor de evasión de sanciones que sostiene la campaña militar en Ucrania. El esquema pone de relieve la porosidad del régimen de sanciones occidentales y la profundidad de la cooperación estratégica Rusia-Irán. Las revelaciones pueden impulsar nuevas rondas de sanciones secundarias con impacto sobre el transporte marítimo y los mercados de materias primas.",
+        "en": "Billionaire Dzhamaldin Pashaev has used his shipping fleet to facilitate Russia's acquisition of weapons and technology from Iran, creating a sanctions evasion corridor sustaining the Ukraine military campaign. The scheme highlights the porosity of Western sanctions and the depth of Russia-Iran strategic cooperation. Revelations may drive new rounds of secondary sanctions affecting shipping and commodity markets."
+      },
+      "impact": "medium",
+      "market_impact": [
+        {
+          "asset": "Shipping stocks",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Nuevas sanciones al transporte marítimo afectan al sector",
+            "en": "New shipping sanctions threaten sector exposure"
+          }
+        },
+        {
+          "asset": "Brent crude",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "Mayor presión sobre exportaciones iraníes eleva prima de riesgo",
+            "en": "Increased pressure on Iranian exports raises risk premium"
+          }
+        },
+        {
+          "asset": "Russian ruble",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Riesgo de sanciones adicionales presiona la divisa rusa",
+            "en": "Additional sanctions risk pressures the Russian currency"
+          }
+        }
+      ],
+      "confidence": 78,
+      "source": "New York Times",
+      "source_url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+      "published_at": "2026-12-21",
+      "time": "1d"
+    },
+    {
+      "id": 6,
+      "tag": "WATCH",
+      "region": "AFRICA",
+      "title": {
+        "es": "Expertos advierten que la hambruna golpeará varias zonas de Sudán del Sur inminentemente",
+        "en": "Famine to hit several areas of South Sudan imminently, experts warn"
+      },
+      "summary": {
+        "es": "El Comité de Revisión de Hambrunas prevé hambruna inminente en tres condados de Jonglei, en manos de la oposición, antes de finales de marzo de 2026, agravada por combates renovados, restricciones al acceso humanitario y recortes de financiación. Sudán del Sur es un productor de petróleo relevante y un foco de interés para inversores en infraestructura en África Oriental. La crisis podría escalar hacia inestabilidad regional más amplia, afectando a corredores logísticos y planes de explotación de recursos.",
+        "en": "The Famine Review Committee expects imminent famine in three opposition-held counties of Jonglei before end of March, worsened by renewed fighting, humanitarian access restrictions, and funding cuts. South Sudan is a relevant oil producer and focal point for East African infrastructure investors. The crisis risks escalating into broader regional instability, affecting logistics corridors and resource development plans."
+      },
+      "impact": "medium",
+      "market_impact": [
+        {
+          "asset": "African frontier market bonds",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Inestabilidad regional eleva primas de riesgo en África Oriental",
+            "en": "Regional instability raises East Africa risk premiums"
+          }
+        },
+        {
+          "asset": "Agricultural commodities",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "Crisis alimentaria en región agrava presión sobre precios globales",
+            "en": "Food crisis in region adds pressure on global food prices"
+          }
+        }
+      ],
+      "confidence": 68,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+      "published_at": "2026-12-22",
+      "time": "5h"
     }
   ],
   "market_updated_at": "2026-12-22T13:01:28.297Z"
