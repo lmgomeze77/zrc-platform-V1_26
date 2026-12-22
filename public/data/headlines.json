@@ -9,74 +9,74 @@
     },
     {
       "symbol": "IBEX 35",
-      "value": "19,239.00",
-      "change": "+0.53%",
+      "value": "19,300.10",
+      "change": "+0.84%",
       "up": true
     },
     {
       "symbol": "BRENT Crude",
-      "value": "90.26",
-      "change": "-0.39%",
+      "value": "90.40",
+      "change": "-0.23%",
       "up": false
     },
     {
       "symbol": "WTI Crude",
-      "value": "81.36",
-      "change": "-0.38%",
+      "value": "81.44",
+      "change": "-0.28%",
       "up": false
     },
     {
       "symbol": "GOLD (XAU/USD)",
-      "value": "3,590.00",
-      "change": "-0.75%",
+      "value": "3,598.00",
+      "change": "-0.35%",
       "up": false
     },
     {
       "symbol": "BTC/USD",
-      "value": "44,906.00",
-      "change": "-2.30%",
-      "up": false
+      "value": "45,320.15",
+      "change": "+1.17%",
+      "up": true
     },
     {
       "symbol": "VIX",
-      "value": "17.72",
-      "change": "+1.90%",
+      "value": "17.55",
+      "change": "+3.24%",
       "up": true
     },
     {
       "symbol": "US 10Y Yield",
-      "value": "5.011%",
-      "change": "+0.04%",
+      "value": "5.012%",
+      "change": "+0.02%",
       "up": true
     },
     {
       "symbol": "S&P 500",
-      "value": "7,349.16",
-      "change": "+0.66%",
-      "up": true
+      "value": "7,292.54",
+      "change": "-0.77%",
+      "up": false
     },
     {
       "symbol": "DAX 40",
-      "value": "25,958.18",
-      "change": "+0.66%",
+      "value": "25,939.93",
+      "change": "+0.59%",
       "up": true
     },
     {
       "symbol": "EUR/GBP",
-      "value": "0.8363",
+      "value": "0.8367",
       "change": "-0.12%",
       "up": false
     },
     {
       "symbol": "DXY Dollar Index",
-      "value": "106.26",
+      "value": "106.12",
       "change": "+0.08%",
       "up": true
     },
     {
       "symbol": "Natural Gas",
-      "value": "3.491",
-      "change": "+2.44%",
+      "value": "3.217",
+      "change": "+2.65%",
       "up": true
     },
     {
@@ -400,5 +400,5 @@
       "time": "5h"
     }
   ],
-  "market_updated_at": "2026-12-22T13:01:28.297Z"
+  "market_updated_at": "2026-12-22T20:04:14.289Z"
 }
