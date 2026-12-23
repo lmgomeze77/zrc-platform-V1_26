@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:25:14.208Z",
+  "generated_at": "2026-12-23T13:02:18.189Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -96,24 +96,33 @@
     {
       "id": 1,
       "tag": "CRITICAL",
-      "region": "MENA",
+      "region": "GLOBAL",
       "title": {
-        "es": "Irán jura venganza por 'asesinatos' en Irak",
-        "en": "Iran vows revenge over 'assassinations' in Iraq"
+        "es": "China estudia prohibición de exportaciones de tierras raras tras restricciones de EEUU a chips de IA",
+        "en": "China reportedly considering rare earth export ban after US curbs on AI chips"
       },
       "summary": {
-        "es": "El máximo responsable de seguridad de Irán prometió represalias tras ataques con drones en el sur de Irak que mataron a figuras iraníes, con Estados Unidos señalado como responsable. La escalada amenaza con ampliar el conflicto EEUU-Irán-Israel al territorio iraquí y desestabilizar las rutas de suministro energético del Golfo. Los mercados de energía y activos refugio responderán a cualquier acción de represalia iraní.",
-        "en": "Iran's top security official vowed revenge following drone strikes in southern Iraq that killed Iranian figures, with the US reportedly responsible. The escalation risks widening the US-Iran-Israel conflict into Iraqi territory and destabilizing Gulf energy supply routes. Energy markets and safe-haven assets are sensitive to any Iranian retaliatory action."
+        "es": "Pekín estudia imponer restricciones —incluyendo una prohibición total— a las exportaciones de tierras raras como represalia por las nuevas limitaciones estadounidenses al acceso chino a chips de IA avanzados. China domina la cadena de suministro global de minerales críticos, lo que convierte esta medida en una palanca de presión geoeconómica de primer orden. El movimiento podría impactar severamente industrias de defensa, vehículos eléctricos y semiconductores en Occidente.",
+        "en": "Beijing is reportedly weighing new rare earth export restrictions, potentially including an outright ban, in retaliation for US curbs on advanced AI chip access. China dominates global critical mineral supply chains, making this a high-stakes geoeconomic lever. The move could severely impact Western defense, EV, and semiconductor industries."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "Brent crude",
+          "asset": "Rare earth mining equities (ex-China)",
           "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Riesgo de escalada en región productora de petróleo",
-            "en": "Escalation risk in key oil-producing region"
+            "es": "Escasez prevista dispara valor de productores alternativos",
+            "en": "Anticipated scarcity boosts non-Chinese rare earth producers"
+          }
+        },
+        {
+          "asset": "Semiconductor sector ETFs (SOXX)",
+          "direction": "down",
+          "magnitude": "high",
+          "note": {
+            "es": "Riesgo de cadena de suministro pesa sobre fabricantes de chips",
+            "en": "Supply chain risk pressures chip manufacturers"
           }
         },
         {
@@ -121,65 +130,56 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Demanda de refugio seguro por tensión geopolítica",
-            "en": "Safe-haven demand on geopolitical tension spike"
+            "es": "Tensión tech-guerra fría impulsa activos refugio",
+            "en": "Tech cold war tensions drive safe-haven demand"
           }
         },
         {
-          "asset": "EM currencies",
+          "asset": "EV & clean energy equities",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Aversión al riesgo presiona monedas emergentes",
-            "en": "Risk-off sentiment pressures emerging market currencies"
-          }
-        },
-        {
-          "asset": "US 10Y Treasury",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Flujo refugio modera rendimientos",
-            "en": "Safe-haven flows moderate yields"
+            "es": "Dependencia de materiales chinos amenaza márgenes del sector",
+            "en": "Dependence on Chinese materials threatens sector margins"
           }
         }
       ],
       "confidence": 88,
-      "source": "Deutsche Welle",
-      "source_url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2026-12-22",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "published_at": "2026-12-23",
       "time": "2h"
     },
     {
       "id": 2,
       "tag": "CRITICAL",
-      "region": "GLOBAL",
+      "region": "EURASIA",
       "title": {
-        "es": "El Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA tras el escándalo de Nvidia",
-        "en": "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
+        "es": "Ucrania afirma el primer uso exitoso de su propio misil balístico",
+        "en": "Ukraine claims first successful use of its own ballistic missile"
       },
       "summary": {
-        "es": "El Congreso estadounidense aprobó por unanimidad nuevos controles de exportación de semiconductores clave para la IA, provocando advertencias de represalias de Beijing y críticas de la Comisión Europea. La medida profundiza la fragmentación tecnológica global y presiona las cadenas de suministro de chips, con implicaciones directas para fabricantes de semiconductores, empresas de IA y relaciones comerciales transatlánticas. La reacción de China podría incluir restricciones sobre minerales críticos o activos estadounidenses.",
-        "en": "US Congress unanimously passed new export controls on AI-critical semiconductors, drawing retaliation warnings from Beijing and criticism from the European Commission. The measure deepens global tech fragmentation and pressures chip supply chains, with direct implications for semiconductor makers, AI firms, and transatlantic trade relations. China's response could include restrictions on critical minerals or US assets."
+        "es": "Ucrania afirma haber impactado con éxito un objetivo militar ruso usando su misil balístico de producción nacional FP-7, un hito estratégico en la guerra. Este desarrollo eleva la capacidad de disuasión ucraniana y complica la postura negociadora rusa de cara a las treguas navideñas. Paralelamente, Kyiv y Washington discuten suministros de defensa aérea, señalando continuidad del apoyo estadounidense.",
+        "en": "Ukraine claims to have successfully struck a Russian military target with its domestically produced FP-7 ballistic missile, a strategic milestone in the conflict. This capability development raises Ukraine's deterrence posture and complicates Russian negotiating leverage ahead of holiday ceasefires. Concurrently, Kyiv-Washington discussions on air defense supplies signal continued US commitment."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "Philadelphia Semiconductor Index (SOX)",
-          "direction": "mixed",
-          "magnitude": "high",
+          "asset": "Brent crude",
+          "direction": "up",
+          "magnitude": "medium",
           "note": {
-            "es": "Restricciones recortan ingresos en China pero protegen liderazgo EE.UU.",
-            "en": "Curbs cut China revenues but reinforce US tech leadership"
+            "es": "Escalada bélica sostiene prima de riesgo energético",
+            "en": "Conflict escalation sustains energy risk premium"
           }
         },
         {
-          "asset": "Chinese tech equities",
-          "direction": "down",
+          "asset": "European defense equities",
+          "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Acceso reducido a chips avanzados frena desarrollo de IA china",
-            "en": "Reduced access to advanced chips hampers Chinese AI development"
+            "es": "Carrera armamentista ucraniana amplía demanda del sector",
+            "en": "Ukrainian arms race broadens sector demand"
           }
         },
         {
@@ -187,217 +187,190 @@
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Europa atrapada en medio de tensión tech EEUU-China",
-            "en": "Europe caught in US-China tech crossfire"
-          }
-        },
-        {
-          "asset": "Gold",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Incertidumbre comercial favorece activos refugio",
-            "en": "Trade uncertainty supports safe-haven demand"
+            "es": "Tensión bélica persistente pesa sobre el euro",
+            "en": "Persistent war tensions weigh on the euro"
           }
         }
       ],
-      "confidence": 92,
-      "source": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "confidence": 85,
+      "source": "Deutsche Welle",
+      "source_url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
       "published_at": "2026-12-22",
-      "time": "<1h"
+      "time": "17h"
     },
     {
       "id": 3,
       "tag": "CRITICAL",
-      "region": "LATAM",
+      "region": "MENA",
       "title": {
-        "es": "Las crecientes amenazas de EE.UU. contra Cuba generan temores de un ataque sorpresa",
-        "en": "Escalating US threats against Cuba raise fears of surprise attack"
+        "es": "EEUU respalda a Israel sobre Hamas: conclusiones clave de la reunión Trump-Eisenkot",
+        "en": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting"
       },
       "summary": {
-        "es": "Washington ha desplegado cientos de soldados para entrenamiento cerca de Cuba y ha intensificado las sanciones, generando temores de una acción militar durante las fiestas, en un esquema similar al precedente venezolano de enero. China ha advertido a EE.UU. dado su alianza estratégica con La Habana, complicando las tensiones sino-estadounidenses. Un conflicto en el Caribe afectaría las rutas marítimas, el turismo regional y los activos latinoamericanos.",
-        "en": "Washington deployed hundreds of troops for training near Cuba and escalated sanctions, raising fears of holiday-season military action modeled on the Venezuela precedent. China has warned the US given its strategic alliance with Havana, further complicating Sino-American tensions. Conflict in the Caribbean would affect maritime routes, regional tourism, and Latin American assets."
+        "es": "Trump y el nuevo primer ministro israelí Eisenkot se reunieron en Mar-a-Lago, con Washington reafirmando su apoyo a Israel frente a Hamas mientras Trump declaró no tener un 'plan inmediato' sobre la guerra con Irán. El encuentro señala un reajuste estratégico bajo el nuevo liderazgo israelí que busca revertir el deterioro del respaldo estadounidense. La incertidumbre sobre la postura hacia Irán mantiene elevada la prima de riesgo en mercados energéticos y de defensa.",
+        "en": "Trump and new Israeli PM Eisenkot met at Mar-a-Lago, with Washington reaffirming support for Israel on Hamas while Trump stated he has 'no immediate plan' on the Iran war. The summit signals a strategic recalibration under new Israeli leadership seeking to restore US public support. Ambiguity over the Iran stance keeps risk premiums elevated in energy and defense markets."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "LATAM equities",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo regional sube por posible conflicto en el Caribe",
-            "en": "Regional risk premium rises on Caribbean conflict threat"
-          }
-        },
-        {
           "asset": "Brent crude",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Tensión en rutas marítimas del Caribe eleva prima de riesgo",
-            "en": "Caribbean maritime route tension adds risk premium"
-          }
-        },
-        {
-          "asset": "EM currencies",
-          "direction": "down",
+          "direction": "mixed",
           "magnitude": "medium",
           "note": {
-            "es": "Aversión al riesgo golpea monedas latinoamericanas",
-            "en": "Risk-off sentiment hits Latin American currencies"
+            "es": "Ambigüedad sobre Irán mantiene volatilidad en el crudo",
+            "en": "Iran policy ambiguity keeps crude volatile"
           }
         },
         {
           "asset": "Gold",
           "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Incertidumbre geopolítica MENA sostiene demanda refugio",
+            "en": "MENA geopolitical uncertainty supports safe-haven demand"
+          }
+        },
+        {
+          "asset": "Israeli shekel (ILS)",
+          "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Nueva escalada geopolítica EE.UU. impulsa refugio",
-            "en": "New US geopolitical escalation drives safe-haven flows"
+            "es": "Señal de respaldo de EEUU apoya la divisa israelí",
+            "en": "US backing signal provides modest shekel support"
           }
         }
       ],
       "confidence": 82,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-      "published_at": "2026-12-21",
-      "time": "1d"
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+      "published_at": "2026-12-23",
+      "time": "2h"
     },
     {
       "id": 4,
       "tag": "ALERT",
-      "region": "EURASIA",
+      "region": "EU",
       "title": {
-        "es": "¿La UE o Moscú? Cómo los referéndums propuestos en Armenia podrían remodelar sus vínculos geopolíticos",
-        "en": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties"
+        "es": "La UE rechaza los nuevos controles de exportación de EEUU sobre chips de IA",
+        "en": "EU pushes back against new US export controls on AI chips"
       },
       "summary": {
-        "es": "El primer ministro armenio Pashinyan propone referéndums en 2027 sobre adhesión a la UE y salida de la órbita económica rusa, en un punto de inflexión geopolítico crítico para el Cáucaso. Una eventual orientación europeísta de Ereván reconfiguaría el corredor del Cáucaso Sur, con implicaciones para las rutas energéticas entre Asia Central y Europa. Rusia respondería previsiblemente con presión económica y posible desestabilización, mientras la UE deberá decidir cuánto apoyo ofrecer.",
-        "en": "Armenian PM Pashinyan proposes 2027 referendums on EU accession and exit from Russia's economic orbit, marking a critical geopolitical inflection point for the Caucasus. A westward pivot by Yerevan would reshape the South Caucasus corridor, with implications for Central Asia-to-Europe energy routes. Russia would likely respond with economic pressure and potential destabilization, forcing the EU to calibrate its level of support."
+        "es": "La Unión Europea ha objetado formalmente una nueva legislación estadounidense que obliga a sus aliados a endurecer el control sobre la cadena de suministro global de semiconductores. La fricción transatlántica sobre política tecnológica añade complejidad a las relaciones UE-EEUU en un momento de tensión comercial. La normativa aún no ha sido promulgada, pero su eventual aprobación podría fragmentar aún más las cadenas de suministro tecnológicas globales.",
+        "en": "The European Union has formally objected to new US legislation requiring allies to tighten controls over the global semiconductor supply chain. The transatlantic friction over tech policy adds complexity to EU-US relations at a moment of broader trade tension. The bill is not yet law, but its passage could further fragment global technology supply chains."
       },
       "impact": "medium",
       "market_impact": [
+        {
+          "asset": "European semiconductor equities",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Restricciones de exportación limitan mercados para empresas europeas de chips",
+            "en": "Export controls limit markets for European chip firms"
+          }
+        },
         {
           "asset": "EUR/USD",
           "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Expansión UE genera expectativas mixtas de integración",
-            "en": "EU expansion creates mixed integration expectations"
+            "es": "Tensión tech transatlántica añade incertidumbre al euro",
+            "en": "Transatlantic tech tension adds uncertainty to the euro"
           }
         },
         {
-          "asset": "Russian ruble",
+          "asset": "ASML & EU tech equities",
           "direction": "down",
-          "magnitude": "low",
+          "magnitude": "medium",
           "note": {
-            "es": "Pérdida de influencia en el Cáucaso debilita posición rusa",
-            "en": "Loss of Caucasus influence weakens Russia's regional position"
-          }
-        },
-        {
-          "asset": "European equities",
-          "direction": "mixed",
-          "magnitude": "low",
-          "note": {
-            "es": "Diversificación de rutas energéticas beneficia Europa a largo plazo",
-            "en": "Energy route diversification benefits Europe long-term"
+            "es": "Riesgo regulatorio pesa sobre líderes europeos de semiconductores",
+            "en": "Regulatory risk weighs on European semiconductor leaders"
           }
         }
       ],
-      "confidence": 75,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties",
+      "confidence": 76,
+      "source": "Deutsche Welle",
+      "source_url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
       "published_at": "2026-12-22",
-      "time": "2h"
+      "time": "17h"
     },
     {
       "id": 5,
-      "tag": "ALERT",
-      "region": "EURASIA",
+      "tag": "WATCH",
+      "region": "APAC",
       "title": {
-        "es": "El multimillonario en el centro de los acuerdos de armas de Rusia con Irán",
-        "en": "The Billionaire at the Center of Russia's Weapons Deals With Iran"
+        "es": "India prohíbe a extranjeros participar en protestas consideradas contrarias a los 'intereses del Estado'",
+        "en": "India Bars Foreigners From Protests Deemed Against 'Interests of the State'"
       },
       "summary": {
-        "es": "El multimillonario Dzhamaldin Pashaev ha utilizado su flota naviera para facilitar la adquisición rusa de armas y tecnología de Irán, creando un corredor de evasión de sanciones que sostiene la campaña militar en Ucrania. El esquema pone de relieve la porosidad del régimen de sanciones occidentales y la profundidad de la cooperación estratégica Rusia-Irán. Las revelaciones pueden impulsar nuevas rondas de sanciones secundarias con impacto sobre el transporte marítimo y los mercados de materias primas.",
-        "en": "Billionaire Dzhamaldin Pashaev has used his shipping fleet to facilitate Russia's acquisition of weapons and technology from Iran, creating a sanctions evasion corridor sustaining the Ukraine military campaign. The scheme highlights the porosity of Western sanctions and the depth of Russia-Iran strategic cooperation. Revelations may drive new rounds of secondary sanctions affecting shipping and commodity markets."
+        "es": "India ha introducido nuevas normas que prohíben a extranjeros participar en protestas, discursos, huelgas u otras actividades consideradas contrarias a los intereses del Estado, meses después de que protestas juveniles desafiaran al partido gobernante. La medida señala un endurecimiento del régimen político que podría afectar el clima de inversión extranjera directa y la percepción de riesgo institucional en la mayor democracia del mundo. Inversores con exposición a India deberán monitorear el impacto en la libertad civil y la estabilidad social.",
+        "en": "India has introduced new rules barring foreigners from participating in protests, speech acts, strikes, and other activities deemed against state interests, months after youth-led demonstrations challenged the ruling party. The measure signals a political tightening that could affect FDI sentiment and institutional risk perception in the world's largest democracy. Investors with India exposure should monitor implications for civil liberties and social stability."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "Shipping stocks",
-          "direction": "down",
-          "magnitude": "medium",
+          "asset": "Indian equities (SENSEX/NIFTY)",
+          "direction": "mixed",
+          "magnitude": "low",
           "note": {
-            "es": "Nuevas sanciones al transporte marítimo afectan al sector",
-            "en": "New shipping sanctions threaten sector exposure"
+            "es": "Riesgo institucional pesa sobre la narrativa de inversión en India",
+            "en": "Institutional risk weighs on India's investment narrative"
           }
         },
         {
-          "asset": "Brent crude",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Mayor presión sobre exportaciones iraníes eleva prima de riesgo",
-            "en": "Increased pressure on Iranian exports raises risk premium"
-          }
-        },
-        {
-          "asset": "Russian ruble",
+          "asset": "Indian rupee (INR)",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Riesgo de sanciones adicionales presiona la divisa rusa",
-            "en": "Additional sanctions risk pressures the Russian currency"
+            "es": "Percepción de riesgo político puede presionar la rupia",
+            "en": "Political risk perception may pressure the rupee"
           }
         }
       ],
-      "confidence": 78,
+      "confidence": 70,
       "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-      "published_at": "2026-12-21",
-      "time": "1d"
+      "source_url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
+      "published_at": "2026-12-22",
+      "time": "21h"
     },
     {
       "id": 6,
       "tag": "WATCH",
-      "region": "AFRICA",
+      "region": "APAC",
       "title": {
-        "es": "Expertos advierten que la hambruna golpeará varias zonas de Sudán del Sur inminentemente",
-        "en": "Famine to hit several areas of South Sudan imminently, experts warn"
+        "es": "Reino Unido renueva sus llamamientos por la liberación de Jimmy Lai tras informes de hospitalización",
+        "en": "UK renews calls for release of Jimmy Lai following reports he is in hospital"
       },
       "summary": {
-        "es": "El Comité de Revisión de Hambrunas prevé hambruna inminente en tres condados de Jonglei, en manos de la oposición, antes de finales de marzo de 2026, agravada por combates renovados, restricciones al acceso humanitario y recortes de financiación. Sudán del Sur es un productor de petróleo relevante y un foco de interés para inversores en infraestructura en África Oriental. La crisis podría escalar hacia inestabilidad regional más amplia, afectando a corredores logísticos y planes de explotación de recursos.",
-        "en": "The Famine Review Committee expects imminent famine in three opposition-held counties of Jonglei before end of March, worsened by renewed fighting, humanitarian access restrictions, and funding cuts. South Sudan is a relevant oil producer and focal point for East African infrastructure investors. The crisis risks escalating into broader regional instability, affecting logistics corridors and resource development plans."
+        "es": "El gobierno británico ha reiterado su exigencia de liberación del empresario de medios Jimmy Lai tras informes sobre su deterioro de salud durante el encarcelamiento en Hong Kong. El caso es un indicador clave de las tensiones entre Londres y Pekín en materia de derechos civiles y el estatus de Hong Kong bajo la Ley de Seguridad Nacional. Una escalada diplomática podría afectar las relaciones comerciales y financieras Reino Unido-China.",
+        "en": "The British government has renewed its call for the release of media entrepreneur Jimmy Lai following reports of his deteriorating health during imprisonment in Hong Kong. The case remains a key indicator of London-Beijing tensions over civil rights and Hong Kong's status under the National Security Law. A diplomatic escalation could affect UK-China trade and financial relations."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "African frontier market bonds",
-          "direction": "down",
+          "asset": "Hong Kong equities (Hang Seng)",
+          "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Inestabilidad regional eleva primas de riesgo en África Oriental",
-            "en": "Regional instability raises East Africa risk premiums"
+            "es": "Tensión diplomática añade ruido al sentimiento inversor en HK",
+            "en": "Diplomatic tension adds noise to HK investor sentiment"
           }
         },
         {
-          "asset": "Agricultural commodities",
-          "direction": "up",
+          "asset": "GBP/CNH",
+          "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Crisis alimentaria en región agrava presión sobre precios globales",
-            "en": "Food crisis in region adds pressure on global food prices"
+            "es": "Fricciones UK-China generan volatilidad marginal en el cruce",
+            "en": "UK-China friction generates marginal cross-rate volatility"
           }
         }
       ],
-      "confidence": 68,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
-      "published_at": "2026-12-22",
-      "time": "5h"
+      "confidence": 65,
+      "source": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23",
+      "time": "4h"
     }
   ],
   "market_updated_at": "2026-12-23T12:46:24.809Z"
