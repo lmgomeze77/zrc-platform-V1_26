@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:02:18.189Z",
+  "generated_at": "2026-12-24T13:09:54.961Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -95,282 +95,291 @@
   "headlines": [
     {
       "id": 1,
-      "tag": "CRITICAL",
-      "region": "GLOBAL",
+      "tag": "ALERT",
+      "region": "APAC",
       "title": {
-        "es": "China estudia prohibición de exportaciones de tierras raras tras restricciones de EEUU a chips de IA",
-        "en": "China reportedly considering rare earth export ban after US curbs on AI chips"
+        "es": "EE.UU. y China acuerdan extender la tregua comercial seis meses",
+        "en": "US and China agree to extend trade truce by six months"
       },
       "summary": {
-        "es": "Pekín estudia imponer restricciones —incluyendo una prohibición total— a las exportaciones de tierras raras como represalia por las nuevas limitaciones estadounidenses al acceso chino a chips de IA avanzados. China domina la cadena de suministro global de minerales críticos, lo que convierte esta medida en una palanca de presión geoeconómica de primer orden. El movimiento podría impactar severamente industrias de defensa, vehículos eléctricos y semiconductores en Occidente.",
-        "en": "Beijing is reportedly weighing new rare earth export restrictions, potentially including an outright ban, in retaliation for US curbs on advanced AI chip access. China dominates global critical mineral supply chains, making this a high-stakes geoeconomic lever. The move could severely impact Western defense, EV, and semiconductor industries."
+        "es": "Washington y Pekín han prorrogado su tregua comercial por seis meses en medio de tensiones crecientes por las nuevas restricciones de exportación de semiconductores. El acuerdo reduce el riesgo de escalada arancelaria inmediata, aunque China reitera amenazas de represalias si las restricciones sobre chips avanzan. El resultado es un equilibrio frágil con implicaciones directas para la renta variable tecnológica y los activos de riesgo emergentes.",
+        "en": "Washington and Beijing have extended their trade truce by six months amid rising tensions over new semiconductor export restrictions. The deal reduces immediate tariff escalation risk, though China reiterates retaliation threats if chip controls advance. The outcome is a fragile equilibrium with direct implications for tech equities and emerging market risk assets."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "Rare earth mining equities (ex-China)",
+          "asset": "US equities (tech/semiconductors)",
           "direction": "up",
-          "magnitude": "high",
+          "magnitude": "medium",
           "note": {
-            "es": "Escasez prevista dispara valor de productores alternativos",
-            "en": "Anticipated scarcity boosts non-Chinese rare earth producers"
+            "es": "Menor riesgo de escalada arancelaria a corto plazo.",
+            "en": "Reduced near-term tariff escalation risk."
           }
         },
         {
-          "asset": "Semiconductor sector ETFs (SOXX)",
-          "direction": "down",
-          "magnitude": "high",
+          "asset": "EM currencies",
+          "direction": "up",
+          "magnitude": "medium",
           "note": {
-            "es": "Riesgo de cadena de suministro pesa sobre fabricantes de chips",
-            "en": "Supply chain risk pressures chip manufacturers"
+            "es": "Alivio del riesgo comercial apoya divisas de mercados emergentes.",
+            "en": "Trade risk relief supports EM currencies."
+          }
+        },
+        {
+          "asset": "CNY/USD",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "Tregua reduce presión de depreciación sobre el yuan.",
+            "en": "Truce reduces depreciation pressure on the yuan."
           }
         },
         {
           "asset": "Gold",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Tensión tech-guerra fría impulsa activos refugio",
-            "en": "Tech cold war tensions drive safe-haven demand"
-          }
-        },
-        {
-          "asset": "EV & clean energy equities",
           "direction": "down",
-          "magnitude": "medium",
+          "magnitude": "low",
           "note": {
-            "es": "Dependencia de materiales chinos amenaza márgenes del sector",
-            "en": "Dependence on Chinese materials threatens sector margins"
+            "es": "Menor demanda de refugio con distensión comercial.",
+            "en": "Lower safe-haven demand on trade de-escalation."
           }
         }
       ],
       "confidence": 88,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "published_at": "2026-12-23",
-      "time": "2h"
+      "source": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24",
+      "time": "8h"
     },
     {
       "id": 2,
-      "tag": "CRITICAL",
-      "region": "EURASIA",
-      "title": {
-        "es": "Ucrania afirma el primer uso exitoso de su propio misil balístico",
-        "en": "Ukraine claims first successful use of its own ballistic missile"
-      },
-      "summary": {
-        "es": "Ucrania afirma haber impactado con éxito un objetivo militar ruso usando su misil balístico de producción nacional FP-7, un hito estratégico en la guerra. Este desarrollo eleva la capacidad de disuasión ucraniana y complica la postura negociadora rusa de cara a las treguas navideñas. Paralelamente, Kyiv y Washington discuten suministros de defensa aérea, señalando continuidad del apoyo estadounidense.",
-        "en": "Ukraine claims to have successfully struck a Russian military target with its domestically produced FP-7 ballistic missile, a strategic milestone in the conflict. This capability development raises Ukraine's deterrence posture and complicates Russian negotiating leverage ahead of holiday ceasefires. Concurrently, Kyiv-Washington discussions on air defense supplies signal continued US commitment."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "Brent crude",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Escalada bélica sostiene prima de riesgo energético",
-            "en": "Conflict escalation sustains energy risk premium"
-          }
-        },
-        {
-          "asset": "European defense equities",
-          "direction": "up",
-          "magnitude": "high",
-          "note": {
-            "es": "Carrera armamentista ucraniana amplía demanda del sector",
-            "en": "Ukrainian arms race broadens sector demand"
-          }
-        },
-        {
-          "asset": "EUR/USD",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Tensión bélica persistente pesa sobre el euro",
-            "en": "Persistent war tensions weigh on the euro"
-          }
-        }
-      ],
-      "confidence": 85,
-      "source": "Deutsche Welle",
-      "source_url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2026-12-22",
-      "time": "17h"
-    },
-    {
-      "id": 3,
-      "tag": "CRITICAL",
+      "tag": "ALERT",
       "region": "MENA",
       "title": {
-        "es": "EEUU respalda a Israel sobre Hamas: conclusiones clave de la reunión Trump-Eisenkot",
-        "en": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting"
+        "es": "El precio del petróleo cae tras declarar Trump que no hay planes inmediatos de ataques contra Irán",
+        "en": "Oil price falls after Trump says no immediate plans for strikes on Iran"
       },
       "summary": {
-        "es": "Trump y el nuevo primer ministro israelí Eisenkot se reunieron en Mar-a-Lago, con Washington reafirmando su apoyo a Israel frente a Hamas mientras Trump declaró no tener un 'plan inmediato' sobre la guerra con Irán. El encuentro señala un reajuste estratégico bajo el nuevo liderazgo israelí que busca revertir el deterioro del respaldo estadounidense. La incertidumbre sobre la postura hacia Irán mantiene elevada la prima de riesgo en mercados energéticos y de defensa.",
-        "en": "Trump and new Israeli PM Eisenkot met at Mar-a-Lago, with Washington reaffirming support for Israel on Hamas while Trump stated he has 'no immediate plan' on the Iran war. The summit signals a strategic recalibration under new Israeli leadership seeking to restore US public support. Ambiguity over the Iran stance keeps risk premiums elevated in energy and defense markets."
+        "es": "El crudo Brent cayó un 3% hasta 91,01 dólares por barril tras declaraciones de Trump descartando acción militar inmediata contra Irán, poniendo fin a cinco jornadas de subidas. Las previsiones apuntan a una mayor caída del precio en 2027 si se mantiene la distensión. La evolución de las negociaciones sobre el programa nuclear iraní sigue siendo el factor de riesgo clave para los mercados energéticos.",
+        "en": "Brent crude fell 3% to $91.01/barrel after Trump ruled out immediate military action against Iran, ending a five-session rally. Forecasts point to further price declines in 2027 if the détente holds. The trajectory of Iran nuclear negotiations remains the key risk factor for energy markets."
       },
       "impact": "high",
       "market_impact": [
         {
           "asset": "Brent crude",
-          "direction": "mixed",
-          "magnitude": "medium",
+          "direction": "down",
+          "magnitude": "high",
           "note": {
-            "es": "Ambigüedad sobre Irán mantiene volatilidad en el crudo",
-            "en": "Iran policy ambiguity keeps crude volatile"
+            "es": "Desaparece prima de riesgo de ataque militar inmediato.",
+            "en": "Immediate military strike risk premium removed."
           }
         },
         {
           "asset": "Gold",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Incertidumbre geopolítica MENA sostiene demanda refugio",
-            "en": "MENA geopolitical uncertainty supports safe-haven demand"
-          }
-        },
-        {
-          "asset": "Israeli shekel (ILS)",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Señal de respaldo de EEUU apoya la divisa israelí",
-            "en": "US backing signal provides modest shekel support"
-          }
-        }
-      ],
-      "confidence": 82,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-      "published_at": "2026-12-23",
-      "time": "2h"
-    },
-    {
-      "id": 4,
-      "tag": "ALERT",
-      "region": "EU",
-      "title": {
-        "es": "La UE rechaza los nuevos controles de exportación de EEUU sobre chips de IA",
-        "en": "EU pushes back against new US export controls on AI chips"
-      },
-      "summary": {
-        "es": "La Unión Europea ha objetado formalmente una nueva legislación estadounidense que obliga a sus aliados a endurecer el control sobre la cadena de suministro global de semiconductores. La fricción transatlántica sobre política tecnológica añade complejidad a las relaciones UE-EEUU en un momento de tensión comercial. La normativa aún no ha sido promulgada, pero su eventual aprobación podría fragmentar aún más las cadenas de suministro tecnológicas globales.",
-        "en": "The European Union has formally objected to new US legislation requiring allies to tighten controls over the global semiconductor supply chain. The transatlantic friction over tech policy adds complexity to EU-US relations at a moment of broader trade tension. The bill is not yet law, but its passage could further fragment global technology supply chains."
-      },
-      "impact": "medium",
-      "market_impact": [
-        {
-          "asset": "European semiconductor equities",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Restricciones de exportación limitan mercados para empresas europeas de chips",
-            "en": "Export controls limit markets for European chip firms"
+            "es": "Menor tensión geopolítica en Oriente Medio reduce refugio.",
+            "en": "Lower Middle East geopolitical tension reduces safe-haven demand."
+          }
+        },
+        {
+          "asset": "Energy equities",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Caída del crudo presiona márgenes del sector energético.",
+            "en": "Oil price drop pressures energy sector margins."
+          }
+        },
+        {
+          "asset": "US 10Y Treasury",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "Menor inflación importada por energía favorece bonos.",
+            "en": "Lower energy-imported inflation supports bonds."
+          }
+        }
+      ],
+      "confidence": 90,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "published_at": "2026-12-23",
+      "time": "22h"
+    },
+    {
+      "id": 3,
+      "tag": "CRITICAL",
+      "region": "EURASIA",
+      "title": {
+        "es": "Rusia viola el alto el fuego navideño pero la mayoría de zonas están 'tranquilas', dice Zelenski",
+        "en": "Russia has violated Christmas ceasefire but most parts are 'calm', says Zelenskyy"
+      },
+      "summary": {
+        "es": "Zelenski acusa a Rusia de violar el alto el fuego navideño con artillería y drones, aunque descarta ataques de misiles. El intercambio de 251 cuerpos de soldados sugiere que canales diplomáticos básicos permanecen abiertos. La fragilidad de la tregua mantiene elevada la incertidumbre sobre cualquier proceso de negociación y sigue pesando sobre los activos europeos de riesgo.",
+        "en": "Zelenskyy accuses Russia of violating the Christmas ceasefire with artillery and drone munitions, though no missile attacks have occurred. The exchange of 251 soldier bodies suggests basic diplomatic channels remain open. The truce's fragility keeps uncertainty elevated over any negotiation process and continues to weigh on European risk assets."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "European equities",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Persistencia del conflicto frena recuperación de activos europeos.",
+            "en": "Conflict persistence caps European risk asset recovery."
           }
         },
         {
           "asset": "EUR/USD",
-          "direction": "mixed",
+          "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Tensión tech transatlántica añade incertidumbre al euro",
-            "en": "Transatlantic tech tension adds uncertainty to the euro"
+            "es": "Tensión en el flanco este europeo pesa sobre el euro.",
+            "en": "Eastern European flank tension weighs on the euro."
           }
         },
         {
-          "asset": "ASML & EU tech equities",
-          "direction": "down",
+          "asset": "Natural gas (TTF)",
+          "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Riesgo regulatorio pesa sobre líderes europeos de semiconductores",
-            "en": "Regulatory risk weighs on European semiconductor leaders"
+            "es": "Riesgo de interrupción energética sostiene precio del gas europeo.",
+            "en": "Energy disruption risk underpins European gas prices."
           }
         }
       ],
-      "confidence": 76,
-      "source": "Deutsche Welle",
-      "source_url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2026-12-22",
-      "time": "17h"
+      "confidence": 87,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "published_at": "2026-12-24",
+      "time": "<1h"
     },
     {
-      "id": 5,
+      "id": 4,
       "tag": "WATCH",
-      "region": "APAC",
+      "region": "AFRICA",
       "title": {
-        "es": "India prohíbe a extranjeros participar en protestas consideradas contrarias a los 'intereses del Estado'",
-        "en": "India Bars Foreigners From Protests Deemed Against 'Interests of the State'"
+        "es": "Burkina Faso, Mali y Níger advierten contra complots para 'desestabilizar' la alianza AES",
+        "en": "Burkina Faso, Mali, Niger warn against plots to 'destabilise' AES alliance"
       },
       "summary": {
-        "es": "India ha introducido nuevas normas que prohíben a extranjeros participar en protestas, discursos, huelgas u otras actividades consideradas contrarias a los intereses del Estado, meses después de que protestas juveniles desafiaran al partido gobernante. La medida señala un endurecimiento del régimen político que podría afectar el clima de inversión extranjera directa y la percepción de riesgo institucional en la mayor democracia del mundo. Inversores con exposición a India deberán monitorear el impacto en la libertad civil y la estabilidad social.",
-        "en": "India has introduced new rules barring foreigners from participating in protests, speech acts, strikes, and other activities deemed against state interests, months after youth-led demonstrations challenged the ruling party. The measure signals a political tightening that could affect FDI sentiment and institutional risk perception in the world's largest democracy. Investors with India exposure should monitor implications for civil liberties and social stability."
+        "es": "Los líderes militares del Sahel de la Alianza de Estados del Sahel (AES) han advertido de intentos externos de desestabilizar su bloque, consolidando su eje anti-occidental con presencia rusa creciente. La cohesión del bloque AES tiene implicaciones directas para la seguridad de los corredores de minerales críticos en la región y para las operaciones de empresas mineras con exposición a África Occidental. La evolución de esta alianza marca un reordenamiento geopolítico de largo plazo en el Sahel.",
+        "en": "The Sahel Alliance of States (AES) military leaders have warned of external attempts to destabilize their bloc, consolidating their anti-Western axis with growing Russian presence. AES bloc cohesion has direct implications for critical mineral corridor security in the region and for mining companies with West Africa exposure. This alliance's trajectory marks a long-term geopolitical reordering in the Sahel."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "Indian equities (SENSEX/NIFTY)",
-          "direction": "mixed",
-          "magnitude": "low",
+          "asset": "Gold miners (West Africa exposure)",
+          "direction": "down",
+          "magnitude": "medium",
           "note": {
-            "es": "Riesgo institucional pesa sobre la narrativa de inversión en India",
-            "en": "Institutional risk weighs on India's investment narrative"
+            "es": "Inestabilidad política eleva riesgo operativo minero en el Sahel.",
+            "en": "Political instability raises mining operational risk in Sahel."
           }
         },
         {
-          "asset": "Indian rupee (INR)",
+          "asset": "Critical minerals (uranium, manganese)",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Restricciones de acceso impulsan precios de minerales críticos.",
+            "en": "Access restrictions push up critical mineral prices."
+          }
+        }
+      ],
+      "confidence": 78,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+      "published_at": "2026-12-24",
+      "time": "1h"
+    },
+    {
+      "id": 5,
+      "tag": "WATCH",
+      "region": "LATAM",
+      "title": {
+        "es": "Mientras Trump presiona a Cuba para un nuevo líder, surge un heredero de los Castro",
+        "en": "As Trump pushes Cuba for new leader, a Castro heir steps forward"
+      },
+      "summary": {
+        "es": "Con la presión del gobierno Trump sobre Cuba intensificándose, el viceprimer ministro cubano ha asumido un papel central y ha emergido como posible sucesor. El surgimiento de un heredero de los Castro sugiere continuidad del régimen bajo presión exterior, complicando cualquier escenario de apertura económica o levantamiento de sanciones. La situación tiene implicaciones para los mercados de deuda soberana cubana y para la estabilidad regional en el Caribe.",
+        "en": "With the Trump administration squeezing Cuba, the country's deputy prime minister has taken a central role and emerged as a potential future leader. The emergence of a Castro heir signals regime continuity under external pressure, complicating any scenario of economic opening or sanction relief. The situation has implications for Cuban sovereign debt markets and regional Caribbean stability."
+      },
+      "impact": "medium",
+      "market_impact": [
+        {
+          "asset": "Cuban sovereign debt",
           "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Continuidad del régimen aleja perspectivas de reestructuración.",
+            "en": "Regime continuity delays debt restructuring prospects."
+          }
+        },
+        {
+          "asset": "EM currencies (Caribbean/LATAM)",
+          "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Percepción de riesgo político puede presionar la rupia",
-            "en": "Political risk perception may pressure the rupee"
+            "es": "Tensión Cuba-EE.UU. genera ruido regional menor.",
+            "en": "Cuba-US tension generates minor regional noise."
           }
         }
       ],
       "confidence": 70,
       "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
-      "published_at": "2026-12-22",
-      "time": "21h"
+      "source_url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+      "published_at": "2026-12-24",
+      "time": "12h"
     },
     {
       "id": 6,
-      "tag": "WATCH",
+      "tag": "ALERT",
       "region": "APAC",
       "title": {
-        "es": "Reino Unido renueva sus llamamientos por la liberación de Jimmy Lai tras informes de hospitalización",
-        "en": "UK renews calls for release of Jimmy Lai following reports he is in hospital"
+        "es": "China amenaza a EE.UU. con represalias pese a prorrogar la tregua comercial",
+        "en": "China threatens US with new reprisals despite extending trade truce"
       },
       "summary": {
-        "es": "El gobierno británico ha reiterado su exigencia de liberación del empresario de medios Jimmy Lai tras informes sobre su deterioro de salud durante el encarcelamiento en Hong Kong. El caso es un indicador clave de las tensiones entre Londres y Pekín en materia de derechos civiles y el estatus de Hong Kong bajo la Ley de Seguridad Nacional. Una escalada diplomática podría afectar las relaciones comerciales y financieras Reino Unido-China.",
-        "en": "The British government has renewed its call for the release of media entrepreneur Jimmy Lai following reports of his deteriorating health during imprisonment in Hong Kong. The case remains a key indicator of London-Beijing tensions over civil rights and Hong Kong's status under the National Security Law. A diplomatic escalation could affect UK-China trade and financial relations."
+        "es": "Pekín ha reiterado su intención de adoptar 'contramedidas' si Washington avanza con las restricciones a la exportación de semiconductores a China, incluso tras acordar extender la tregua comercial. La combinación de tregua táctica y amenazas estratégicas señala una escalada latente en la guerra tecnológica. Las cadenas de suministro globales de chips y la renta variable del sector siguen bajo presión estructural.",
+        "en": "Beijing has reiterated its intent to adopt 'countermeasures' if Washington advances semiconductor export restrictions against China, even after agreeing to extend the trade truce. The combination of tactical truce and strategic threats signals latent escalation in the tech war. Global chip supply chains and sector equities remain under structural pressure."
       },
-      "impact": "medium",
+      "impact": "high",
       "market_impact": [
         {
-          "asset": "Hong Kong equities (Hang Seng)",
+          "asset": "US equities (tech/semiconductors)",
           "direction": "mixed",
-          "magnitude": "low",
+          "magnitude": "medium",
           "note": {
-            "es": "Tensión diplomática añade ruido al sentimiento inversor en HK",
-            "en": "Diplomatic tension adds noise to HK investor sentiment"
+            "es": "Amenaza de represalias Chinese nubla el rally por la tregua.",
+            "en": "Chinese retaliation threat clouds the truce-driven rally."
           }
         },
         {
-          "asset": "GBP/CNH",
+          "asset": "Philadelphia Semiconductor Index (SOX)",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo de acceso al mercado chino pesa sobre fabricantes.",
+            "en": "China market access risk weighs on chip makers."
+          }
+        },
+        {
+          "asset": "CNY/USD",
           "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Fricciones UK-China generan volatilidad marginal en el cruce",
-            "en": "UK-China friction generates marginal cross-rate volatility"
+            "es": "Tensión latente limita apreciación del yuan.",
+            "en": "Latent tension limits yuan appreciation."
           }
         }
       ],
-      "confidence": 65,
-      "source": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23",
-      "time": "4h"
+      "confidence": 85,
+      "source": "El País",
+      "source_url": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html",
+      "published_at": "2026-12-24",
+      "time": "3h"
     }
   ],
   "market_updated_at": "2026-12-24T12:52:00.110Z"
