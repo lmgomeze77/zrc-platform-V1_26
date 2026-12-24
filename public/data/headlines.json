@@ -3,8 +3,8 @@
   "market_ticker": [
     {
       "symbol": "EUR/USD",
-      "value": "1.0675",
-      "change": "-0.26%",
+      "value": "1.0670",
+      "change": "-0.24%",
       "up": false
     },
     {
@@ -15,44 +15,44 @@
     },
     {
       "symbol": "BRENT Crude",
-      "value": "91.22",
-      "change": "-2.90%",
+      "value": "91.48",
+      "change": "-2.58%",
       "up": false
     },
     {
       "symbol": "WTI Crude",
-      "value": "83.10",
-      "change": "-1.45%",
+      "value": "82.41",
+      "change": "-2.29%",
       "up": false
     },
     {
       "symbol": "GOLD (XAU/USD)",
-      "value": "3,601.30",
-      "change": "-0.13%",
+      "value": "3,615.27",
+      "change": "-0.29%",
       "up": false
     },
     {
       "symbol": "BTC/USD",
-      "value": "46,871.00",
-      "change": "+4.23%",
+      "value": "46,954.00",
+      "change": "+3.69%",
       "up": true
     },
     {
       "symbol": "VIX",
-      "value": "17.28",
-      "change": "-0.40%",
+      "value": "15.68",
+      "change": "-9.57%",
       "up": false
     },
     {
       "symbol": "US 10Y Yield",
-      "value": "5.03%",
-      "change": "+0.08%",
+      "value": "5.028%",
+      "change": "+0.36%",
       "up": true
     },
     {
       "symbol": "S&P 500",
-      "value": "7,347.81",
-      "change": "+0.16%",
+      "value": "7,378.44",
+      "change": "+0.82%",
       "up": true
     },
     {
@@ -63,8 +63,8 @@
     },
     {
       "symbol": "EUR/GBP",
-      "value": "0.8368",
-      "change": "+0.02%",
+      "value": "0.8373",
+      "change": "+0.10%",
       "up": true
     },
     {
@@ -75,14 +75,14 @@
     },
     {
       "symbol": "Natural Gas",
-      "value": "3.54",
-      "change": "-1.18%",
+      "value": "3.542",
+      "change": "-1.09%",
       "up": false
     },
     {
       "symbol": "Copper",
-      "value": "5.44",
-      "change": "+0.90%",
+      "value": "5.4738",
+      "change": "+0.36%",
       "up": true
     },
     {
@@ -373,5 +373,5 @@
       "time": "4h"
     }
   ],
-  "market_updated_at": "2026-12-23T19:44:00.273Z"
+  "market_updated_at": "2026-12-24T02:00:59.033Z"
 }
