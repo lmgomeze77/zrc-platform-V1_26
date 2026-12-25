@@ -3,8 +3,8 @@
   "market_ticker": [
     {
       "symbol": "EUR/USD",
-      "value": "1.0693",
-      "change": "+0.14%",
+      "value": "1.0691",
+      "change": "+0.11%",
       "up": true
     },
     {
@@ -15,44 +15,44 @@
     },
     {
       "symbol": "BRENT Crude",
-      "value": "90.20",
-      "change": "-0.50%",
+      "value": "88.40",
+      "change": "-0.06%",
       "up": false
     },
     {
       "symbol": "WTI Crude",
-      "value": "80.85",
-      "change": "-0.54%",
+      "value": "81.15",
+      "change": "-0.17%",
       "up": false
     },
     {
       "symbol": "GOLD (XAU/USD)",
-      "value": "3,651.63",
-      "change": "+0.84%",
+      "value": "3,636.54",
+      "change": "+0.30%",
       "up": true
     },
     {
       "symbol": "BTC/USD",
-      "value": "49,510.23",
-      "change": "+5.62%",
+      "value": "48,285",
+      "change": "+2.73%",
       "up": true
     },
     {
       "symbol": "VIX",
-      "value": "15.68",
-      "change": "-9.63%",
+      "value": "14.82",
+      "change": "-5.48%",
       "up": false
     },
     {
       "symbol": "US 10Y Yield",
       "value": "5.028%",
-      "change": "+0.34%",
-      "up": true
+      "change": "-0.08%",
+      "up": false
     },
     {
       "symbol": "S&P 500",
-      "value": "7,378.44",
-      "change": "+0.82%",
+      "value": "7,430.93",
+      "change": "+0.71%",
       "up": true
     },
     {
@@ -69,25 +69,25 @@
     },
     {
       "symbol": "DXY Dollar Index",
-      "value": "106.35",
-      "change": "+0.20%",
-      "up": true
+      "value": "106.27",
+      "change": "-0.09%",
+      "up": false
     },
     {
       "symbol": "Natural Gas",
-      "value": "3.52",
-      "change": "-0.71%",
+      "value": "3.353",
+      "change": "-3.54%",
       "up": false
     },
     {
       "symbol": "Copper",
-      "value": "5.5218",
-      "change": "+0.92%",
+      "value": "5.51",
+      "change": "+0.69%",
       "up": true
     },
     {
       "symbol": "USD/CNY",
-      "value": "6.6834",
+      "value": "6.6831",
       "change": "-0.39%",
       "up": false
     }
@@ -382,5 +382,5 @@
       "time": "3h"
     }
   ],
-  "market_updated_at": "2026-12-24T19:42:28.507Z"
+  "market_updated_at": "2026-12-25T01:57:42.501Z"
 }
