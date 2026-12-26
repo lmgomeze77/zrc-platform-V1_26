@@ -3,8 +3,8 @@
   "market_ticker": [
     {
       "symbol": "EUR/USD",
-      "value": "1.0700",
-      "change": "-0.06%",
+      "value": "1.0675",
+      "change": "-0.22%",
       "up": false
     },
     {
@@ -15,26 +15,26 @@
     },
     {
       "symbol": "BRENT Crude",
-      "value": "87.97",
-      "change": "-0.28%",
-      "up": false
+      "value": "90.80",
+      "change": "+0.17%",
+      "up": true
     },
     {
       "symbol": "WTI Crude",
-      "value": "80.63",
-      "change": "-0.81%",
+      "value": "80.93",
+      "change": "-0.44%",
       "up": false
     },
     {
       "symbol": "GOLD (XAU/USD)",
-      "value": "3,639.72",
-      "change": "+0.45%",
+      "value": "3,646.10",
+      "change": "+0.07%",
       "up": true
     },
     {
       "symbol": "BTC/USD",
-      "value": "49,414.00",
-      "change": "+2.10%",
+      "value": "49,824.57",
+      "change": "+0.90%",
       "up": true
     },
     {
@@ -63,20 +63,20 @@
     },
     {
       "symbol": "EUR/GBP",
-      "value": "0.8333",
-      "change": "-0.42%",
-      "up": false
+      "value": "0.8355",
+      "change": "+0.00%",
+      "up": true
     },
     {
       "symbol": "DXY Dollar Index",
-      "value": "106.11",
+      "value": "106.109",
       "change": "-0.01%",
       "up": false
     },
     {
       "symbol": "Natural Gas",
       "value": "3.444",
-      "change": "-2.79%",
+      "change": "-3.56%",
       "up": false
     },
     {
@@ -87,9 +87,9 @@
     },
     {
       "symbol": "USD/CNY",
-      "value": "6.6806",
-      "change": "-0.01%",
-      "up": false
+      "value": "7.0052",
+      "change": "+0.37%",
+      "up": true
     }
   ],
   "headlines": [
@@ -391,5 +391,5 @@
       "time": "14h"
     }
   ],
-  "market_updated_at": "2026-12-26T01:52:58.506Z"
+  "market_updated_at": "2026-12-26T11:59:43.576Z"
 }
