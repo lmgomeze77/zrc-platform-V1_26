@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:59:50.418Z",
+  "generated_at": "2026-12-26T12:21:21.669Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -96,71 +96,14 @@
     {
       "id": 1,
       "tag": "CRITICAL",
-      "region": "APAC",
+      "region": "EURASIA",
       "title": {
-        "es": "China usa espías, empresas pantalla y contrabandistas para hacerse con los chips de Taiwán",
-        "en": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan's Chips"
+        "es": "Kiev es alcanzada por misiles poco después de que termine el alto el fuego navideño, dice el alcalde",
+        "en": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says"
       },
       "summary": {
-        "es": "China opera una red sistemática de captación de ingenieros taiwaneses, contrabando y espionaje para acceder a tecnología de semiconductores avanzada a pesar de los controles de exportación. Esta campaña erosiona la ventaja competitiva de TSMC y el liderazgo tecnológico taiwanés, con implicaciones directas para la cadena de suministro global de chips y para el riesgo geopolítico en el Estrecho. Los inversores deben ponderar el riesgo de escalada tecnológica y posibles nuevas sanciones.",
-        "en": "China is running a systematic network of engineer poaching, smuggling, and espionage to access advanced semiconductor technology despite export controls. This campaign undermines TSMC's competitive moat and Taiwan's technological leadership, with direct implications for the global chip supply chain and geopolitical risk in the Taiwan Strait. Investors should weigh escalating tech-sovereignty risks and potential new sanctions."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "TSMC (TSM)",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo de IP y escalada tensiones estrecho presiona valoración",
-            "en": "IP theft risk and strait tension escalation pressures valuation"
-          }
-        },
-        {
-          "asset": "Nvidia (NVDA)",
-          "direction": "mixed",
-          "magnitude": "medium",
-          "note": {
-            "es": "Presión regulatoria por contrabando de chips compensa demanda",
-            "en": "Regulatory pressure from chip smuggling offsets demand tailwinds"
-          }
-        },
-        {
-          "asset": "Philadelphia Semiconductor Index (SOX)",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo cadena de suministro y controles exportación pesan sector",
-            "en": "Supply chain risk and export controls weigh on sector"
-          }
-        },
-        {
-          "asset": "TWD/USD",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Tensión geopolítica latente debilita divisa taiwanesa",
-            "en": "Latent geopolitical tension weakens Taiwan dollar"
-          }
-        }
-      ],
-      "confidence": 88,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-      "published_at": "2026-12-25",
-      "time": "7h"
-    },
-    {
-      "id": 2,
-      "tag": "CRITICAL",
-      "region": "MENA",
-      "title": {
-        "es": "¿Usó Irán chips Nvidia de contrabando en sus drones para atacar bases de EE.UU.?",
-        "en": "Did Iran use smuggled Nvidia chips on its drones to target US bases?"
-      },
-      "summary": {
-        "es": "Según un informe del New York Times, chips de Nvidia han llegado a Irán pese al embargo estadounidense de semiconductores, y podrían haber sido utilizados en drones iraníes que atacaron bases militares de EE.UU. Esto señala una grave falla en los regímenes de control de exportaciones y eleva el riesgo de nuevas sanciones secundarias o acción militar, con implicaciones para los mercados energéticos y el sector tecnológico. La conexión con el clúster China-Taiwán refuerza la urgencia de reformar controles de exportación.",
-        "en": "According to a New York Times report, Nvidia chips have reached Iran despite the US semiconductor embargo and may have been used in Iranian drones that targeted US military bases. This signals a critical failure in export control regimes and raises the risk of new secondary sanctions or military escalation, with implications for energy markets and the technology sector. The link to China's smuggling networks intensifies pressure for export control reform."
+        "es": "Rusia reanudó los ataques con misiles balísticos sobre Kiev apenas expiró la tregua navideña de 48 horas, matando a una persona e hiriendo a más de una docena. El rechazo de Moscú a extender el alto el fuego señala una escalada sostenida y reduce las perspectivas de negociación a corto plazo. Los mercados de energía y activos de refugio seguirán bajo presión.",
+        "en": "Russia resumed ballistic missile strikes on Kyiv within hours of the 48-hour Christmas ceasefire expiring, killing one and wounding more than a dozen. Moscow's refusal to extend the truce signals sustained escalation and narrows near-term negotiation prospects. Energy markets and safe-haven assets will remain under pressure."
       },
       "impact": "high",
       "market_impact": [
@@ -169,161 +112,188 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Riesgo escalada militar en MENA soporta prima geopolítica petróleo",
-            "en": "MENA military escalation risk supports oil geopolitical premium"
-          }
-        },
-        {
-          "asset": "Nvidia (NVDA)",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo sanciones y escrutinio regulatorio sobre exportaciones",
-            "en": "Sanctions risk and regulatory scrutiny over export compliance"
+            "es": "Escalada sostiene prima de riesgo geopolítico en energía",
+            "en": "Escalation sustains geopolitical risk premium in energy"
           }
         },
         {
           "asset": "Gold",
           "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Tensión geopolítica MENA impulsa demanda refugio",
-            "en": "MENA geopolitical tension drives safe-haven demand"
-          }
-        },
-        {
-          "asset": "Defense sector ETF (ITA)",
-          "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Amenaza drones iraníes refuerza gasto defensa EE.UU.",
-            "en": "Iranian drone threat reinforces US defense spending outlook"
+            "es": "Demanda de refugio aumenta ante reanudación de conflicto",
+            "en": "Safe-haven demand rises on conflict resumption"
           }
-        }
-      ],
-      "confidence": 85,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-      "published_at": "2026-12-25",
-      "time": "6h"
-    },
-    {
-      "id": 3,
-      "tag": "ALERT",
-      "region": "EURASIA",
-      "title": {
-        "es": "Cuatro heridos en ataques rusos en Zaporiyia en 24 horas pese a la tregua navideña",
-        "en": "Four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce"
-      },
-      "summary": {
-        "es": "Rusia rechazó extender la tregua navideña propuesta por Ucrania, que expira el viernes, mientras ambos bandos se acusan mutuamente de violaciones. Los ataques continuados sobre Zaporiyia, región que alberga la mayor central nuclear de Europa, mantienen el riesgo de incidente nuclear y complican las perspectivas de negociación. Para los mercados, el fracaso del alto el fuego refuerza la prima de riesgo energético europeo y la presión sobre el euro.",
-        "en": "Russia rejected Ukraine's call to extend the Christmas ceasefire expiring Friday, with both sides accusing each other of violations. Continued strikes on Zaporizhzhia — home to Europe's largest nuclear plant — sustain nuclear incident risk and complicate peace negotiation prospects. For markets, the ceasefire's failure reinforces the European energy risk premium and pressure on the euro."
-      },
-      "impact": "high",
-      "market_impact": [
+        },
         {
           "asset": "EUR/USD",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Continuación del conflicto pesa sobre la moneda europea",
-            "en": "Continued conflict weighs on European currency"
+            "es": "Riesgo europeo pesa sobre el euro",
+            "en": "European risk overhang weighs on the euro"
           }
         },
         {
-          "asset": "European natural gas (TTF)",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo infraestructura energética mantiene prima estacional",
-            "en": "Energy infrastructure risk sustains seasonal premium"
-          }
-        },
-        {
-          "asset": "European equities (Euro Stoxx 50)",
+          "asset": "European equities",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Incertidumbre bélica persistente deprime apetito riesgo europeo",
-            "en": "Persistent war uncertainty depresses European risk appetite"
+            "es": "Incertidumbre de conflicto limita apetito por riesgo en Europa",
+            "en": "Conflict uncertainty caps European risk appetite"
+          }
+        }
+      ],
+      "confidence": 90,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "published_at": "2026-12-26",
+      "time": "<1h"
+    },
+    {
+      "id": 2,
+      "tag": "CRITICAL",
+      "region": "GLOBAL",
+      "title": {
+        "es": "China advierte de caos económico global por la ley de chips de EE.UU.",
+        "en": "China warns of global economic chaos over US chip law"
+      },
+      "summary": {
+        "es": "China advirtió que la nueva legislación estadounidense sobre semiconductores desencadenará una guerra comercial a gran escala, con el propio Trump reconociendo ese riesgo. La confrontación tecnológica entre EE.UU. y China se intensifica, amenazando las cadenas de suministro globales de semiconductores y la estabilidad de los mercados tecnológicos. Los activos de riesgo relacionados con la tecnología y las divisas asiáticas son los más expuestos.",
+        "en": "China warned that new US semiconductor legislation will trigger a large-scale trade war, with Trump himself acknowledging that risk. The US-China tech confrontation intensifies, threatening global semiconductor supply chains and tech market stability. Risk assets tied to technology and Asian currencies face the greatest exposure."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "Philadelphia Semiconductor Index (SOX)",
+          "direction": "down",
+          "magnitude": "high",
+          "note": {
+            "es": "Riesgo de guerra comercial golpea a fabricantes de chips",
+            "en": "Trade war risk hits chip manufacturers"
+          }
+        },
+        {
+          "asset": "CNY/USD",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Tensiones comerciales presionan al yuan",
+            "en": "Trade tensions pressure the yuan"
+          }
+        },
+        {
+          "asset": "EM currencies",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Perspectiva de guerra comercial pesa sobre mercados emergentes",
+            "en": "Trade war outlook weighs on emerging markets"
+          }
+        },
+        {
+          "asset": "US 10Y Treasury",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Vuelo hacia seguridad ante riesgo de represalia comercial",
+            "en": "Flight to safety amid trade retaliation risk"
+          }
+        }
+      ],
+      "confidence": 87,
+      "source": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25",
+      "time": "22h"
+    },
+    {
+      "id": 3,
+      "tag": "ALERT",
+      "region": "LATAM",
+      "title": {
+        "es": "Buque de guerra estadounidense visto cerca de Cuba tras la última amenaza de Trump: lo que se sabe",
+        "en": "US warship seen near Cuba after Trump's latest threat: What we know so far"
+      },
+      "summary": {
+        "es": "El USS Hershel 'Woody' Williams fue avistado en aguas cercanas a Cuba días después de ejercicios militares estadounidenses cerca de Guantánamo y de amenazas explícitas de Trump. La presencia naval eleva el riesgo de un incidente en el Caribe y complica las relaciones con actores regionales alineados con Moscú y Pekín. Los mercados de materias primas caribeñas y el peso cubano permanecen bajo observación.",
+        "en": "USS Hershel 'Woody' Williams was spotted near Cuban waters days after US military drills near Guantanamo Bay and explicit threats from Trump. The naval presence elevates the risk of an incident in the Caribbean and complicates relations with regional actors aligned with Moscow and Beijing. Caribbean commodity markets and regional risk sentiment are under watch."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "Brent crude",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Tensión en el Caribe añade prima de riesgo geopolítico",
+            "en": "Caribbean tension adds geopolitical risk premium"
+          }
+        },
+        {
+          "asset": "Gold",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Confrontación EE.UU.-Cuba impulsa activos de refugio",
+            "en": "US-Cuba confrontation drives safe-haven assets"
+          }
+        },
+        {
+          "asset": "LATAM equities",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Incertidumbre regional pesa sobre bolsas latinoamericanas",
+            "en": "Regional uncertainty weighs on Latin American equities"
+          }
+        },
+        {
+          "asset": "US 10Y Treasury",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Tensión geopolítica impulsa refugio en bonos del Tesoro",
+            "en": "Geopolitical tension drives Treasury safe-haven flows"
           }
         }
       ],
       "confidence": 82,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-      "published_at": "2026-12-25",
-      "time": "6h"
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+      "published_at": "2026-12-26",
+      "time": "2h"
     },
     {
       "id": 4,
       "tag": "ALERT",
       "region": "EU",
       "title": {
-        "es": "Finlandia: el objeto derribado el miércoles era «probablemente» un misil ruso con explosivos",
-        "en": "Finland: the flying object shot down Wednesday was 'probably' a Russian missile carrying explosives"
+        "es": "Rumanía, a la caza de los drones rusos en sus aguas y en su cielo",
+        "en": "Romania hunting Russian drones in its waters and airspace"
       },
       "summary": {
-        "es": "Las autoridades finlandesas confirmaron que el objeto derribado sobre su territorio era probablemente un misil ruso con explosivos, aunque el presidente Stubb descartó que fuera un acto deliberado contra Finlandia. Este incidente, el primero de este tipo desde la adhesión de Finlandia a la OTAN, pone a prueba los mecanismos de respuesta de la alianza y eleva la presión sobre el flanco nororiental de Europa. Los mercados de bonos nórdicos y el sector de defensa europeo son los más directamente afectados.",
-        "en": "Finnish authorities confirmed that the object shot down over Finnish territory was probably a Russian missile carrying explosives, though President Stubb ruled out a deliberate act targeting Finland. This incident — the first of its kind since Finland joined NATO — tests alliance response mechanisms and elevates pressure on Europe's northeastern flank. Nordic bond markets and the European defense sector are the most directly affected."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "European defense stocks (Rheinmetall, Saab)",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Incidente OTAN-Rusia refuerza narrativa de rearme europeo",
-            "en": "NATO-Russia incident reinforces European rearmament narrative"
-          }
-        },
-        {
-          "asset": "EUR/USD",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Escalada en flanco norte OTAN añade presión al euro",
-            "en": "NATO northern flank escalation adds pressure to the euro"
-          }
-        },
-        {
-          "asset": "Gold",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Tensión OTAN-Rusia soporta activos refugio",
-            "en": "NATO-Russia tension supports safe-haven assets"
-          }
-        }
-      ],
-      "confidence": 84,
-      "source": "Le Monde",
-      "source_url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
-      "published_at": "2026-12-25",
-      "time": "<1h"
-    },
-    {
-      "id": 5,
-      "tag": "ALERT",
-      "region": "LATAM",
-      "title": {
-        "es": "Trump no descarta una acción militar de EE.UU. contra Cuba",
-        "en": "Trump doesn't rule out US military action against Cuba"
-      },
-      "summary": {
-        "es": "Trump señaló que no excluye una acción militar contra Cuba, argumentando que La Habana no puede poseer armas que amenacen la seguridad estadounidense; el presidente cubano Díaz-Canel advirtió de una respuesta feroz. La declaración, en el contexto de la presión estadounidense sobre Venezuela y Nicaragua, sugiere una postura Monroe más agresiva en el hemisferio occidental. Para los mercados, el riesgo de conflicto en el Caribe podría afectar rutas marítimas, remesas y el posicionamiento en activos latinoamericanos.",
-        "en": "Trump signaled he does not rule out military action against Cuba, arguing Havana cannot possess weapons threatening US security; Cuban President Díaz-Canel warned of a fierce response. The statement, in the context of US pressure on Venezuela and Nicaragua, suggests a more aggressive Monroe Doctrine posture in the Western Hemisphere. For markets, Caribbean conflict risk could affect shipping routes, remittances, and positioning in Latin American assets."
+        "es": "Aviones militares rumanos y aliados han realizado 119 misiones en 2026, casi cinco veces más que en 2025, logrando derribar siete drones presuntamente rusos. El patrón revela una campaña persistente de Moscú para probar las defensas del flanco sur de la OTAN en el Mar Negro. Esta dinámica impulsa el gasto en defensa en Europa del Este y refuerza la demanda de sistemas antimisiles.",
+        "en": "Romanian and allied military aircraft have conducted 119 missions in 2026, nearly five times more than in 2025, managing to down seven allegedly Russian drones. The pattern reveals a persistent Moscow campaign to test NATO's southern flank defenses in the Black Sea. This dynamic drives defense spending in Eastern Europe and reinforces demand for anti-missile systems."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "EM currencies (CLP, COP, MXN)",
+          "asset": "European defense equities",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Escalada en el flanco sur impulsa contratos de defensa",
+            "en": "Southern flank escalation drives defense contracts"
+          }
+        },
+        {
+          "asset": "Romanian leu (RON)",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Tensión hemisférica eleva prima riesgo activos latinoamericanos",
-            "en": "Hemispheric tension raises risk premium on Latin American assets"
+            "es": "Mayor gasto militar amplía presiones fiscales rumanas",
+            "en": "Higher military spending widens Romanian fiscal pressures"
           }
         },
         {
@@ -331,8 +301,47 @@
           "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Riesgo marítimo Caribe podría tensar rutas energéticas regionales",
-            "en": "Caribbean maritime risk could tighten regional energy routes"
+            "es": "Tensión en el Mar Negro mantiene riesgos para rutas energéticas",
+            "en": "Black Sea tension maintains risks to energy routes"
+          }
+        }
+      ],
+      "confidence": 80,
+      "source": "El País",
+      "source_url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
+      "published_at": "2026-12-26",
+      "time": "7h"
+    },
+    {
+      "id": 5,
+      "tag": "ALERT",
+      "region": "AFRICA",
+      "title": {
+        "es": "RD Congo: El número de muertos por el brote de ébola supera los 7.000",
+        "en": "DR Congo: Ebola outbreak death toll tops 7,000"
+      },
+      "summary": {
+        "es": "El brote de ébola en la provincia de Kivu Norte de la RDC ha superado los 7.000 muertos, con expertos médicos alertando sobre la falta de vigilancia y acceso a la atención sanitaria en la zona. La confluencia del conflicto armado activo, la crisis de Goma y una emergencia sanitaria catastrófica amenaza con desestabilizar aún más la región más rica en minerales críticos del mundo. Las cadenas de suministro de coltán, cobalto y oro podrían verse afectadas.",
+        "en": "The Ebola outbreak in DR Congo's North Kivu province has surpassed 7,000 deaths, with medical experts warning about a lack of surveillance and healthcare access in the area. The confluence of active armed conflict, the Goma crisis, and a catastrophic health emergency threatens to further destabilize the world's richest region in critical minerals. Coltan, cobalt, and gold supply chains could be disrupted."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "Cobalt futures",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Crisis DRC amenaza suministro de cobalto para baterías",
+            "en": "DRC crisis threatens cobalt supply for batteries"
+          }
+        },
+        {
+          "asset": "Coltan/tantalum spot",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Inestabilidad en Kivu Norte perturba extracción de coltán",
+            "en": "North Kivu instability disrupts coltan extraction"
           }
         },
         {
@@ -340,55 +349,64 @@
           "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Amenaza conflicto hemisférico impulsa flujos refugio",
-            "en": "Hemispheric conflict threat boosts safe-haven flows"
+            "es": "Riesgo de suministro africano apoya al oro",
+            "en": "African supply risk supports gold"
           }
         }
       ],
-      "confidence": 72,
+      "confidence": 78,
       "source": "Deutsche Welle",
-      "source_url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2026-12-25",
-      "time": "8h"
+      "source_url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+      "published_at": "2026-12-26",
+      "time": "1h"
     },
     {
       "id": 6,
       "tag": "WATCH",
-      "region": "GLOBAL",
+      "region": "MENA",
       "title": {
-        "es": "En las guerras actuales, la prohibición de atacar objetivos civiles está erosionándose",
-        "en": "In Today's Wars, Prohibition on Striking Civilian Targets is Eroding"
+        "es": "Miles de personas acuden al llamado de Netanyahu para una nueva manifestación antigubernamental en Israel",
+        "en": "Thousands Set to Heed Netanyahu's Call for New Antigovernment Rally in Israel"
       },
       "summary": {
-        "es": "Un análisis del New York Times documenta cómo los beligerantes en conflictos actuales —Ucrania, Gaza, Sudán— amplían sistemáticamente la definición de objetivos de 'doble uso' para justificar ataques sobre infraestructura civil. Esta erosión del derecho internacional humanitario tiene implicaciones de largo plazo para el riesgo de seguros, la inversión en infraestructura en zonas de conflicto y los flujos de responsabilidad soberana. Es también un factor que complica la negociación de cualquier acuerdo de paz.",
-        "en": "A New York Times analysis documents how belligerents in current conflicts — Ukraine, Gaza, Sudan — are systematically broadening the definition of 'dual use' targets to justify strikes on civilian infrastructure. This erosion of international humanitarian law has long-term implications for insurance risk, infrastructure investment in conflict zones, and sovereign liability flows. It also complicates the negotiation of any peace agreements."
+        "es": "Seguidores de derecha de Benjamin Netanyahu, ex primer ministro, estaban previstos para manifestarse en Tel Aviv, con concentraciones anteriores derivando en violencia y ataques antiárabes. La inestabilidad política interna en Israel complica la gestión del conflicto regional y la coherencia de la política exterior. La polarización creciente eleva el riesgo de ingobernabilidad en un momento crítico de seguridad regional.",
+        "en": "Right-wing supporters of former Prime Minister Netanyahu were expected to rally in Tel Aviv, with previous demonstrations devolving into violence and anti-Arab attacks. Israel's domestic political instability complicates management of the regional conflict and foreign policy coherence. Growing polarization raises governance risk at a critical moment for regional security."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "Reinsurance sector (Munich Re, Swiss Re)",
+          "asset": "Israeli shekel (ILS)",
           "direction": "down",
-          "magnitude": "low",
+          "magnitude": "medium",
           "note": {
-            "es": "Mayor daño infraestructura civil eleva siniestros reaseguro guerra",
-            "en": "Greater civilian infrastructure damage raises war reinsurance claims"
+            "es": "Inestabilidad política interna presiona al shekel",
+            "en": "Domestic political instability pressures the shekel"
           }
         },
         {
-          "asset": "Reconstruction/infrastructure equities",
-          "direction": "mixed",
+          "asset": "Tel Aviv Stock Exchange (TASE)",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo político eleva la prima de riesgo bursátil israelí",
+            "en": "Political risk elevates Israeli equity risk premium"
+          }
+        },
+        {
+          "asset": "Brent crude",
+          "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Mayor destrucción implica mayor reconstrucción futura en zonas conflicto",
-            "en": "Greater destruction implies larger future reconstruction demand in conflict zones"
+            "es": "Inestabilidad israelí mantiene tensión en la prima MENA",
+            "en": "Israeli instability sustains MENA risk premium"
           }
         }
       ],
-      "confidence": 68,
+      "confidence": 72,
       "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-      "published_at": "2026-12-24",
-      "time": "14h"
+      "source_url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "published_at": "2026-12-26",
+      "time": "<1h"
     }
   ],
   "market_updated_at": "2026-12-26T11:59:43.576Z"
