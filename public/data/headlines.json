@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:21:21.669Z",
+  "generated_at": "2026-12-27T12:35:54.088Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -96,14 +96,14 @@
     {
       "id": 1,
       "tag": "CRITICAL",
-      "region": "EURASIA",
+      "region": "MENA",
       "title": {
-        "es": "Kiev es alcanzada por misiles poco después de que termine el alto el fuego navideño, dice el alcalde",
-        "en": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says"
+        "es": "Hezbolá confirma la muerte de su jefe de Estado Mayor en un ataque israelí",
+        "en": "Hezbollah confirms death of chief of staff in Israeli strike"
       },
       "summary": {
-        "es": "Rusia reanudó los ataques con misiles balísticos sobre Kiev apenas expiró la tregua navideña de 48 horas, matando a una persona e hiriendo a más de una docena. El rechazo de Moscú a extender el alto el fuego señala una escalada sostenida y reduce las perspectivas de negociación a corto plazo. Los mercados de energía y activos de refugio seguirán bajo presión.",
-        "en": "Russia resumed ballistic missile strikes on Kyiv within hours of the 48-hour Christmas ceasefire expiring, killing one and wounding more than a dozen. Moscow's refusal to extend the truce signals sustained escalation and narrows near-term negotiation prospects. Energy markets and safe-haven assets will remain under pressure."
+        "es": "Israel mató a Bilal Abu Issa, el máximo comandante militar de Hezbolá, en un ataque aéreo al sur de Beirut, marcando la escalada más significativa bajo el nuevo liderazgo israelí desde el alto el fuego de junio. La eliminación del jefe del Estado Mayor de Hezbolá aumenta el riesgo de represalias iraníes y de ruptura del cese de hostilidades en el Líbano. Los mercados de energía y activos refugio responderán a la amenaza de una nueva escalada regional.",
+        "en": "Israel killed Bilal Abu Issa, Hezbollah's top military commander, in an air strike south of Beirut, marking the most significant escalation under Israel's new leadership since the June ceasefire. The elimination of Hezbollah's chief of staff raises the risk of Iranian retaliation and a breakdown of the Lebanon ceasefire. Energy markets and safe-haven assets will respond to renewed regional escalation risk."
       },
       "impact": "high",
       "market_impact": [
@@ -112,8 +112,8 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Escalada sostiene prima de riesgo geopolítico en energía",
-            "en": "Escalation sustains geopolitical risk premium in energy"
+            "es": "Riesgo de escalada regional presiona precios al alza",
+            "en": "Regional escalation risk pushes prices higher"
           }
         },
         {
@@ -121,160 +121,142 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Demanda de refugio aumenta ante reanudación de conflicto",
-            "en": "Safe-haven demand rises on conflict resumption"
+            "es": "Demanda de refugio seguro ante tensión geopolítica",
+            "en": "Safe-haven demand on geopolitical tension"
           }
         },
         {
-          "asset": "EUR/USD",
+          "asset": "Israeli shekel (ILS/USD)",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Riesgo europeo pesa sobre el euro",
-            "en": "European risk overhang weighs on the euro"
-          }
-        },
-        {
-          "asset": "European equities",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Incertidumbre de conflicto limita apetito por riesgo en Europa",
-            "en": "Conflict uncertainty caps European risk appetite"
-          }
-        }
-      ],
-      "confidence": 90,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-      "published_at": "2026-12-26",
-      "time": "<1h"
-    },
-    {
-      "id": 2,
-      "tag": "CRITICAL",
-      "region": "GLOBAL",
-      "title": {
-        "es": "China advierte de caos económico global por la ley de chips de EE.UU.",
-        "en": "China warns of global economic chaos over US chip law"
-      },
-      "summary": {
-        "es": "China advirtió que la nueva legislación estadounidense sobre semiconductores desencadenará una guerra comercial a gran escala, con el propio Trump reconociendo ese riesgo. La confrontación tecnológica entre EE.UU. y China se intensifica, amenazando las cadenas de suministro globales de semiconductores y la estabilidad de los mercados tecnológicos. Los activos de riesgo relacionados con la tecnología y las divisas asiáticas son los más expuestos.",
-        "en": "China warned that new US semiconductor legislation will trigger a large-scale trade war, with Trump himself acknowledging that risk. The US-China tech confrontation intensifies, threatening global semiconductor supply chains and tech market stability. Risk assets tied to technology and Asian currencies face the greatest exposure."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "Philadelphia Semiconductor Index (SOX)",
-          "direction": "down",
-          "magnitude": "high",
-          "note": {
-            "es": "Riesgo de guerra comercial golpea a fabricantes de chips",
-            "en": "Trade war risk hits chip manufacturers"
-          }
-        },
-        {
-          "asset": "CNY/USD",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Tensiones comerciales presionan al yuan",
-            "en": "Trade tensions pressure the yuan"
+            "es": "Presión sobre el shekel por riesgo de represalia",
+            "en": "Shekel pressured by retaliation risk"
           }
         },
         {
           "asset": "EM currencies",
           "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Perspectiva de guerra comercial pesa sobre mercados emergentes",
-            "en": "Trade war outlook weighs on emerging markets"
-          }
-        },
-        {
-          "asset": "US 10Y Treasury",
-          "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Vuelo hacia seguridad ante riesgo de represalia comercial",
-            "en": "Flight to safety amid trade retaliation risk"
+            "es": "Aversión al riesgo global afecta emergentes",
+            "en": "Global risk-off mood weighs on emerging markets"
           }
         }
       ],
-      "confidence": 87,
-      "source": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25",
-      "time": "22h"
+      "confidence": 88,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+      "published_at": "2026-12-27",
+      "time": "3h"
+    },
+    {
+      "id": 2,
+      "tag": "CRITICAL",
+      "region": "EURASIA",
+      "title": {
+        "es": "Kyiv golpeada con misiles poco después de que termina el alto el fuego navideño, dice el alcalde",
+        "en": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says"
+      },
+      "summary": {
+        "es": "Rusia reanudó los ataques con misiles contra Kyiv y otras ciudades ucranianas inmediatamente tras el fin del alto el fuego navideño de 48 horas, dejando un muerto y al menos 12 heridos. El patrón refuerza la lectura de que las treguas rusas son tácticas y no preludios a negociaciones, manteniendo la presión sobre los socios europeos en materia de apoyo militar y financiero. La continuidad del conflicto sostiene la demanda de gas europeo y el gasto en defensa.",
+        "en": "Russia resumed missile strikes on Kyiv and other Ukrainian cities immediately after the 48-hour Christmas ceasefire ended, leaving one dead and at least 12 injured. The pattern reinforces the reading that Russian truces are tactical rather than preludes to negotiations, maintaining pressure on European partners regarding military and financial support. Conflict continuity sustains European gas demand and defense spending."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "European natural gas (TTF)",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Continuidad del conflicto sostiene prima de riesgo energético",
+            "en": "Conflict continuity sustains energy risk premium"
+          }
+        },
+        {
+          "asset": "European defense equities",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Escalada refuerza expectativas de gasto en defensa",
+            "en": "Escalation reinforces defense spending expectations"
+          }
+        },
+        {
+          "asset": "EUR/USD",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Riesgo europeo pesa sobre el euro",
+            "en": "European risk weighs on the euro"
+          }
+        }
+      ],
+      "confidence": 85,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "published_at": "2026-12-26",
+      "time": "21h"
     },
     {
       "id": 3,
       "tag": "ALERT",
       "region": "LATAM",
       "title": {
-        "es": "Buque de guerra estadounidense visto cerca de Cuba tras la última amenaza de Trump: lo que se sabe",
-        "en": "US warship seen near Cuba after Trump's latest threat: What we know so far"
+        "es": "¿Por qué legisladores de EE.UU. han advertido a Trump sobre atacar Cuba?",
+        "en": "Why have US lawmakers warned Trump over attacking Cuba?"
       },
       "summary": {
-        "es": "El USS Hershel 'Woody' Williams fue avistado en aguas cercanas a Cuba días después de ejercicios militares estadounidenses cerca de Guantánamo y de amenazas explícitas de Trump. La presencia naval eleva el riesgo de un incidente en el Caribe y complica las relaciones con actores regionales alineados con Moscú y Pekín. Los mercados de materias primas caribeñas y el peso cubano permanecen bajo observación.",
-        "en": "USS Hershel 'Woody' Williams was spotted near Cuban waters days after US military drills near Guantanamo Bay and explicit threats from Trump. The naval presence elevates the risk of an incident in the Caribbean and complicates relations with regional actors aligned with Moscow and Beijing. Caribbean commodity markets and regional risk sentiment are under watch."
+        "es": "Legisladores estadounidenses emitieron advertencias formales al presidente Trump sobre la posibilidad de acciones militares contra Cuba sin aprobación del Congreso, en un contexto de creciente presión económica y retórica militar de la administración. El episodio plantea riesgos de estabilidad en el Caribe y posible endurecimiento de sanciones que afectaría cadenas de suministro regionales. La confrontación constitucional y la posible militarización de la crisis añaden incertidumbre a los mercados latinoamericanos.",
+        "en": "US lawmakers issued formal warnings to President Trump over potential military action against Cuba without Congressional approval, amid escalating economic pressure and military rhetoric from the administration. The episode raises Caribbean stability risks and potential sanction tightening that could affect regional supply chains. The constitutional standoff and possible militarization of the crisis add uncertainty to Latin American markets."
       },
-      "impact": "high",
+      "impact": "medium",
       "market_impact": [
         {
+          "asset": "EM currencies (Latin America)",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Incertidumbre regional pesa sobre divisas latinoamericanas",
+            "en": "Regional uncertainty weighs on Latin American currencies"
+          }
+        },
+        {
+          "asset": "US defense equities",
+          "direction": "up",
+          "magnitude": "low",
+          "note": {
+            "es": "Retórica de acción militar impulsa sector defensa",
+            "en": "Military action rhetoric boosts defense sector"
+          }
+        },
+        {
           "asset": "Brent crude",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Tensión en el Caribe añade prima de riesgo geopolítico",
-            "en": "Caribbean tension adds geopolitical risk premium"
-          }
-        },
-        {
-          "asset": "Gold",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Confrontación EE.UU.-Cuba impulsa activos de refugio",
-            "en": "US-Cuba confrontation drives safe-haven assets"
-          }
-        },
-        {
-          "asset": "LATAM equities",
-          "direction": "down",
+          "direction": "mixed",
           "magnitude": "low",
           "note": {
-            "es": "Incertidumbre regional pesa sobre bolsas latinoamericanas",
-            "en": "Regional uncertainty weighs on Latin American equities"
-          }
-        },
-        {
-          "asset": "US 10Y Treasury",
-          "direction": "down",
-          "magnitude": "low",
-          "note": {
-            "es": "Tensión geopolítica impulsa refugio en bonos del Tesoro",
-            "en": "Geopolitical tension drives Treasury safe-haven flows"
+            "es": "Tensión caribeña con impacto limitado en oferta",
+            "en": "Caribbean tension with limited supply impact"
           }
         }
       ],
-      "confidence": 82,
+      "confidence": 72,
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-      "published_at": "2026-12-26",
-      "time": "2h"
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+      "published_at": "2026-12-27",
+      "time": "<1h"
     },
     {
       "id": 4,
-      "tag": "ALERT",
+      "tag": "WATCH",
       "region": "EU",
       "title": {
-        "es": "Rumanía, a la caza de los drones rusos en sus aguas y en su cielo",
-        "en": "Romania hunting Russian drones in its waters and airspace"
+        "es": "Amenaza rusa: visualice cómo Europa fortifica sus fronteras al este",
+        "en": "Russian threat: see how Europe is fortifying its eastern borders"
       },
       "summary": {
-        "es": "Aviones militares rumanos y aliados han realizado 119 misiones en 2026, casi cinco veces más que en 2025, logrando derribar siete drones presuntamente rusos. El patrón revela una campaña persistente de Moscú para probar las defensas del flanco sur de la OTAN en el Mar Negro. Esta dinámica impulsa el gasto en defensa en Europa del Este y refuerza la demanda de sistemas antimisiles.",
-        "en": "Romanian and allied military aircraft have conducted 119 missions in 2026, nearly five times more than in 2025, managing to down seven allegedly Russian drones. The pattern reveals a persistent Moscow campaign to test NATO's southern flank defenses in the Black Sea. This dynamic drives defense spending in Eastern Europe and reinforces demand for anti-missile systems."
+        "es": "Los países fronterizos con Rusia y Bielorrusia están construyendo fosos antitanques y obstáculos militares a lo largo de sus fronteras orientales, transformando infraestructura previamente diseñada para contener la migración. Esta militarización de las fronteras europeas refleja un cambio estructural en la doctrina de defensa de la UE y la OTAN, con implicaciones presupuestarias de largo plazo para el gasto en defensa europeo. Los inversores en sectores de construcción de defensa y de ingeniería de infraestructura militar tienen visibilidad de demanda sostenida.",
+        "en": "Countries bordering Russia and Belarus are constructing anti-tank ditches and military obstacles along their eastern frontiers, transforming infrastructure previously designed to contain migration. This militarization of European borders reflects a structural shift in EU and NATO defense doctrine, with long-term budgetary implications for European defense spending. Investors in defense construction and military infrastructure engineering have sustained demand visibility."
       },
       "impact": "medium",
       "market_impact": [
@@ -283,65 +265,95 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Escalada en el flanco sur impulsa contratos de defensa",
-            "en": "Southern flank escalation drives defense contracts"
+            "es": "Gasto estructural en defensa impulsa sector",
+            "en": "Structural defense spending drives sector"
           }
         },
         {
-          "asset": "Romanian leu (RON)",
+          "asset": "EUR/USD",
+          "direction": "mixed",
+          "magnitude": "low",
+          "note": {
+            "es": "Mayor gasto fiscal compensa riesgo de seguridad",
+            "en": "Higher fiscal spending offsets security risk"
+          }
+        },
+        {
+          "asset": "EU sovereign bonds",
           "direction": "down",
           "magnitude": "low",
           "note": {
-            "es": "Mayor gasto militar amplía presiones fiscales rumanas",
-            "en": "Higher military spending widens Romanian fiscal pressures"
-          }
-        },
-        {
-          "asset": "Brent crude",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Tensión en el Mar Negro mantiene riesgos para rutas energéticas",
-            "en": "Black Sea tension maintains risks to energy routes"
+            "es": "Presión fiscal por mayor gasto en defensa",
+            "en": "Fiscal pressure from increased defense spending"
           }
         }
       ],
-      "confidence": 80,
-      "source": "El País",
-      "source_url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
-      "published_at": "2026-12-26",
-      "time": "7h"
+      "confidence": 75,
+      "source": "Le Monde",
+      "source_url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html",
+      "published_at": "2026-12-27",
+      "time": "8h"
     },
     {
       "id": 5,
-      "tag": "ALERT",
+      "tag": "WATCH",
       "region": "AFRICA",
       "title": {
-        "es": "RD Congo: El número de muertos por el brote de ébola supera los 7.000",
-        "en": "DR Congo: Ebola outbreak death toll tops 7,000"
+        "es": "Una enfermera sobrevive al ataque a una clínica en el Congo mientras los casos de ébola se disparan",
+        "en": "Nurse survives DR Congo clinic attack as Ebola cases soar"
       },
       "summary": {
-        "es": "El brote de ébola en la provincia de Kivu Norte de la RDC ha superado los 7.000 muertos, con expertos médicos alertando sobre la falta de vigilancia y acceso a la atención sanitaria en la zona. La confluencia del conflicto armado activo, la crisis de Goma y una emergencia sanitaria catastrófica amenaza con desestabilizar aún más la región más rica en minerales críticos del mundo. Las cadenas de suministro de coltán, cobalto y oro podrían verse afectadas.",
-        "en": "The Ebola outbreak in DR Congo's North Kivu province has surpassed 7,000 deaths, with medical experts warning about a lack of surveillance and healthcare access in the area. The confluence of active armed conflict, the Goma crisis, and a catastrophic health emergency threatens to further destabilize the world's richest region in critical minerals. Coltan, cobalt, and gold supply chains could be disrupted."
+        "es": "Un ataque incendiario contra una clínica en la República Democrática del Congo se produce en medio de un repunte de casos de ébola, señalando la degradación del entorno sanitario y de seguridad en una región estratégica para minerales críticos. La combinación de violencia contra infraestructura médica y brote de ébola puede disrupt las operaciones mineras y las cadenas de suministro de coltán, cobalto y otros minerales esenciales para la transición energética. Los inversores en minerales críticos deben vigilar el potencial de nueva interrupción logística.",
+        "en": "An incendiary attack on a clinic in the Democratic Republic of Congo occurs amid a surge in Ebola cases, signaling degradation of the health and security environment in a region strategic for critical minerals. The combination of violence against medical infrastructure and an Ebola outbreak could disrupt mining operations and supply chains for coltan, cobalt, and other minerals essential to the energy transition. Critical minerals investors should monitor the potential for further logistical disruption."
       },
-      "impact": "high",
+      "impact": "medium",
       "market_impact": [
         {
           "asset": "Cobalt futures",
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Crisis DRC amenaza suministro de cobalto para baterías",
-            "en": "DRC crisis threatens cobalt supply for batteries"
+            "es": "Riesgo de interrupción de oferta en DRC impulsa precio",
+            "en": "DRC supply disruption risk lifts cobalt price"
           }
         },
         {
-          "asset": "Coltan/tantalum spot",
+          "asset": "Battery/EV supply chain equities",
+          "direction": "down",
+          "magnitude": "low",
+          "note": {
+            "es": "Escasez potencial de minerales críticos pesa en cadena",
+            "en": "Potential critical minerals shortage weighs on chain"
+          }
+        }
+      ],
+      "confidence": 68,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
+      "published_at": "2026-12-27",
+      "time": "1h"
+    },
+    {
+      "id": 6,
+      "tag": "CRITICAL",
+      "region": "MENA",
+      "title": {
+        "es": "En vivo: autoridades libanesas reportan serie de ataques israelíes en el este, fuera del área de advertencia",
+        "en": "Live: Lebanese authorities report series of Israeli strikes in east, outside warning area"
+      },
+      "summary": {
+        "es": "Israel amplió sus operaciones con una serie de ataques en el este del Líbano, incluyendo la localidad de Nabi Sheet, fuera de las zonas de evacuación previamente notificadas. Esta expansión geográfica sugiere una campaña más amplia contra la infraestructura de Hezbolá y eleva el riesgo de que el alto el fuego de junio colapse formalmente. La implicación para carteras es un incremento sostenido en la prima de riesgo geopolítico de Oriente Medio.",
+        "en": "Israel expanded operations with a series of strikes in eastern Lebanon, including the town of Nabi Sheet, outside previously notified evacuation zones. This geographic expansion suggests a broader campaign against Hezbollah infrastructure and raises the risk of formal collapse of the June ceasefire. The portfolio implication is a sustained increase in the Middle East geopolitical risk premium."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "Brent crude",
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Inestabilidad en Kivu Norte perturba extracción de coltán",
-            "en": "North Kivu instability disrupts coltan extraction"
+            "es": "Expansión de conflicto amplía prima de riesgo energético",
+            "en": "Conflict expansion widens energy risk premium"
           }
         },
         {
@@ -349,64 +361,25 @@
           "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Riesgo de suministro africano apoya al oro",
-            "en": "African supply risk supports gold"
-          }
-        }
-      ],
-      "confidence": 78,
-      "source": "Deutsche Welle",
-      "source_url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2026-12-26",
-      "time": "1h"
-    },
-    {
-      "id": 6,
-      "tag": "WATCH",
-      "region": "MENA",
-      "title": {
-        "es": "Miles de personas acuden al llamado de Netanyahu para una nueva manifestación antigubernamental en Israel",
-        "en": "Thousands Set to Heed Netanyahu's Call for New Antigovernment Rally in Israel"
-      },
-      "summary": {
-        "es": "Seguidores de derecha de Benjamin Netanyahu, ex primer ministro, estaban previstos para manifestarse en Tel Aviv, con concentraciones anteriores derivando en violencia y ataques antiárabes. La inestabilidad política interna en Israel complica la gestión del conflicto regional y la coherencia de la política exterior. La polarización creciente eleva el riesgo de ingobernabilidad en un momento crítico de seguridad regional.",
-        "en": "Right-wing supporters of former Prime Minister Netanyahu were expected to rally in Tel Aviv, with previous demonstrations devolving into violence and anti-Arab attacks. Israel's domestic political instability complicates management of the regional conflict and foreign policy coherence. Growing polarization raises governance risk at a critical moment for regional security."
-      },
-      "impact": "medium",
-      "market_impact": [
-        {
-          "asset": "Israeli shekel (ILS)",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Inestabilidad política interna presiona al shekel",
-            "en": "Domestic political instability pressures the shekel"
+            "es": "Flujos de refugio adicionales por escalada",
+            "en": "Additional safe-haven flows from escalation"
           }
         },
         {
-          "asset": "Tel Aviv Stock Exchange (TASE)",
+          "asset": "European equities",
           "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo político eleva la prima de riesgo bursátil israelí",
-            "en": "Political risk elevates Israeli equity risk premium"
-          }
-        },
-        {
-          "asset": "Brent crude",
-          "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Inestabilidad israelí mantiene tensión en la prima MENA",
-            "en": "Israeli instability sustains MENA risk premium"
+            "es": "Exposición energética y aversión al riesgo pesan",
+            "en": "Energy exposure and risk aversion weigh"
           }
         }
       ],
-      "confidence": 72,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-      "published_at": "2026-12-26",
-      "time": "<1h"
+      "confidence": 82,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+      "published_at": "2026-12-27",
+      "time": "6h"
     }
   ],
   "market_updated_at": "2026-12-27T12:12:35.000Z"
