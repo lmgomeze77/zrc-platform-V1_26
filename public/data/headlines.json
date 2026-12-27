@@ -3,7 +3,7 @@
   "market_ticker": [
     {
       "symbol": "EUR/USD",
-      "value": "1.0697",
+      "value": "1.0700",
       "change": "-0.06%",
       "up": false
     },
@@ -27,26 +27,26 @@
     },
     {
       "symbol": "GOLD (XAU/USD)",
-      "value": "3,639.69",
-      "change": "+0.00%",
-      "up": true
+      "value": "3,636.35",
+      "change": "-0.01%",
+      "up": false
     },
     {
       "symbol": "BTC/USD",
-      "value": "49,355.59",
-      "change": "-0.27%",
-      "up": false
+      "value": "49,727.40",
+      "change": "+0.79%",
+      "up": true
     },
     {
       "symbol": "VIX",
       "value": "14.82",
-      "change": "-5.49%",
+      "change": "-5.48%",
       "up": false
     },
     {
       "symbol": "US 10Y Yield",
-      "value": "5.028%",
-      "change": "+0.00%",
+      "value": "5.03%",
+      "change": "+0.08%",
       "up": true
     },
     {
@@ -69,8 +69,8 @@
     },
     {
       "symbol": "DXY Dollar Index",
-      "value": "106.109",
-      "change": "-0.01%",
+      "value": "106.06",
+      "change": "-0.06%",
       "up": false
     },
     {
@@ -81,15 +81,15 @@
     },
     {
       "symbol": "Copper",
-      "value": "5.455",
-      "change": "+0.81%",
+      "value": "5.5125",
+      "change": "+0.75%",
       "up": true
     },
     {
       "symbol": "USD/CNY",
-      "value": "6.6803",
-      "change": "+0.16%",
-      "up": true
+      "value": "6.6806",
+      "change": "-0.01%",
+      "up": false
     }
   ],
   "headlines": [
@@ -409,5 +409,5 @@
       "time": "<1h"
     }
   ],
-  "market_updated_at": "2026-12-27T01:04:26.217Z"
+  "market_updated_at": "2026-12-27T12:12:35.000Z"
 }
