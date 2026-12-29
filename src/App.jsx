@@ -1440,14 +1440,14 @@ const Intelligence = ({ lang, countryContext }) => {
               }}>
                 <span style={{ fontFamily: F.mono, fontSize: 11, color: urgent ? C.red : C.gold, letterSpacing: "0.06em" }}>
                   {lang === "es"
-                    ? `PRUEBA GRATUITA · ${daysLeft != null ? `quedan ${daysLeft} día${daysLeft === 1 ? "" : "s"}` : "activa"}`
-                    : `FREE TRIAL · ${daysLeft != null ? `${daysLeft} day${daysLeft === 1 ? "" : "s"} left` : "active"}`}
+                    ? `ACCESO DE PRUEBA DE CUENTA · ${daysLeft != null ? `quedan ${daysLeft} día${daysLeft === 1 ? "" : "s"}` : "activa"}`
+                    : `ACCOUNT TRIAL ACCESS · ${daysLeft != null ? `${daysLeft} day${daysLeft === 1 ? "" : "s"} left` : "active"}`}
                 </span>
                 <button
                   onClick={() => openPricing("upgrade")}
                   style={{ fontFamily: F.mono, fontSize: 10, letterSpacing: "0.1em", padding: "8px 18px", background: C.gold, color: C.bg, border: "none", cursor: "pointer", fontWeight: 600, whiteSpace: "nowrap" }}
                 >
-                  {lang === "es" ? "AÑADIR MÉTODO DE PAGO →" : "ADD PAYMENT METHOD →"}
+                  {lang === "es" ? "VER PLANES →" : "VIEW PLANS →"}
                 </button>
               </div>
             );
@@ -1462,7 +1462,7 @@ const Intelligence = ({ lang, countryContext }) => {
             display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 12,
           }}>
             <span style={{ fontFamily: F.mono, fontSize: 11, color: C.red, letterSpacing: "0.06em" }}>
-              {lang === "es" ? "TU PRUEBA GRATUITA DE 7 DÍAS HA TERMINADO" : "YOUR 7-DAY FREE TRIAL HAS ENDED"}
+              {lang === "es" ? "TU ACCESO DE PRUEBA DE CUENTA HA TERMINADO" : "YOUR ACCOUNT TRIAL ACCESS HAS ENDED"}
             </span>
             <button
               onClick={() => openPricing("upgrade")}
