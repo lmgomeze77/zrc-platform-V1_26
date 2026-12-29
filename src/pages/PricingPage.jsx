@@ -72,6 +72,7 @@ export default function PricingPage({ onClose, lang = "es", onRegister, onLogin,
         <section style={{...card,marginBottom:20}}>
           <h2 style={{margin:"0 0 6px"}}>{es?"Gratis · Explora":"Free · Explore"}</h2>
           <p style={{margin:"0 0 12px",color:C.textSec}}>{es?"Observatorio, mapa y fichas país sin registro. Crea una cuenta gratuita para usar el Visor Inmobiliario.":"Browse the Observatory, map and country profiles without signing up. Create a free account to use the Real Estate Visor."}</p>
+          <p style={{margin:"0 0 12px",color:C.textSec,fontSize:13}}>{es?"Al crear una cuenta nueva elegible se concede una prueba de acceso de cuenta de 7 días, distinta de la prueba de suscripción Founding mensual de 15 días en Stripe.":"An eligible new account receives 7-day account trial access, distinct from the 15-day monthly Founding subscription trial in Stripe."}</p>
           <button type="button" onClick={() => { if (onRegister) { onClose(); onRegister(); } }} style={button}>{es?"Crear cuenta gratuita":"Create a free account"}</button>
         </section>
 
