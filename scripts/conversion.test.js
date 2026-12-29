@@ -52,3 +52,12 @@ test("entry-point controls target the offer, not just account login", () => {
   assert.match(pricing, /billing === "monthly"[\s\S]*checkout\("founding",offer\.cta,true\)[\s\S]*checkout\("founding",es\?"Elegir la tarifa fundadora anual"/);
   assert.ok(pricing.indexOf('aria-labelledby="founding-title"') < pricing.indexOf('Free · Explore'));
 });
+
+test("legacy 7-day account trial remains distinct from the 15-day Stripe monthly offer", () => {
+  const app = readFileSync(new URL("../src/App.jsx",import.meta.url), "utf8");
+  const pricing = readFileSync(new URL("../src/pages/PricingPage.jsx",import.meta.url), "utf8");
+  const obs = readFileSync(new URL("../src/pages/intelligence/Observatory.jsx",import.meta.url), "utf8");
+  assert.match(app, /TU ACCESO DE PRUEBA DE CUENTA HA TERMINADO/);
+  assert.match(pricing, /7 días, distinta de la prueba de suscripción Founding mensual de 15 días/);
+  assert.match(obs, /prueba de cuenta de 7 días es distinta de la prueba de suscripción Founding mensual de 15 días/);
+});
