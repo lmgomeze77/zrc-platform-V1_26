@@ -188,6 +188,7 @@ async function handleStripeWebhook(request, env) {
     switch (event.type) {
       case "checkout.session.completed": {
         const session = event.data.object;
+        if (session.mode !== "subscription" || !session.subscription) break;
         const email =
           session.customer_email ||
           session.customer_details?.email;
