@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:29:25.777Z",
+  "generated_at": "2026-12-29T14:29:31.535Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -98,12 +98,12 @@
       "tag": "CRITICAL",
       "region": "LATAM",
       "title": {
-        "es": "EE.UU. ataca Cuba y advierte contra represalias",
-        "en": "US strikes Cuba, warns against retaliation"
+        "es": "Ataques de EE.UU. a Cuba: ¿La escalada militar más significativa desde los años 60?",
+        "en": "US strikes Cuba: The most significant military escalation since the 1960s?"
       },
       "summary": {
-        "es": "El presidente Trump confirmó que EE.UU. lanzó un ataque de precisión contra instalaciones militares y el astillero naval de La Habana, apuntando al programa cubano de drones y misiles. Trump invocó la Doctrina Monroe al declarar que EE.UU. no tolerará amenazas en su hemisferio, señalando la presencia de potencias extranjeras en Cuba. El evento representa la primera acción militar directa de EE.UU. en América Latina desde hace décadas, con amplias implicaciones para los mercados emergentes regionales y la estabilidad geopolítica global.",
-        "en": "President Trump confirmed the US launched precision strikes against a Cuban military facility and naval shipyard in Havana, targeting Cuba's drone and missile program. Trump invoked Monroe Doctrine framing, stating the US will not tolerate threats in its hemisphere and citing foreign power involvement. This marks the first direct US military action in Latin America in decades, with broad implications for regional EM markets and global geopolitical stability."
+        "es": "Los ataques aéreos estadounidenses sobre un astillero naval en La Habana representan la acción militar más importante de EE.UU. contra Cuba desde la invasión de Bahía de Cochinos en 1961. Cuba ha adoptado una postura desafiante, mientras el Consejo de Seguridad de la ONU convoca sesión de emergencia a petición de Rusia y China. El evento redefine el riesgo geopolítico en el hemisferio occidental y genera presión sobre activos de mercados emergentes regionales.",
+        "en": "US airstrikes on a naval shipyard in Havana mark the most dramatic US military action against Cuba since the 1961 Bay of Pigs invasion. Cuba has adopted a defiant posture while the UN Security Council convenes an emergency session at Russia and China's request. The event fundamentally reshapes geopolitical risk in the Western Hemisphere and pressures regional emerging market assets."
       },
       "impact": "high",
       "market_impact": [
@@ -112,8 +112,8 @@
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Prima de riesgo geopolítico en alza por acción militar de EE.UU.",
-            "en": "Geopolitical risk premium rises on US military action"
+            "es": "Escalada en hemisferio occidental eleva prima de riesgo geopolítico",
+            "en": "Western Hemisphere escalation lifts geopolitical risk premium"
           }
         },
         {
@@ -121,274 +121,274 @@
           "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Demanda de refugio seguro por escalada militar inédita",
-            "en": "Safe-haven demand on unprecedented military escalation"
+            "es": "Demanda de refugio seguro por conflicto de alta incertidumbre",
+            "en": "Safe-haven demand driven by high-uncertainty conflict"
           }
         },
         {
           "asset": "EM currencies",
           "direction": "down",
-          "magnitude": "high",
+          "magnitude": "medium",
           "note": {
-            "es": "Fuga de capitales de mercados emergentes latinoamericanos",
-            "en": "Capital flight from Latin American emerging markets"
+            "es": "Fuga hacia activos seguros penaliza divisas emergentes regionales",
+            "en": "Risk-off flight penalizes regional emerging market currencies"
           }
         },
         {
-          "asset": "US 10Y Treasury",
-          "direction": "down",
+          "asset": "US Defense equities",
+          "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Flujo hacia activos seguros en dólares ante tensión hemisférica",
-            "en": "Flight to dollar-denominated safety on hemispheric tension"
+            "es": "Acción militar directa impulsa sector defensa estadounidense",
+            "en": "Direct military action boosts US defense sector"
           }
         }
       ],
-      "confidence": 93,
+      "confidence": 90,
       "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation",
-      "published_at": "2026-12-28",
-      "time": "1h"
+      "source_url": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
+      "published_at": "2026-12-29",
+      "time": "2h"
     },
     {
       "id": 2,
       "tag": "CRITICAL",
-      "region": "LATAM",
+      "region": "APAC",
       "title": {
-        "es": "Trump: 'EE.UU. velará para que América nunca sea amenazada en su propio hemisferio' tras bombardeos en La Habana",
-        "en": "Trump: 'The US will ensure America is never threatened in its own hemisphere' after Havana bombings"
+        "es": "Trump elimina restricciones a chips de IA y llama a Taiwán parte de China: ¿Qué hay detrás?",
+        "en": "Trump snubs AI chip curbs, calls Taiwan part of China: What's behind it?"
       },
       "summary": {
-        "es": "Trump justificó los ataques afirmando que Cuba servía de 'base' para actividades amenazantes de potencias extranjeras, en referencia implícita a Rusia y China. La retórica de doctrina hemisférica eleva el riesgo de respuesta diplomática multilateral y posibles represalias asimétrias. Los inversores deben considerar el impacto en las relaciones EE.UU.-China y EE.UU.-Rusia, así como en la cadena de suministros y comercio regional.",
-        "en": "Trump justified the strikes by claiming Cuba served as a 'base' for threatening activities by foreign powers, an implicit reference to Russia and China. The Monroe Doctrine framing raises risks of multilateral diplomatic backlash and potential asymmetric retaliation. Investors must consider knock-on effects on US-China and US-Russia relations, as well as regional trade and supply chains."
+        "es": "Trump ha revertido los controles de exportación de chips de IA justo antes de su entrada en vigor el 1 de enero, y ha calificado a Taiwán como parte de China, provocando advertencias de represalia por parte de Pekín y una respuesta enérgica de Taipéi. La combinación de estas declaraciones con la doctrina de dominación hemisférica exhibida en Cuba señala un reordenamiento estratégico de primer orden con implicaciones directas para la cadena de suministro global de semiconductores.",
+        "en": "Trump has reversed AI chip export controls just before their January 1 effective date and declared Taiwan part of China, drawing retaliation warnings from Beijing and a sharp rebuke from Taipei. Combined with the hemispheric dominance doctrine displayed in Cuba, this signals a first-order strategic realignment with direct implications for the global semiconductor supply chain."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "Gold",
-          "direction": "up",
+          "asset": "Taiwan Semiconductor (TSMC) / Semiconductor equities",
+          "direction": "mixed",
           "magnitude": "high",
           "note": {
-            "es": "Escalada de tensión EE.UU.-potencias extranjeras impulsa refugios",
-            "en": "US-foreign power tension spike drives safe-haven demand"
+            "es": "Declaraciones sobre Taiwán elevan prima de riesgo en chips",
+            "en": "Taiwan remarks sharply raise risk premium on chip stocks"
           }
         },
+        {
+          "asset": "USD/TWD",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Presión sobre el dólar taiwanés por riesgo geopolítico elevado",
+            "en": "TWD under pressure from elevated geopolitical risk"
+          }
+        },
+        {
+          "asset": "US Tech equities (AI/Nvidia)",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Eliminación de controles de chips beneficia exportadores tecnológicos",
+            "en": "Removal of chip curbs benefits US tech exporters"
+          }
+        },
+        {
+          "asset": "Chinese Tech equities",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Acceso a chips avanzados mejora perspectivas del sector tech chino",
+            "en": "Advanced chip access improves outlook for Chinese tech sector"
+          }
+        }
+      ],
+      "confidence": 92,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+      "published_at": "2026-12-29",
+      "time": "<1h"
+    },
+    {
+      "id": 3,
+      "tag": "ALERT",
+      "region": "EURASIA",
+      "title": {
+        "es": "Putin 'se disculpa' con Finlandia por la incursión de un misil ruso",
+        "en": "Putin 'apologizes' to Finland for Russian missile incursion"
+      },
+      "summary": {
+        "es": "Putin realizó una disculpa sin precedentes ante un país miembro de la OTAN tras la entrada de un misil ruso en espacio aéreo finlandés, mientras recibía al primer ministro eslovaco Fico en Moscú. Fico criticó las sanciones de la UE y abogó por negociaciones, señalando fisuras en la cohesión europea en un momento de alta tensión geopolítica global.",
+        "en": "Putin issued an unprecedented near-apology to a NATO member state after a Russian missile entered Finnish airspace, while simultaneously hosting Slovak PM Fico in Moscow. Fico's criticism of EU sanctions and call for talks signals fractures in European cohesion at a moment of elevated global geopolitical tension."
+      },
+      "impact": "high",
+      "market_impact": [
         {
           "asset": "EUR/USD",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Dólar se fortalece ante mayor demanda de activos de refugio",
-            "en": "Dollar strengthens on heightened global risk-off sentiment"
+            "es": "Fisuras en cohesión europea debilitan el euro",
+            "en": "EU cohesion fractures weaken the euro"
           }
         },
         {
-          "asset": "S&P 500 futures",
+          "asset": "European equities",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Incertidumbre sobre escalada geopolítica pesa sobre renta variable",
-            "en": "Geopolitical escalation uncertainty weighs on equities"
-          }
-        }
-      ],
-      "confidence": 90,
-      "source": "Le Monde",
-      "source_url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-affirme-donald-trump-apres-les-bombardements-americains-a-la-havane_6826037_3210.html",
-      "published_at": "2026-12-28",
-      "time": "<1h"
-    },
-    {
-      "id": 3,
-      "tag": "CRITICAL",
-      "region": "APAC",
-      "title": {
-        "es": "Taiwán rechaza la afirmación de Trump de que la isla es parte de China",
-        "en": "Taiwan Rejects Trump's Claim that Island is Part of China"
-      },
-      "summary": {
-        "es": "Trump se refirió a Taiwán como 'China' al criticar una ley que endurece los controles de exportación de chips de IA avanzados a China, generando una inmediata respuesta de rechazo de Taipéi. La declaración implica un posible reposicionamiento de la política estadounidense sobre el estatus de Taiwán en medio de tensiones comerciales sobre semiconductores. Esto tiene implicaciones directas para el sector de chips globales, las relaciones Washington-Pekín y la prima de riesgo en activos taiwaneses.",
-        "en": "Trump referred to Taiwan as 'China' while criticizing legislation tightening controls on advanced AI chip exports to China, prompting an immediate rejection from Taipei. The statement implies a potential US policy repositioning on Taiwan's status amid semiconductor trade tensions. This has direct implications for the global chip sector, Washington-Beijing relations, and the risk premium on Taiwanese assets."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "Taiwan equities (TWSE)",
-          "direction": "down",
-          "magnitude": "high",
-          "note": {
-            "es": "Incertidumbre sobre estatus político eleva prima de riesgo",
-            "en": "Political status uncertainty raises risk premium sharply"
-          }
-        },
-        {
-          "asset": "Semiconductor sector ETFs",
-          "direction": "mixed",
-          "magnitude": "high",
-          "note": {
-            "es": "Restricciones a chips de IA y tensión geopolítica generan volatilidad",
-            "en": "AI chip export curbs and geopolitical tension drive volatility"
-          }
-        },
-        {
-          "asset": "USD/CNY",
-          "direction": "mixed",
-          "magnitude": "medium",
-          "note": {
-            "es": "Señales contradictorias sobre política comercial EE.UU.-China",
-            "en": "Mixed signals on US-China trade policy outlook"
-          }
-        }
-      ],
-      "confidence": 91,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
-      "published_at": "2026-12-28",
-      "time": "6h"
-    },
-    {
-      "id": 4,
-      "tag": "ALERT",
-      "region": "EURASIA",
-      "title": {
-        "es": "Zelensky celebra ataque a Rusia usando solo misiles balísticos y de crucero ucranianos",
-        "en": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
-      },
-      "summary": {
-        "es": "Ucrania empleó por primera vez misiles balísticos de fabricación propia para atacar objetivos en Rusia, cumpliendo el objetivo de Zelensky de operacionalizar esta capacidad antes de fin de año. Este hito estratégico reduce la dependencia de Kiev de suministros occidentales y cambia el equilibrio de disuasión en el conflicto. Los mercados de energía y defensa europeos deberán reevaluar el perfil de riesgo del conflicto.",
-        "en": "Ukraine deployed domestically-built ballistic missiles against Russian targets for the first time, fulfilling Zelensky's year-end milestone objective. This strategic development reduces Kyiv's dependence on Western weapons supplies and shifts the deterrence balance in the conflict. European energy and defense markets will need to reassess the conflict's risk profile."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "European defense equities",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Escalada técnica ucraniana refuerza narrativa de rearme europeo",
-            "en": "Ukraine's tech escalation reinforces European rearmament narrative"
+            "es": "Incidente OTAN-Rusia eleva prima de riesgo en bolsas europeas",
+            "en": "NATO-Russia incident raises risk premium on European equities"
           }
         },
         {
           "asset": "Natural gas (TTF)",
           "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo de escalada amenaza infraestructura energética regional",
-            "en": "Escalation risk threatens regional energy infrastructure"
-          }
-        },
-        {
-          "asset": "Gold",
-          "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Tensión bélica adicional apoya demanda de refugio",
-            "en": "Additional war tension supports safe-haven demand"
+            "es": "Tensión ruso-europea mantiene presión alcista sobre gas natural",
+            "en": "Russia-EU tension sustains upward pressure on gas prices"
           }
         }
       ],
       "confidence": 85,
-      "source": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27",
-      "time": "16h"
+      "source": "Deutsche Welle",
+      "source_url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+      "published_at": "2026-12-28",
+      "time": "19h"
     },
     {
-      "id": 5,
-      "tag": "CRITICAL",
-      "region": "MENA",
+      "id": 4,
+      "tag": "ALERT",
+      "region": "EU",
       "title": {
-        "es": "Israel escala acción militar en Líbano con ataques aéreos dirigidos a Hezbollah",
-        "en": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah"
+        "es": "2026, el año en que el 'modelo alemán', sacudido por la competencia china, se transformó",
+        "en": "2026, the year the 'German model', shaken by Chinese competition, underwent a structural shift"
       },
       "summary": {
-        "es": "Israel lanzó una serie de ataques aéreos en la región de Bekaa en Líbano, un día después de asesinar al comandante militar de Hezbollah, Mohammed Ali Charaf. La escalada ocurre bajo el nuevo gobierno de Eisenkot y coincide con una creciente presión política interna en Líbano. El conflicto añade inestabilidad al corredor del Levante en un momento de múltiples crisis geopolíticas simultáneas.",
-        "en": "Israel launched a wave of airstrikes on Lebanon's Bekaa region the day after killing Hezbollah military commander Mohammed Ali Charaf. The escalation comes under new PM Eisenkot's government and coincides with rising internal political pressure in Lebanon. The conflict adds Levant corridor instability amid multiple simultaneous geopolitical crises."
+        "es": "Alemania, ex campeón exportador europeo, ha reexaminado sus postulados sobre libre comercio, deuda pública y rol del Estado tras sufrir el impacto frontal de la competencia industrial china en 2026. Los cuatro grandes quiebres del modelo alemán tienen implicaciones directas para la eurozona, el euro y la cohesión industrial europea frente a la rivalidad sino-occidental.",
+        "en": "Germany, Europe's former export champion, has fundamentally revised its positions on free trade, public debt and the role of the state after absorbing direct damage from Chinese industrial competition in 2026. The four major structural breaks in the German model carry direct implications for the eurozone, the euro, and European industrial cohesion in the Sino-Western rivalry."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "Brent crude",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Tensión en Levante suma prima de riesgo al petróleo",
-            "en": "Levant tension adds risk premium to oil prices"
-          }
-        },
-        {
-          "asset": "Israeli shekel (ILS)",
+          "asset": "EUR/USD",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Escalada militar presiona la moneda local israelí",
-            "en": "Military escalation pressures the Israeli local currency"
+            "es": "Debilidad estructural alemana lastra al euro a largo plazo",
+            "en": "German structural weakness is a long-term euro drag"
           }
         },
         {
-          "asset": "Gold",
-          "direction": "up",
-          "magnitude": "low",
+          "asset": "German Bund (10Y)",
+          "direction": "down",
+          "magnitude": "medium",
           "note": {
-            "es": "Acumulación de focos de conflicto refuerza refugio en oro",
-            "en": "Accumulation of conflict hotspots reinforces gold safe-haven"
+            "es": "Revisión de freno de deuda alemán presiona yields al alza",
+            "en": "German debt brake revision pushes Bund yields higher"
+          }
+        },
+        {
+          "asset": "European auto equities",
+          "direction": "down",
+          "magnitude": "high",
+          "note": {
+            "es": "Pérdida de competitividad industrial alemana golpea sector auto",
+            "en": "German industrial competitiveness loss hits auto sector"
           }
         }
       ],
-      "confidence": 87,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-      "published_at": "2026-12-27",
-      "time": "21h"
+      "confidence": 83,
+      "source": "Le Monde",
+      "source_url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
+      "published_at": "2026-12-29",
+      "time": "9h"
     },
     {
-      "id": 6,
+      "id": 5,
       "tag": "WATCH",
       "region": "AFRICA",
       "title": {
-        "es": "¿Puede la guerra de Sudán terminar finalmente en 2027?",
-        "en": "Can Sudan's war finally end in 2027?"
+        "es": "La ONU advierte de informes 'alarmantes' sobre Sudán ante el temor a un conflicto transfronterizo",
+        "en": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
       },
       "summary": {
-        "es": "El análisis examina los cálculos militares, la intervención extranjera y la lucha por el poder postbélico que moldearán las perspectivas de paz en Sudán para 2027. El conflicto sudanés involucra actores externos de Golfo Pérsico, Rusia y milicias regionales, con implicaciones para los corredores de minerales críticos del África oriental. Una resolución o continuación del conflicto afectará el suministro global de oro, petróleo y minerales estratégicos extraídos en la región.",
-        "en": "The analysis examines military calculations, foreign involvement, and post-war power struggles shaping Sudan's peace prospects for 2027. The Sudanese conflict involves Gulf, Russian, and regional militia external actors with implications for East African critical mineral corridors. Resolution or continuation will affect global supply of gold, oil, and strategic minerals extracted in the region."
+        "es": "El jefe humanitario de la ONU ha elevado la alarma ante el aumento de bajas y los miles de desplazados por los combates cerca de la frontera con Etiopía. Un potencial conflicto transfronterizo en el Cuerno de África amenaza con desestabilizar una región estratégica para las rutas del Mar Rojo y el acceso a minerales críticos africanos.",
+        "en": "The UN humanitarian chief has raised alarm over rising casualties and thousands of people fleeing fighting near the Ethiopia border. A potential cross-border conflict in the Horn of Africa threatens to destabilize a region strategic to Red Sea shipping routes and African critical mineral access corridors."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "Gold",
-          "direction": "mixed",
+          "asset": "Brent crude",
+          "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Sudán es productor de oro; la paz podría aumentar oferta",
-            "en": "Sudan is a gold producer; peace could boost supply"
+            "es": "Tensión en Cuerno de África añade presión a rutas del Mar Rojo",
+            "en": "Horn of Africa tension adds pressure on Red Sea routes"
           }
         },
         {
           "asset": "African frontier market bonds",
-          "direction": "mixed",
+          "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Estabilidad regional afecta percepción de riesgo en África oriental",
-            "en": "Regional stability affects East Africa risk perception"
+            "es": "Riesgo de contagio regional penaliza deuda frontera africana",
+            "en": "Regional contagion risk penalizes African frontier debt"
           }
         },
         {
-          "asset": "Critical minerals ETFs",
-          "direction": "mixed",
+          "asset": "Critical minerals (gold, copper)",
+          "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Acceso a corredores minerales depende del resultado del conflicto",
-            "en": "Mineral corridor access depends on conflict outcome"
+            "es": "Inestabilidad regional eleva prima de riesgo en minerales críticos",
+            "en": "Regional instability raises risk premium on critical minerals"
           }
         }
       ],
-      "confidence": 68,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
-      "published_at": "2026-12-28",
-      "time": "<1h"
+      "confidence": 72,
+      "source": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29",
+      "time": "3h"
+    },
+    {
+      "id": 6,
+      "tag": "ALERT",
+      "region": "US",
+      "title": {
+        "es": "Los demócratas impulsan una medida de poderes de guerra tras los ataques de Trump a Cuba",
+        "en": "Democrats push war powers measure after Trump's strikes on Cuba"
+      },
+      "summary": {
+        "es": "Los principales demócratas en el Congreso han expresado insatisfacción con la justificación del ejecutivo para los ataques y amenazan con limitar la financiación militar. Una confrontación legislativa sobre los poderes de guerra añade incertidumbre constitucional y fiscal al ya elevado riesgo geopolítico derivado de la crisis cubana.",
+        "en": "Top congressional Democrats have expressed dissatisfaction with the administration's justification for the strikes and threatened to curb military funding. A legislative confrontation over war powers adds constitutional and fiscal uncertainty on top of the already elevated geopolitical risk from the Cuban crisis."
+      },
+      "impact": "medium",
+      "market_impact": [
+        {
+          "asset": "US Defense equities",
+          "direction": "mixed",
+          "magnitude": "medium",
+          "note": {
+            "es": "Amenaza de recorte de fondos militares genera incertidumbre en defensa",
+            "en": "Military funding cut threat creates defense sector uncertainty"
+          }
+        },
+        {
+          "asset": "US 10Y Treasury",
+          "direction": "mixed",
+          "magnitude": "low",
+          "note": {
+            "es": "Riesgo político interno añade volatilidad a Treasuries",
+            "en": "Domestic political risk adds volatility to Treasuries"
+          }
+        }
+      ],
+      "confidence": 75,
+      "source": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29",
+      "time": "12h"
     }
   ],
   "market_updated_at": "2026-12-29T14:03:20.197Z"
