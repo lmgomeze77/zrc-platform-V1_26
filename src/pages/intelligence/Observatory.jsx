@@ -183,11 +183,11 @@ function LockedOverlay({ lang, openRegister, openLogin, expired, openPricing }) 
       <div style={{ padding:"24px 20px", textAlign:"center", background:C.surface, borderRadius:6, border:"1px solid rgba(239,68,68,0.3)" }}>
         <p style={{ fontFamily:F.body, fontSize:13, color:C.textSec, marginBottom:16 }}>
           {lang==="es"
-            ? "Tu prueba gratuita de 7 dias ha terminado. Anade un metodo de pago para seguir con acceso al analisis completo."
-            : "Your 7-day free trial has ended. Add a payment method to keep access to the full analysis."}
+            ? "Tu acceso de prueba de cuenta ha terminado. Consulta los planes para seguir con acceso al análisis completo."
+            : "Your account trial access has ended. See the plans to continue accessing the full analysis."}
         </p>
-        <button onClick={openPricing} style={{ background:C.gold, border:"none", color:C.onGold, padding:"10px 24px", fontFamily:F.mono, fontSize:11, letterSpacing:"0.08em", cursor:"pointer", borderRadius:4, fontWeight:600 }}>
-          {lang==="es" ? "AÑADIR MÉTODO DE PAGO" : "ADD PAYMENT METHOD"}
+        <button onClick={() => openPricing("observatory")} style={{ background:C.gold, border:"none", color:C.onGold, padding:"10px 24px", fontFamily:F.mono, fontSize:11, letterSpacing:"0.08em", cursor:"pointer", borderRadius:4, fontWeight:600 }}>
+          {lang==="es" ? "VER PLANES" : "VIEW PLANS"}
         </button>
       </div>
     );
@@ -196,12 +196,13 @@ function LockedOverlay({ lang, openRegister, openLogin, expired, openPricing }) 
     <div style={{ padding:"24px 20px", textAlign:"center", background:C.surface, borderRadius:6, border:`1px solid ${C.border}` }}>
       <p style={{ fontFamily:F.body, fontSize:13, color:C.textSec, marginBottom:16 }}>
         {lang==="es"
-          ? "El analisis de inversion completo — situacion, exposicion de activos y senal ZRC — esta disponible con una prueba gratuita de 7 dias."
-          : "The complete investment analysis — situation, asset exposure and ZRC signal — is available with a 7-day free trial."}
+          ? "El análisis de inversión completo requiere una cuenta. La prueba de cuenta de 7 días es distinta de la prueba de suscripción Founding mensual de 15 días en Stripe."
+          : "The full investment analysis requires an account. The 7-day account trial is distinct from the 15-day monthly Founding subscription trial in Stripe."}
       </p>
       <div style={{ display:"flex", flexDirection:"column", alignItems:"center", gap:8 }}>
-        <button onClick={openRegister} style={{ background:C.gold, border:"none", color:C.onGold, padding:"10px 24px", fontFamily:F.mono, fontSize:11, letterSpacing:"0.08em", cursor:"pointer", borderRadius:4, fontWeight:600 }}>
-          {lang==="es" ? "EMPEZAR PRUEBA GRATUITA" : "START FREE TRIAL"}
+        <button type="button" onClick={()=>openPricing("observatory")} style={{ background:C.gold, border:"none", color:C.onGold, padding:"10px 24px", fontFamily:F.mono, fontSize:11, letterSpacing:"0.08em", cursor:"pointer", borderRadius:4, fontWeight:600 }}>{founderOfferCopy(lang).cta}</button>
+        <button onClick={openRegister} style={{ background:"transparent", border:`1px solid ${C.border}`, color:C.textSec, padding:"10px 24px", fontFamily:F.mono, fontSize:11, letterSpacing:"0.08em", cursor:"pointer", borderRadius:4, fontWeight:600 }}>
+          {lang==="es" ? "CREAR CUENTA · PRUEBA DE 7 DÍAS" : "CREATE ACCOUNT · 7-DAY TRIAL"}
         </button>
         <button onClick={openLogin} style={{ background:"transparent", border:`1px solid ${C.border}`, color:C.textSec, padding:"8px 24px", fontFamily:F.mono, fontSize:11, letterSpacing:"0.08em", cursor:"pointer", borderRadius:4 }}>
           {lang==="es" ? "INICIAR SESION" : "SIGN IN"}
