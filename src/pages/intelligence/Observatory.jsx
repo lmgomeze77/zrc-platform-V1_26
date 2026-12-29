@@ -1,3 +1,4 @@
+import { founderOfferCopy } from "../../lib/conversion.js";
 // Observatory.jsx — ZRC Platform Intelligence Feed
 // Self-contained component: FEED data + freshness + status + counter + CIO note
 // Import in App.jsx: import Observatory from "./pages/intelligence/Observatory";
@@ -274,7 +275,7 @@ export const OBSERVATORY_PUBLICATIONS=[featuredSpain,...shortPublications,...arc
 const featuredPublications=[featuredSpain,...shortPublications.slice(0,3)];
 const olderPublications=[...shortPublications.slice(3),...archivePublications];
 export function ObservatoryReader({id,lang,setLang,useAuth}) {
- const {user,openRegister}=useAuth();
+ const {user,openRegister,openPricing}=useAuth();
  return <main lang={lang} style={{maxWidth:760,margin:"0 auto",padding:"24px 20px 64px",fontFamily:F.body,color:C.textSec,fontSize:16,lineHeight:1.7,textSizeAdjust:"100%",WebkitTextSizeAdjust:"100%"}}>
  <header style={{display:"flex",justifyContent:"space-between",alignItems:"center",gap:12,flexWrap:"wrap",borderBottom:`1px solid ${C.border}`,paddingBottom:16}}>
  <a href="/#observatory" style={{color:C.gold}}>{lang==="es"?"← Volver al Observatorio":"← Back to Observatory"}</a>
@@ -363,6 +364,12 @@ export function ObservatoryReader({id,lang,setLang,useAuth}) {
         </details>
         <a href="/#intelligence">{lang === "es" ? "Explorar las herramientas de Intelligence →" : "Explore the Intelligence tools →"}</a>
       </section>)}
+ {!user&&<section aria-label={lang==="es"?"Oferta de Intelligence":"Intelligence offer"} style={{margin:"36px 0 0",padding:24,border:`1px solid ${C.goldBorder}`,borderRadius:8,background:C.goldDim}}>
+   <h2 style={{fontFamily:F.body,fontSize:21,color:C.text,margin:"0 0 8px"}}>{lang==="es"?"Del análisis a la decisión":"From research to decision"}</h2>
+   <p>{lang==="es"?"Prueba los escenarios GeoRisk y prepara tu análisis financiero con Intelligence.":"Try GeoRisk scenarios and prepare your financial analysis with Intelligence."}</p>
+   <button type="button" onClick={()=>openPricing("observatory")} style={{minHeight:44,padding:"10px 14px",border:`1px solid ${C.gold}`,borderRadius:6,background:C.gold,color:C.bg,cursor:"pointer",fontWeight:600}}>{founderOfferCopy(lang).cta}</button>
+   <p style={{fontSize:12,margin:"10px 0 0"}}>{founderOfferCopy(lang).terms}</p>
+ </section>}
  </main>;
 }
 
