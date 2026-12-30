@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:29:31.535Z",
+  "generated_at": "2026-12-30T13:37:23.227Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -98,22 +98,22 @@
       "tag": "CRITICAL",
       "region": "LATAM",
       "title": {
-        "es": "Ataques de EE.UU. a Cuba: ¿La escalada militar más significativa desde los años 60?",
-        "en": "US strikes Cuba: The most significant military escalation since the 1960s?"
+        "es": "Alemania se une a la creciente crítica internacional al ataque de EE.UU. sobre Cuba; advertencia contra dividir el mundo en 'esferas de influencia'",
+        "en": "Germany joins growing international criticism of US attack on Cuba, warns against dividing world into 'spheres of influence'"
       },
       "summary": {
-        "es": "Los ataques aéreos estadounidenses sobre un astillero naval en La Habana representan la acción militar más importante de EE.UU. contra Cuba desde la invasión de Bahía de Cochinos en 1961. Cuba ha adoptado una postura desafiante, mientras el Consejo de Seguridad de la ONU convoca sesión de emergencia a petición de Rusia y China. El evento redefine el riesgo geopolítico en el hemisferio occidental y genera presión sobre activos de mercados emergentes regionales.",
-        "en": "US airstrikes on a naval shipyard in Havana mark the most dramatic US military action against Cuba since the 1961 Bay of Pigs invasion. Cuba has adopted a defiant posture while the UN Security Council convenes an emergency session at Russia and China's request. The event fundamentally reshapes geopolitical risk in the Western Hemisphere and pressures regional emerging market assets."
+        "es": "EE.UU. se encuentra aislado en el Consejo de Seguridad de la ONU tras su ataque militar sobre Cuba, con potencias europeas y latinoamericanas condenando la acción como una violación del derecho internacional. Trump afirma que Rubio mantiene conversaciones diarias con La Habana, sugiriendo una fase diplomática posterior al ataque. El evento marca una ruptura geopolítica significativa con aliados transatlánticos y reconfigura las dinámicas de influencia en el hemisferio occidental.",
+        "en": "The US finds itself isolated at the UN Security Council following its military strike on Cuba, with European and Latin American powers condemning the action as a violation of international law. Trump claims Rubio is holding daily talks with Havana, suggesting a post-strike diplomatic phase. The event marks a significant geopolitical rupture with transatlantic allies and reshapes influence dynamics across the Western hemisphere."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "Brent crude",
-          "direction": "up",
+          "asset": "USD Index (DXY)",
+          "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Escalada en hemisferio occidental eleva prima de riesgo geopolítico",
-            "en": "Western Hemisphere escalation lifts geopolitical risk premium"
+            "es": "Aislamiento diplomático de EE.UU. presiona al dólar",
+            "en": "US diplomatic isolation pressures the dollar"
           }
         },
         {
@@ -121,113 +121,17 @@
           "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Demanda de refugio seguro por conflicto de alta incertidumbre",
-            "en": "Safe-haven demand driven by high-uncertainty conflict"
+            "es": "Escalada geopolítica impulsa refugios seguros",
+            "en": "Geopolitical escalation drives safe-haven demand"
           }
         },
         {
           "asset": "EM currencies",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Fuga hacia activos seguros penaliza divisas emergentes regionales",
-            "en": "Risk-off flight penalizes regional emerging market currencies"
-          }
-        },
-        {
-          "asset": "US Defense equities",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Acción militar directa impulsa sector defensa estadounidense",
-            "en": "Direct military action boosts US defense sector"
-          }
-        }
-      ],
-      "confidence": 90,
-      "source": "France 24",
-      "source_url": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
-      "published_at": "2026-12-29",
-      "time": "2h"
-    },
-    {
-      "id": 2,
-      "tag": "CRITICAL",
-      "region": "APAC",
-      "title": {
-        "es": "Trump elimina restricciones a chips de IA y llama a Taiwán parte de China: ¿Qué hay detrás?",
-        "en": "Trump snubs AI chip curbs, calls Taiwan part of China: What's behind it?"
-      },
-      "summary": {
-        "es": "Trump ha revertido los controles de exportación de chips de IA justo antes de su entrada en vigor el 1 de enero, y ha calificado a Taiwán como parte de China, provocando advertencias de represalia por parte de Pekín y una respuesta enérgica de Taipéi. La combinación de estas declaraciones con la doctrina de dominación hemisférica exhibida en Cuba señala un reordenamiento estratégico de primer orden con implicaciones directas para la cadena de suministro global de semiconductores.",
-        "en": "Trump has reversed AI chip export controls just before their January 1 effective date and declared Taiwan part of China, drawing retaliation warnings from Beijing and a sharp rebuke from Taipei. Combined with the hemispheric dominance doctrine displayed in Cuba, this signals a first-order strategic realignment with direct implications for the global semiconductor supply chain."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "Taiwan Semiconductor (TSMC) / Semiconductor equities",
           "direction": "mixed",
-          "magnitude": "high",
-          "note": {
-            "es": "Declaraciones sobre Taiwán elevan prima de riesgo en chips",
-            "en": "Taiwan remarks sharply raise risk premium on chip stocks"
-          }
-        },
-        {
-          "asset": "USD/TWD",
-          "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Presión sobre el dólar taiwanés por riesgo geopolítico elevado",
-            "en": "TWD under pressure from elevated geopolitical risk"
-          }
-        },
-        {
-          "asset": "US Tech equities (AI/Nvidia)",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Eliminación de controles de chips beneficia exportadores tecnológicos",
-            "en": "Removal of chip curbs benefits US tech exporters"
-          }
-        },
-        {
-          "asset": "Chinese Tech equities",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Acceso a chips avanzados mejora perspectivas del sector tech chino",
-            "en": "Advanced chip access improves outlook for Chinese tech sector"
-          }
-        }
-      ],
-      "confidence": 92,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-      "published_at": "2026-12-29",
-      "time": "<1h"
-    },
-    {
-      "id": 3,
-      "tag": "ALERT",
-      "region": "EURASIA",
-      "title": {
-        "es": "Putin 'se disculpa' con Finlandia por la incursión de un misil ruso",
-        "en": "Putin 'apologizes' to Finland for Russian missile incursion"
-      },
-      "summary": {
-        "es": "Putin realizó una disculpa sin precedentes ante un país miembro de la OTAN tras la entrada de un misil ruso en espacio aéreo finlandés, mientras recibía al primer ministro eslovaco Fico en Moscú. Fico criticó las sanciones de la UE y abogó por negociaciones, señalando fisuras en la cohesión europea en un momento de alta tensión geopolítica global.",
-        "en": "Putin issued an unprecedented near-apology to a NATO member state after a Russian missile entered Finnish airspace, while simultaneously hosting Slovak PM Fico in Moscow. Fico's criticism of EU sanctions and call for talks signals fractures in European cohesion at a moment of elevated global geopolitical tension."
-      },
-      "impact": "high",
-      "market_impact": [
-        {
-          "asset": "EUR/USD",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Fisuras en cohesión europea debilitan el euro",
-            "en": "EU cohesion fractures weaken the euro"
+            "es": "Latam expuesta a riesgo de contagio político regional",
+            "en": "Latam exposed to regional political contagion risk"
           }
         },
         {
@@ -235,160 +139,238 @@
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Incidente OTAN-Rusia eleva prima de riesgo en bolsas europeas",
-            "en": "NATO-Russia incident raises risk premium on European equities"
-          }
-        },
-        {
-          "asset": "Natural gas (TTF)",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Tensión ruso-europea mantiene presión alcista sobre gas natural",
-            "en": "Russia-EU tension sustains upward pressure on gas prices"
+            "es": "Tensión transatlántica deteriora sentimiento de riesgo",
+            "en": "Transatlantic tension deteriorates risk sentiment"
           }
         }
       ],
-      "confidence": 85,
-      "source": "Deutsche Welle",
-      "source_url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2026-12-28",
-      "time": "19h"
+      "confidence": 90,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "published_at": "2026-12-30",
+      "time": "<1h"
     },
     {
-      "id": 4,
-      "tag": "ALERT",
-      "region": "EU",
+      "id": 2,
+      "tag": "CRITICAL",
+      "region": "LATAM",
       "title": {
-        "es": "2026, el año en que el 'modelo alemán', sacudido por la competencia china, se transformó",
-        "en": "2026, the year the 'German model', shaken by Chinese competition, underwent a structural shift"
+        "es": "Trump dice que EE.UU. habla con Cuba 'a diario' tras los ataques",
+        "en": "Trump says US talking to Cuba 'on daily basis' after strikes"
       },
       "summary": {
-        "es": "Alemania, ex campeón exportador europeo, ha reexaminado sus postulados sobre libre comercio, deuda pública y rol del Estado tras sufrir el impacto frontal de la competencia industrial china en 2026. Los cuatro grandes quiebres del modelo alemán tienen implicaciones directas para la eurozona, el euro y la cohesión industrial europea frente a la rivalidad sino-occidental.",
-        "en": "Germany, Europe's former export champion, has fundamentally revised its positions on free trade, public debt and the role of the state after absorbing direct damage from Chinese industrial competition in 2026. The four major structural breaks in the German model carry direct implications for the eurozone, the euro, and European industrial cohesion in the Sino-Western rivalry."
+        "es": "El presidente Trump confirma canales diplomáticos activos con Cuba tras el ataque militar, mientras el secretario general de la ONU califica la acción como una 'violación del derecho internacional'. La apertura de un canal diplomático paralelo a las operaciones militares sugiere que Washington busca controlar la narrativa y evitar una mayor escalada. Los mercados monitorizarán si esto deriva en un acuerdo negociado o en un endurecimiento de posiciones.",
+        "en": "President Trump confirms active diplomatic channels with Cuba following the military strike, while UN Secretary-General Guterres describes the action as a 'violation of international law'. The opening of a diplomatic channel parallel to military operations suggests Washington is seeking to control the narrative and avoid further escalation. Markets will watch whether this leads to a negotiated settlement or a hardening of positions."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "EUR/USD",
-          "direction": "down",
+          "asset": "Gold",
+          "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Debilidad estructural alemana lastra al euro a largo plazo",
-            "en": "German structural weakness is a long-term euro drag"
+            "es": "Incertidumbre geopolítica sostenida mantiene la demanda de refugio",
+            "en": "Sustained geopolitical uncertainty keeps safe-haven demand"
           }
         },
-        {
-          "asset": "German Bund (10Y)",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Revisión de freno de deuda alemán presiona yields al alza",
-            "en": "German debt brake revision pushes Bund yields higher"
-          }
-        },
-        {
-          "asset": "European auto equities",
-          "direction": "down",
-          "magnitude": "high",
-          "note": {
-            "es": "Pérdida de competitividad industrial alemana golpea sector auto",
-            "en": "German industrial competitiveness loss hits auto sector"
-          }
-        }
-      ],
-      "confidence": 83,
-      "source": "Le Monde",
-      "source_url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
-      "published_at": "2026-12-29",
-      "time": "9h"
-    },
-    {
-      "id": 5,
-      "tag": "WATCH",
-      "region": "AFRICA",
-      "title": {
-        "es": "La ONU advierte de informes 'alarmantes' sobre Sudán ante el temor a un conflicto transfronterizo",
-        "en": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
-      },
-      "summary": {
-        "es": "El jefe humanitario de la ONU ha elevado la alarma ante el aumento de bajas y los miles de desplazados por los combates cerca de la frontera con Etiopía. Un potencial conflicto transfronterizo en el Cuerno de África amenaza con desestabilizar una región estratégica para las rutas del Mar Rojo y el acceso a minerales críticos africanos.",
-        "en": "The UN humanitarian chief has raised alarm over rising casualties and thousands of people fleeing fighting near the Ethiopia border. A potential cross-border conflict in the Horn of Africa threatens to destabilize a region strategic to Red Sea shipping routes and African critical mineral access corridors."
-      },
-      "impact": "medium",
-      "market_impact": [
         {
           "asset": "Brent crude",
           "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Tensión en Cuerno de África añade presión a rutas del Mar Rojo",
-            "en": "Horn of Africa tension adds pressure on Red Sea routes"
-          }
-        },
-        {
-          "asset": "African frontier market bonds",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo de contagio regional penaliza deuda frontera africana",
-            "en": "Regional contagion risk penalizes African frontier debt"
-          }
-        },
-        {
-          "asset": "Critical minerals (gold, copper)",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Inestabilidad regional eleva prima de riesgo en minerales críticos",
-            "en": "Regional instability raises risk premium on critical minerals"
+            "es": "Riesgo de escalada regional limita el apetito de riesgo",
+            "en": "Regional escalation risk limits risk appetite"
           }
         }
       ],
-      "confidence": 72,
+      "confidence": 88,
       "source": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29",
-      "time": "3h"
+      "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30",
+      "time": "6h"
+    },
+    {
+      "id": 3,
+      "tag": "CRITICAL",
+      "region": "APAC",
+      "title": {
+        "es": "Kim Jong-un promete desplegar más misiles de largo alcance tras el ataque de EE.UU. a Cuba",
+        "en": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles"
+      },
+      "summary": {
+        "es": "El líder norcoreano invoca el ataque de EE.UU. a Cuba como justificación para acelerar el desarrollo de su arsenal nuclear y de misiles de largo alcance, elevando las tensiones en el Indo-Pacífico. Esta declaración conecta directamente la crisis cubana con la dinámica de proliferación nuclear en Asia Oriental, aumentando el riesgo de nuevos ensayos que podrían desestabilizar los mercados regionales. El giro sugiere que adversarios globales están coordinando narrativas anti-estadounidenses.",
+        "en": "The North Korean leader invokes the US strike on Cuba to justify accelerating long-range missile and nuclear arsenal development, raising tensions across the Indo-Pacific. This statement directly links the Cuba crisis to nuclear proliferation dynamics in East Asia, increasing the risk of new tests that could destabilize regional markets. The move suggests global adversaries are coordinating anti-US narratives."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "South Korean Won (KRW)",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Amenaza de misiles norcoreanos presiona activos surcoreanos",
+            "en": "North Korean missile threat pressures South Korean assets"
+          }
+        },
+        {
+          "asset": "Japanese Yen (JPY)",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Tensión regional impulsa demanda de refugio en JPY",
+            "en": "Regional tension drives JPY safe-haven demand"
+          }
+        },
+        {
+          "asset": "Gold",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Escalada nuclear amplifica búsqueda de activos de reserva",
+            "en": "Nuclear escalation amplifies reserve asset demand"
+          }
+        }
+      ],
+      "confidence": 87,
+      "source": "New York Times",
+      "source_url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+      "published_at": "2026-12-30",
+      "time": "9h"
+    },
+    {
+      "id": 4,
+      "tag": "CRITICAL",
+      "region": "EURASIA",
+      "title": {
+        "es": "Ucrania golpeada por un enorme ataque con misiles y drones en víspera del alto el fuego de Año Nuevo",
+        "en": "Ukraine hit by huge missile and drone attack on eve of New Year ceasefire"
+      },
+      "summary": {
+        "es": "Rusia lanzó más de 50 misiles y 350 drones contra infraestructura energética, de calefacción y agua en Ucrania horas antes del inicio de la tregua de 48 horas de Año Nuevo. El ataque, que dejó 223 mineros atrapados en Kryvyi Rih, sugiere que Moscú utiliza las treguas tácticas para consolidar presión sobre infraestructura crítica antes de posibles negociaciones. La interrupción energética durante el invierno eleva el riesgo humanitario y presiona al suministro de gas europeo.",
+        "en": "Russia launched more than 50 missiles and 350 drones targeting energy, heating and water infrastructure in Ukraine hours before a 48-hour New Year ceasefire was due to begin. The attack, which trapped 223 miners in Kryvyi Rih, suggests Moscow is using tactical truces to consolidate pressure on critical infrastructure ahead of potential negotiations. Winter energy disruption raises humanitarian risk and pressures European gas supply."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "European Natural Gas (TTF)",
+          "direction": "up",
+          "magnitude": "high",
+          "note": {
+            "es": "Daño a infraestructura energética ucraniana eleva precio del gas europeo",
+            "en": "Ukrainian energy infrastructure damage lifts European gas prices"
+          }
+        },
+        {
+          "asset": "EUR/USD",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo de suministro energético pesa sobre el euro",
+            "en": "Energy supply risk weighs on the euro"
+          }
+        },
+        {
+          "asset": "European equities",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo de escalada bélica y crisis energética presionan renta variable",
+            "en": "War escalation and energy crisis risk pressure equities"
+          }
+        }
+      ],
+      "confidence": 88,
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "published_at": "2026-12-30",
+      "time": "1h"
+    },
+    {
+      "id": 5,
+      "tag": "ALERT",
+      "region": "MENA",
+      "title": {
+        "es": "Por qué Irán ha advertido a Corea del Sur sobre operaciones navales cerca del Estrecho de Ormuz",
+        "en": "Why Iran has warned South Korea over naval operations near Hormuz"
+      },
+      "summary": {
+        "es": "Irán advierte a Corea del Sur de 'consecuencias' por ampliar sus operaciones navales hacia aguas próximas al Estrecho de Ormuz, el paso por el que transita aproximadamente el 20% del petróleo mundial. Esta confrontación directa entre Teherán y Seúl introduce un nuevo vector de tensión en un estrecho ya sensible, con implicaciones directas para los precios del crudo y la seguridad del transporte marítimo de GNL hacia Asia. La advertencia también refleja la creciente assertividad de Irán en el contexto de las tensiones globales post-Cuba.",
+        "en": "Iran warns South Korea of 'consequences' for expanding naval operations closer to the Strait of Hormuz, through which approximately 20% of global oil passes. This direct confrontation between Tehran and Seoul introduces a new tension vector at an already sensitive chokepoint, with direct implications for crude prices and LNG shipping security to Asia. The warning also reflects Iran's growing assertiveness in the post-Cuba global tension context."
+      },
+      "impact": "high",
+      "market_impact": [
+        {
+          "asset": "Brent crude",
+          "direction": "up",
+          "magnitude": "high",
+          "note": {
+            "es": "Amenaza sobre Ormuz eleva prima de riesgo del petróleo",
+            "en": "Hormuz threat raises oil risk premium"
+          }
+        },
+        {
+          "asset": "LNG spot prices",
+          "direction": "up",
+          "magnitude": "medium",
+          "note": {
+            "es": "Riesgo para rutas de GNL hacia Asia Nororiental",
+            "en": "Risk to LNG routes toward Northeast Asia"
+          }
+        },
+        {
+          "asset": "South Korean Won (KRW)",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Tensión bilateral con Irán pesa sobre activos coreanos",
+            "en": "Bilateral tension with Iran weighs on Korean assets"
+          }
+        }
+      ],
+      "confidence": 85,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+      "published_at": "2026-12-30",
+      "time": "2h"
     },
     {
       "id": 6,
-      "tag": "ALERT",
-      "region": "US",
+      "tag": "WATCH",
+      "region": "AFRICA",
       "title": {
-        "es": "Los demócratas impulsan una medida de poderes de guerra tras los ataques de Trump a Cuba",
-        "en": "Democrats push war powers measure after Trump's strikes on Cuba"
+        "es": "La ONU advierte de informes 'alarmantes' procedentes de Sudán ante el temor a un conflicto transfronterizo",
+        "en": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
       },
       "summary": {
-        "es": "Los principales demócratas en el Congreso han expresado insatisfacción con la justificación del ejecutivo para los ataques y amenazan con limitar la financiación militar. Una confrontación legislativa sobre los poderes de guerra añade incertidumbre constitucional y fiscal al ya elevado riesgo geopolítico derivado de la crisis cubana.",
-        "en": "Top congressional Democrats have expressed dissatisfaction with the administration's justification for the strikes and threatened to curb military funding. A legislative confrontation over war powers adds constitutional and fiscal uncertainty on top of the already elevated geopolitical risk from the Cuban crisis."
+        "es": "El jefe humanitario de la ONU alerta sobre bajas y miles de desplazados en combates cerca de la frontera con Etiopía, elevando el espectro de una escalada regional en el Cuerno de África. Un posible conflicto transfronterizo entre Sudán y Etiopía amenazaría las rutas de exportación de minerales críticos y la estabilidad de un corredor que conecta el Mar Rojo con el interior africano. Los inversores en infraestructura y materias primas del este de África deben vigilar esta situación.",
+        "en": "The UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near the Ethiopia border, raising the specter of regional escalation in the Horn of Africa. A potential cross-border conflict between Sudan and Ethiopia would threaten critical mineral export routes and the stability of a corridor linking the Red Sea to the African interior. Infrastructure and commodities investors with East Africa exposure should monitor closely."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "US Defense equities",
-          "direction": "mixed",
+          "asset": "African sovereign bonds (Sudan/Ethiopia)",
+          "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Amenaza de recorte de fondos militares genera incertidumbre en defensa",
-            "en": "Military funding cut threat creates defense sector uncertainty"
+            "es": "Riesgo de conflicto transfronterizo presiona deuda soberana regional",
+            "en": "Cross-border conflict risk pressures regional sovereign debt"
           }
         },
         {
-          "asset": "US 10Y Treasury",
-          "direction": "mixed",
+          "asset": "Gold",
+          "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Riesgo político interno añade volatilidad a Treasuries",
-            "en": "Domestic political risk adds volatility to Treasuries"
+            "es": "Sudán es productor de oro; inestabilidad afecta oferta",
+            "en": "Sudan is a gold producer; instability affects supply"
           }
         }
       ],
       "confidence": 75,
       "source": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-29",
-      "time": "12h"
+      "time": "1d"
     }
   ],
   "market_updated_at": "2026-12-30T13:15:45.867Z"
