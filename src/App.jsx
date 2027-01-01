@@ -9,6 +9,7 @@ import Community from "./pages/community/Community";
 import InnerCircleAccess from "./pages/innercircle/InnerCircleAccess";
 import ProtectedInnerCircle from "./pages/innercircle/ProtectedInnerCircle";
 import PricingPage from "./pages/PricingPage";
+import { emitFunnelEvent, founderOfferCopy, landingSource, safeSource, PLANS, FOUNDER_TRIAL_DAYS } from "./lib/conversion.js";
 import MacroPulse from "./pages/intelligence/MacroPulse";
 import GeoRiskML from "./pages/intelligence/GeoRiskML";
 import GeoRiskIndex from "./pages/intelligence/GeoRiskIndex";
@@ -75,11 +76,30 @@ const AuthProvider = ({ children, lang }) => {
   const [authMode, setAuthMode] = useState("login");
   const [authCallback, setAuthCallback] = useState(null);
   const [registrationComplete, setRegistrationComplete] = useState(false);
+  const emittedVisit = useRef(false);
+  const [pricingSource, setPricingSource] = useState(() => typeof window === "undefined" ? "direct" : landingSource(window.location.search, window.location.hash));
   const [showPricing, setShowPricing] = useState(() => {
     if (typeof window === "undefined") return false;
     const params = new URLSearchParams(window.location.search);
     return params.get("offer") === "founder" || window.location.hash === "#founder";
   });
+
+  useEffect(() => {
+    if (emittedVisit.current) return;
+    emittedVisit.current = true;
+    const source = landingSource(window.location.search, window.location.hash);
+    emitFunnelEvent("visit", source);
+    if (new URLSearchParams(window.location.search).get("offer") === "founder" || window.location.hash === "#founder") {
+      emitFunnelEvent("offer_open", source);
+    }
+  }, []);
+
+  const openPricing = (entry = "direct") => {
+    const source = safeSource(entry);
+    setPricingSource(source);
+    emitFunnelEvent("offer_open", source);
+    setShowPricing(true);
+  };
 
   useEffect(() => {
     if (!registrationComplete) return;
@@ -139,12 +159,12 @@ const AuthProvider = ({ children, lang }) => {
         closeAuth,
         authMode,
         setAuthMode,
-        openPricing: () => setShowPricing(true),
+        openPricing,
       }}
     >
       {children}
       {showAuth && <AuthModal lang={lang} />}
-      {showPricing && <PricingPage onClose={() => setShowPricing(false)} lang={lang} onRegister={openRegister} />}
+      {showPricing && <PricingPage onClose={() => setShowPricing(false)} lang={lang} onRegister={openRegister} onLogin={openLogin} user={user} source={pricingSource} />}
     </AuthContext.Provider>
   );
 };
@@ -970,12 +990,15 @@ const AuthModal = ({ lang }) => {
 };
 
 const LockedOverlay = ({ message, lang }) => {
-  const { openRegister, openLogin } = useAuth();
+  const { openRegister, openLogin, openPricing } = useAuth();
+  const offer = founderOfferCopy(lang);
   return (
     <div style={{ padding: "32px 24px", background: `linear-gradient(180deg, transparent, ${C.bg})`, display: "flex", flexDirection: "column", alignItems: "center", gap: 12 }}>
       <div style={{ width: 40, height: 40, border: `1px solid ${C.goldBorder}`, display: "flex", alignItems: "center", justifyContent: "center", color: C.gold }}><LockIcon size={18} /></div>
       <p style={{ fontFamily: F.body, fontSize: 13, color: C.textSec, textAlign: "center" }}>{message}</p>
-      <button onClick={openRegister} style={{ fontFamily: F.mono, fontSize: 10, letterSpacing: "0.1em", padding: "8px 20px", background: C.gold, color: C.bg, border: "none", cursor: "pointer", fontWeight: 600 }}>
+      <button type="button" onClick={() => openPricing("toolkit")} style={{ fontFamily: F.body, fontSize: 14, padding: "12px 20px", minHeight:44, background: C.gold, color: C.bg, border: "none", cursor: "pointer", fontWeight: 600 }}>{offer.cta}</button>
+      <p style={{fontFamily:F.body,fontSize:12,color:C.textSec,textAlign:"center",margin:"0 0 6px"}}>{offer.terms}</p>
+      <button onClick={openRegister} style={{ fontFamily: F.mono, fontSize: 10, letterSpacing: "0.1em", padding: "8px 20px", background: C.surface, color: C.gold, border: `1px solid ${C.goldBorder}`, cursor: "pointer", fontWeight: 600 }}>
         {lang === "es" ? "CREAR CUENTA GRATUITA →" : "CREATE FREE ACCOUNT →"}
       </button>
       <button onClick={openLogin} style={{ background: "transparent", border: `1px solid ${C.border}`, color: C.textSec, padding: "10px 24px", fontFamily: F.mono, fontSize: 11, letterSpacing: "0.08em", cursor: "pointer", borderRadius: 4, marginTop: 8 }}>
@@ -1152,7 +1175,7 @@ const Nav = ({ lang, setLang, onNav }) => {
           </div>
           <div className="nav-mobile-extra">{secondaryNav.map((index) => renderNavItem(index))}</div>
           <div className="nav-actions">
-          <button className="nav-action nav-pricing" onClick={() => { openPricing(); setMobileOpen(false); }}>
+          <button className="nav-action nav-pricing" onClick={() => { openPricing("nav"); setMobileOpen(false); }}>
             {lang === "es" ? "Planes" : "Plans"}
           </button>
           <button className="nav-action nav-language" onClick={() => setLang(lang === "es" ? "en" : "es")} aria-label={lang === "es" ? "Switch to English" : "Cambiar a español"}>
@@ -1180,6 +1203,8 @@ const Nav = ({ lang, setLang, onNav }) => {
 const Hero = ({ lang, onNav }) => {
   const t = T[lang].hero;
   const es = lang === "es";
+  const { user, openPricing } = useAuth();
+  const offer = founderOfferCopy(lang);
   const [signals, setSignals] = useState({});
   useEffect(() => {
     const controller = new AbortController();
@@ -1220,9 +1245,12 @@ const Hero = ({ lang, onNav }) => {
           <h1>{t.h1}</h1>
           <p>{t.sub}</p>
           <div className="zrc-hero-actions">
-            <button type="button" onClick={() => onNav("observatory")} className="zrc-hero-button zrc-hero-primary">{t.cta1}</button>
-            <button type="button" onClick={() => onNav("intelligence")} className="zrc-hero-button zrc-hero-secondary">{t.cta2}</button>
+            {user
+              ? <button type="button" onClick={() => onNav("intelligence")} className="zrc-hero-button zrc-hero-primary">{t.cta2}</button>
+              : <button type="button" onClick={() => openPricing("home")} className="zrc-hero-button zrc-hero-primary">{offer.cta}</button>}
+            <button type="button" onClick={() => onNav("observatory")} className="zrc-hero-button zrc-hero-secondary">{t.cta1}</button>
           </div>
+          {!user && <div style={{maxWidth:540, marginTop:12, fontFamily:F.body, fontSize:12, lineHeight:1.55, color:C.textSec}}>{offer.terms} {es ? "Se solicita método de pago." : "Payment method required."}</div>}
         </div>
         <figure className="zrc-hero-photo">
           <img src="/images/zrc-intelligence-globe.webp" width="1536" height="1024" fetchPriority="high"
@@ -1248,6 +1276,7 @@ const Hero = ({ lang, onNav }) => {
           <div><span className="zrc-home-kicker">{t.toolkit.eyebrow}</span><h3>{t.toolkit.title}</h3><p>{t.toolkit.text}</p></div>
           <div className="zrc-home-scenario"><strong>{t.toolkit.question}</strong><p>{t.toolkit.example}</p>
             <button type="button" className="zrc-home-link" onClick={() => onNav("intelligence")}>{t.cta2} <span aria-hidden="true">→</span></button>
+            {!user && <button type="button" className="zrc-home-link" onClick={() => openPricing("toolkit")}>{offer.cta} <span aria-hidden="true">→</span></button>}
           </div>
         </div>
         <div className="zrc-home-advisory">
@@ -1259,28 +1288,8 @@ const Hero = ({ lang, onNav }) => {
   );
 };
 
-const STRIPE_BUY_BUTTON_ID = "buy_btn_1Tq8ynJXE9tayTtocEsR3EAW";
-const STRIPE_PUBLISHABLE_KEY = "pk_live_51TRu5kJXE9tayTtonMWDzgXR6MH9Nwe7rM7nICKMJjdntuGp583eWF9whqI4dQcvgvCcdrpwBdxBg0fsh7V7dPmI00ZowEZyOo";
-
-const StripeBuyButton = () => {
-  useEffect(() => {
-    if (document.querySelector('script[src="https://js.stripe.com/v3/buy-button.js"]')) return;
-    const script = document.createElement("script");
-    script.src = "https://js.stripe.com/v3/buy-button.js";
-    script.async = true;
-    document.body.appendChild(script);
-  }, []);
-
-  return (
-    <stripe-buy-button
-      buy-button-id={STRIPE_BUY_BUTTON_ID}
-      publishable-key={STRIPE_PUBLISHABLE_KEY}
-    />
-  );
-};
-
 const UpgradeModal = ({ tool, lang, onClose, onOpenPricing }) => {
-  const isGeoRisk = tool.name === "GeoRisk Dashboard" || tool.name === "GeoRisk Predictive ML";
+  const offer = founderOfferCopy(lang);
   return (
     <div onClick={onClose} style={{ position: "fixed", inset: 0, zIndex: 310, background: "rgba(0,0,0,0.75)", backdropFilter: "blur(10px)", display: "flex", alignItems: "center", justifyContent: "center", padding: 20 }}>
       <div onClick={(e) => e.stopPropagation()} style={{ background: C.surface, border: `1px solid ${C.goldBorder}`, maxWidth: 460, width: "100%", padding: 36, position: "relative" }}>
@@ -1295,28 +1304,20 @@ const UpgradeModal = ({ tool, lang, onClose, onOpenPricing }) => {
           <div style={{ fontFamily: F.mono, fontSize: 9, color: C.textMuted, letterSpacing: "0.1em", marginBottom: 6 }}>
             {lang === "es" ? "DESDE" : "FROM"}
           </div>
-          <div style={{ fontFamily: F.figures, fontSize: 32, color: C.gold, lineHeight: 1 }}>€99<span style={{ fontSize: 14, color: C.textMuted, fontFamily: F.mono }}>/mo</span></div>
-          <div style={{ fontFamily: F.mono, fontSize: 9, color: C.textMuted, marginTop: 4 }}>Intelligence · {lang === "es" ? "todas las herramientas" : "all tools"}</div>
+          <div style={{ fontFamily: F.figures, fontSize: 32, color: C.gold, lineHeight: 1 }}>€{PLANS.founding.monthly[0]}<span style={{ fontSize: 14, color: C.textMuted, fontFamily: F.mono }}>{lang === "es" ? "/mes" : "/mo"}</span></div>
+          <div style={{ fontFamily: F.body, fontSize: 12, color: C.textSec, marginTop: 8 }}>{offer.terms}</div>
         </div>
 
-        {isGeoRisk && (
-          <div style={{ marginBottom: 16 }}>
-            <div style={{ fontFamily: F.mono, fontSize: 9, color: C.textMuted, letterSpacing: "0.1em", marginBottom: 8, textAlign: "center" }}>
-              {lang === "es" ? "COMPRA DIRECTA · PAGO SEGURO VÍA STRIPE" : "DIRECT PURCHASE · SECURE STRIPE CHECKOUT"}
-            </div>
-            <StripeBuyButton />
-          </div>
-        )}
 
         <button
-          onClick={() => { onClose(); onOpenPricing(); }}
+          onClick={() => { onClose(); onOpenPricing("upgrade"); }}
           style={{
             width: "100%", fontFamily: F.mono, fontSize: 10, letterSpacing: "0.12em", padding: "12px 20px",
-            background: isGeoRisk ? "transparent" : C.gold, color: isGeoRisk ? C.gold : C.bg,
-            border: isGeoRisk ? `1px solid ${C.goldBorder}` : "none", cursor: "pointer", fontWeight: 600,
+            background: C.gold, color: C.bg,
+            border: "none", cursor: "pointer", fontWeight: 600,
           }}
         >
-          {lang === "es" ? "VER TODOS LOS PLANES →" : "VIEW ALL PLANS →"}
+          {offer.cta}
         </button>
       </div>
     </div>
@@ -1387,7 +1388,7 @@ const Intelligence = ({ lang, countryContext }) => {
     const onAssistantOpenTool = (e) => {
       const tool = TOOLS.find((tl) => tl.name === e.detail?.tool);
       if (!tool || showAuth) return;
-      if (!user) { openLogin(); return; }
+      if (!user) { tool.requiredTier ? openPricing("assistant") : openLogin(); return; }
       if (tierLoading && tool.requiredTier) return;
       handleLaunch(tool, e.detail?.context === "eu-critical-materials" ? "eu-critical-materials" : null);
     };
@@ -1439,14 +1440,14 @@ const Intelligence = ({ lang, countryContext }) => {
               }}>
                 <span style={{ fontFamily: F.mono, fontSize: 11, color: urgent ? C.red : C.gold, letterSpacing: "0.06em" }}>
                   {lang === "es"
-                    ? `PRUEBA GRATUITA · ${daysLeft != null ? `quedan ${daysLeft} día${daysLeft === 1 ? "" : "s"}` : "activa"}`
-                    : `FREE TRIAL · ${daysLeft != null ? `${daysLeft} day${daysLeft === 1 ? "" : "s"} left` : "active"}`}
+                    ? `ACCESO DE PRUEBA DE CUENTA · ${daysLeft != null ? `quedan ${daysLeft} día${daysLeft === 1 ? "" : "s"}` : "activa"}`
+                    : `ACCOUNT TRIAL ACCESS · ${daysLeft != null ? `${daysLeft} day${daysLeft === 1 ? "" : "s"} left` : "active"}`}
                 </span>
                 <button
-                  onClick={openPricing}
+                  onClick={() => openPricing("upgrade")}
                   style={{ fontFamily: F.mono, fontSize: 10, letterSpacing: "0.1em", padding: "8px 18px", background: C.gold, color: C.bg, border: "none", cursor: "pointer", fontWeight: 600, whiteSpace: "nowrap" }}
                 >
-                  {lang === "es" ? "AÑADIR MÉTODO DE PAGO →" : "ADD PAYMENT METHOD →"}
+                  {lang === "es" ? "VER PLANES →" : "VIEW PLANS →"}
                 </button>
               </div>
             );
@@ -1461,10 +1462,10 @@ const Intelligence = ({ lang, countryContext }) => {
             display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 12,
           }}>
             <span style={{ fontFamily: F.mono, fontSize: 11, color: C.red, letterSpacing: "0.06em" }}>
-              {lang === "es" ? "TU PRUEBA GRATUITA DE 7 DÍAS HA TERMINADO" : "YOUR 7-DAY FREE TRIAL HAS ENDED"}
+              {lang === "es" ? "TU ACCESO DE PRUEBA DE CUENTA HA TERMINADO" : "YOUR ACCOUNT TRIAL ACCESS HAS ENDED"}
             </span>
             <button
-              onClick={openPricing}
+              onClick={() => openPricing("upgrade")}
               style={{ fontFamily: F.mono, fontSize: 10, letterSpacing: "0.1em", padding: "8px 18px", background: C.gold, color: C.bg, border: "none", cursor: "pointer", fontWeight: 600, whiteSpace: "nowrap" }}
             >
               {lang === "es" ? "SEGUIR CON ACCESO →" : "CONTINUE ACCESS →"}
@@ -1519,10 +1520,10 @@ const Intelligence = ({ lang, countryContext }) => {
                   )
                 ) : (
                   <button
-                    onClick={openLogin}
+                    onClick={() => tool.requiredTier ? openPricing("toolkit") : openLogin()}
                     style={{ marginTop: 20, padding: "12px 16px", background: C.goldDim, border: `1px solid ${C.goldBorder}`, textAlign: "center", width: "100%", cursor: "pointer" }}
                   >
-                    <span style={{ fontFamily: F.mono, fontSize: 9, color: C.gold, letterSpacing: "0.1em" }}><LockIcon size={12} style={{ marginRight: 8 }} />{!tool.requiredTier ? (lang === "es" ? "Gratis con una cuenta" : "Free with an account") : (lang === "es" ? "Disponible con Intelligence" : "Available with Intelligence")}</span>
+                    <span style={{ fontFamily: F.mono, fontSize: 9, color: C.gold, letterSpacing: "0.1em" }}><LockIcon size={12} style={{ marginRight: 8 }} />{!tool.requiredTier ? (lang === "es" ? "Gratis con una cuenta" : "Free with an account") : (lang === "es" ? `Probar Intelligence · ${FOUNDER_TRIAL_DAYS} días` : `Try Intelligence · ${FOUNDER_TRIAL_DAYS} days`)}</span>
                   </button>
                 )}
               </div>
@@ -1569,13 +1570,13 @@ const Intelligence = ({ lang, countryContext }) => {
         <FadeIn delay={0.3}>
           <div style={{ marginTop: 28, padding: "20px 24px", borderRadius: 20, overflow: "hidden", background: C.goldDim, border: `1px solid ${C.goldBorder}`, display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 16 }}>
             <div>
-              <div style={{ fontFamily: F.mono, fontSize: 9, color: C.gold, letterSpacing: "0.12em", marginBottom: 4 }}>INTELLIGENCE · €99/MO</div>
+              <div style={{ fontFamily: F.mono, fontSize: 9, color: C.gold, letterSpacing: "0.12em", marginBottom: 4 }}>INTELLIGENCE · FOUNDING</div>
               <p style={{ fontFamily: F.body, fontSize: 13, color: C.textSec, margin: 0, fontWeight: 300 }}>
-                {lang === "es" ? "Desbloquea el Financial Intelligence System y Macro Pulse, además de acceso anticipado a Valuation Engine y Deal Flow Radar (próximamente)." : "Unlock the Financial Intelligence System and Macro Pulse, plus early access to Valuation Engine and Deal Flow Radar (coming soon)."}
+                {lang === "es" ? "Desbloquea GeoRisk, Financial Intelligence System y Macro Pulse (beta). Consulta los planes y la oferta Founding." : "Unlock GeoRisk, Financial Intelligence System and Macro Pulse (beta). See plans and the Founding offer."}
               </p>
             </div>
             <button
-              onClick={openPricing}
+              onClick={() => openPricing("upgrade")}
               style={{ fontFamily: F.mono, fontSize: 10, letterSpacing: "0.1em", padding: "10px 24px", background: C.gold, color: C.bg, border: "none", cursor: "pointer", fontWeight: 600, whiteSpace: "nowrap" }}
             >
               {lang === "es" ? "VER PLANES →" : "VIEW PLANS →"}
@@ -1927,8 +1928,8 @@ const GeoRiskAccessHub = ({lang,onOpenMap,onNav,countryContext}) => {
         <h3 style={{fontFamily:F.body,fontSize:23,fontWeight:600,lineHeight:1.2,margin:0,color:C.text}}>{tr("Analizar y decidir","Analyze and decide")}</h3>
         <p style={{fontFamily:F.body,fontSize:14,fontWeight:300,color:C.textSec,lineHeight:1.7,margin:"0 0 10px"}}>{tr("Simulador de escenarios, sensibilidad regional y sectorial y GeoRisk ML experimental. Las previsiones solo se habilitan cuando superan las validaciones de datos.","Scenario simulator, regional and sector sensitivity, and experimental GeoRisk ML. Forecasts are only enabled after data validation.")}</p>
         <div style={{display:"flex",flexWrap:"wrap",gap:9,marginTop:"auto"}}>
-          <button type="button" style={action} onClick={()=>onNav("intelligence")}>{eligible?tr("Abrir herramientas →","Open tools →"):tr("Ver herramientas y acceso →","View tools and access →")}</button>
-          {!eligible&&!loading&&<button type="button" style={action} onClick={()=>user?openPricing():openLogin()}>{user?tr("Ver suscripción →","View subscription →"):tr("Iniciar sesión →","Sign in →")}</button>}
+          <button type="button" disabled={!!user&&loading} style={{...action,...(!eligible?{background:C.gold,color:C.bg}:{}),...(user&&loading?{opacity:.6}: {})}} onClick={()=>eligible?onNav("intelligence"):openPricing("georisk")}>{loading&&user?tr("Comprobando acceso…","Checking access…"):eligible?tr("Abrir herramientas →","Open tools →"):tr(`Probar Intelligence · ${FOUNDER_TRIAL_DAYS} días`,`Try Intelligence · ${FOUNDER_TRIAL_DAYS} days`)}</button>
+          {!eligible&&!loading&&!user&&<button type="button" style={action} onClick={openLogin}>{tr("Ya tengo cuenta","I already have an account")}</button>}
         </div>
       </article>
     </div>
@@ -1937,7 +1938,7 @@ const GeoRiskAccessHub = ({lang,onOpenMap,onNav,countryContext}) => {
 };
 
 const ZRCPlatform = () => {
-  const [lang, setLang] = useState("es");
+  const [lang, setLang] = useState(() => typeof window !== "undefined" && new URLSearchParams(window.location.search).get("lang") === "en" ? "en" : "es");
   const readPublication = () => OBSERVATORY_PUBLICATIONS.find(item => `#${item.id}` === window.location.hash)?.id ?? null;
   const [publication, setPublication] = useState(() => typeof window === "undefined" ? null : readPublication());
   useEffect(() => {
