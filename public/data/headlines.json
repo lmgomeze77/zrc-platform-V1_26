@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:37:23.227Z",
+  "generated_at": "2027-01-02T12:58:06.999Z",
   "market_ticker": [
     {
       "symbol": "EUR/USD",
@@ -96,24 +96,24 @@
     {
       "id": 1,
       "tag": "CRITICAL",
-      "region": "LATAM",
+      "region": "MENA",
       "title": {
-        "es": "Alemania se une a la creciente crítica internacional al ataque de EE.UU. sobre Cuba; advertencia contra dividir el mundo en 'esferas de influencia'",
-        "en": "Germany joins growing international criticism of US attack on Cuba, warns against dividing world into 'spheres of influence'"
+        "es": "EE.UU. e Israel lanzan ataques contra Irán; Teherán responde con misiles",
+        "en": "US and Israel launch strikes on Iran, Tehran responds with missiles"
       },
       "summary": {
-        "es": "EE.UU. se encuentra aislado en el Consejo de Seguridad de la ONU tras su ataque militar sobre Cuba, con potencias europeas y latinoamericanas condenando la acción como una violación del derecho internacional. Trump afirma que Rubio mantiene conversaciones diarias con La Habana, sugiriendo una fase diplomática posterior al ataque. El evento marca una ruptura geopolítica significativa con aliados transatlánticos y reconfigura las dinámicas de influencia en el hemisferio occidental.",
-        "en": "The US finds itself isolated at the UN Security Council following its military strike on Cuba, with European and Latin American powers condemning the action as a violation of international law. Trump claims Rubio is holding daily talks with Havana, suggesting a post-strike diplomatic phase. The event marks a significant geopolitical rupture with transatlantic allies and reshapes influence dynamics across the Western hemisphere."
+        "es": "EE.UU. e Israel ejecutaron una nueva oleada de ataques conjuntos contra Irán, que respondió con misiles propios. La escalada amenaza con extenderse a toda la región, con implicaciones directas para los precios del petróleo, los activos de refugio y la estabilidad del Golfo. El riesgo de cierre del Estrecho de Ormuz es el factor crítico a monitorear.",
+        "en": "The US and Israel executed a major new wave of joint strikes on Iran, which responded with missile salvos. The escalation threatens to spread across the broader Middle East, with direct implications for oil prices, safe-haven assets, and Gulf stability. The risk of Strait of Hormuz disruption is the critical variable to monitor."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "USD Index (DXY)",
-          "direction": "down",
-          "magnitude": "medium",
+          "asset": "Brent crude",
+          "direction": "up",
+          "magnitude": "high",
           "note": {
-            "es": "Aislamiento diplomático de EE.UU. presiona al dólar",
-            "en": "US diplomatic isolation pressures the dollar"
+            "es": "Riesgo de disrupción del suministro en el Golfo Pérsico",
+            "en": "Supply disruption risk in the Persian Gulf"
           }
         },
         {
@@ -121,256 +121,256 @@
           "direction": "up",
           "magnitude": "high",
           "note": {
-            "es": "Escalada geopolítica impulsa refugios seguros",
-            "en": "Geopolitical escalation drives safe-haven demand"
+            "es": "Máxima demanda de activos refugio ante escalada bélica",
+            "en": "Peak safe-haven demand amid military escalation"
+          }
+        },
+        {
+          "asset": "US 10Y Treasury",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Huida hacia bonos seguros ante incertidumbre geopolítica",
+            "en": "Flight to safe bonds amid geopolitical uncertainty"
           }
         },
         {
           "asset": "EM currencies",
-          "direction": "mixed",
-          "magnitude": "medium",
-          "note": {
-            "es": "Latam expuesta a riesgo de contagio político regional",
-            "en": "Latam exposed to regional political contagion risk"
-          }
-        },
-        {
-          "asset": "European equities",
           "direction": "down",
-          "magnitude": "medium",
+          "magnitude": "high",
           "note": {
-            "es": "Tensión transatlántica deteriora sentimiento de riesgo",
-            "en": "Transatlantic tension deteriorates risk sentiment"
+            "es": "Aversión al riesgo global presiona divisas emergentes",
+            "en": "Global risk-off pressures emerging market currencies"
           }
         }
       ],
-      "confidence": 90,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published_at": "2026-12-30",
-      "time": "<1h"
+      "confidence": 95,
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+      "published_at": "2027-01-02",
+      "time": "10h"
     },
     {
       "id": 2,
       "tag": "CRITICAL",
-      "region": "LATAM",
+      "region": "APAC",
       "title": {
-        "es": "Trump dice que EE.UU. habla con Cuba 'a diario' tras los ataques",
-        "en": "Trump says US talking to Cuba 'on daily basis' after strikes"
+        "es": "Taiwán teme un efecto dominó tras los ataques de Trump a Cuba e Irán",
+        "en": "Taiwan fears a domino effect after Trump's strikes on Cuba and Iran"
       },
       "summary": {
-        "es": "El presidente Trump confirma canales diplomáticos activos con Cuba tras el ataque militar, mientras el secretario general de la ONU califica la acción como una 'violación del derecho internacional'. La apertura de un canal diplomático paralelo a las operaciones militares sugiere que Washington busca controlar la narrativa y evitar una mayor escalada. Los mercados monitorizarán si esto deriva en un acuerdo negociado o en un endurecimiento de posiciones.",
-        "en": "President Trump confirms active diplomatic channels with Cuba following the military strike, while UN Secretary-General Guterres describes the action as a 'violation of international law'. The opening of a diplomatic channel parallel to military operations suggests Washington is seeking to control the narrative and avoid further escalation. Markets will watch whether this leads to a negotiated settlement or a hardening of positions."
+        "es": "Las alertas se han disparado en Taiwán tras los ataques de EE.UU. a Cuba e Irán, especialmente después de que Trump llamara a Taiwán 'China'. La isla teme que la postura de Washington resulte impredecible ante una posible acción de Pekín. Esto eleva la prima de riesgo en los activos del estrecho de Taiwán y el sector semiconductor global.",
+        "en": "Taiwan is on high alert following US strikes on Cuba and Iran, particularly after Trump referred to Taiwan as 'China.' The island fears Washington's posture may prove unpredictable in the face of potential Beijing action. This raises the risk premium on Taiwan Strait assets and the global semiconductor sector."
       },
       "impact": "high",
       "market_impact": [
+        {
+          "asset": "Taiwan equities (TAIEX)",
+          "direction": "down",
+          "magnitude": "high",
+          "note": {
+            "es": "Incertidumbre sobre el compromiso de defensa de EE.UU.",
+            "en": "Uncertainty over US defense commitment"
+          }
+        },
+        {
+          "asset": "Semiconductor sector ETFs",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "TSMC y cadena de suministro global bajo presión",
+            "en": "TSMC and global supply chain under pressure"
+          }
+        },
         {
           "asset": "Gold",
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Incertidumbre geopolítica sostenida mantiene la demanda de refugio",
-            "en": "Sustained geopolitical uncertainty keeps safe-haven demand"
-          }
-        },
-        {
-          "asset": "Brent crude",
-          "direction": "up",
-          "magnitude": "low",
-          "note": {
-            "es": "Riesgo de escalada regional limita el apetito de riesgo",
-            "en": "Regional escalation risk limits risk appetite"
+            "es": "Riesgo geopolítico acumulado impulsa refugio",
+            "en": "Accumulated geopolitical risk drives safe-haven flows"
           }
         }
       ],
       "confidence": 88,
-      "source": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30",
-      "time": "6h"
+      "source": "El País",
+      "source_url": "https://elpais.com/us/2027-01-02/taiwan-teme-un-efecto-domino-tras-el-ataque-de-trump-a-cuba.html",
+      "published_at": "2027-01-02",
+      "time": "8h"
     },
     {
       "id": 3,
       "tag": "CRITICAL",
-      "region": "APAC",
+      "region": "US",
       "title": {
-        "es": "Kim Jong-un promete desplegar más misiles de largo alcance tras el ataque de EE.UU. a Cuba",
-        "en": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles"
+        "es": "'No buscamos un acuerdo': Trump reaviva el conflicto con Irán antes de perder el control del Congreso",
+        "en": "'We are not seeking a deal': An unleashed Trump reignites the Iran conflict on the eve of losing Congress"
       },
       "summary": {
-        "es": "El líder norcoreano invoca el ataque de EE.UU. a Cuba como justificación para acelerar el desarrollo de su arsenal nuclear y de misiles de largo alcance, elevando las tensiones en el Indo-Pacífico. Esta declaración conecta directamente la crisis cubana con la dinámica de proliferación nuclear en Asia Oriental, aumentando el riesgo de nuevos ensayos que podrían desestabilizar los mercados regionales. El giro sugiere que adversarios globales están coordinando narrativas anti-estadounidenses.",
-        "en": "The North Korean leader invokes the US strike on Cuba to justify accelerating long-range missile and nuclear arsenal development, raising tensions across the Indo-Pacific. This statement directly links the Cuba crisis to nuclear proliferation dynamics in East Asia, increasing the risk of new tests that could destabilize regional markets. The move suggests global adversaries are coordinating anti-US narratives."
+        "es": "Trump lanzó ataques contra Cuba y Teherán desafiando a una nueva mayoría demócrata en el Congreso, en una acción que mezcla cálculo político interno con escalada militar exterior. La pérdida inminente del control legislativo puede estar acelerando la agenda de fuerza del presidente, creando un entorno de mayor imprevisibilidad para los mercados.",
+        "en": "Trump launched strikes against Cuba and Tehran in defiance of an incoming Democratic congressional majority, mixing domestic political calculation with external military escalation. The imminent loss of legislative control may be accelerating the president's show-of-force agenda, creating a heightened unpredictability environment for markets."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "South Korean Won (KRW)",
+          "asset": "US equities (S&P 500)",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Amenaza de misiles norcoreanos presiona activos surcoreanos",
-            "en": "North Korean missile threat pressures South Korean assets"
+            "es": "Incertidumbre política interna amplifica riesgo externo",
+            "en": "Domestic political uncertainty amplifies external risk"
           }
         },
         {
-          "asset": "Japanese Yen (JPY)",
-          "direction": "up",
+          "asset": "USD Index (DXY)",
+          "direction": "mixed",
           "magnitude": "medium",
           "note": {
-            "es": "Tensión regional impulsa demanda de refugio en JPY",
-            "en": "Regional tension drives JPY safe-haven demand"
+            "es": "Refugio vs. riesgo fiscal por escalada militar",
+            "en": "Safe-haven vs. fiscal risk from military escalation"
           }
         },
         {
-          "asset": "Gold",
+          "asset": "Defense sector equities",
           "direction": "up",
           "magnitude": "medium",
           "note": {
-            "es": "Escalada nuclear amplifica búsqueda de activos de reserva",
-            "en": "Nuclear escalation amplifies reserve asset demand"
+            "es": "Escalada bélica impulsa demanda de contratistas de defensa",
+            "en": "Military escalation boosts defense contractor demand"
           }
         }
       ],
       "confidence": 87,
-      "source": "New York Times",
-      "source_url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-      "published_at": "2026-12-30",
-      "time": "9h"
+      "source": "El País",
+      "source_url": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html",
+      "published_at": "2027-01-02",
+      "time": "7h"
     },
     {
       "id": 4,
-      "tag": "CRITICAL",
-      "region": "EURASIA",
+      "tag": "ALERT",
+      "region": "LATAM",
       "title": {
-        "es": "Ucrania golpeada por un enorme ataque con misiles y drones en víspera del alto el fuego de Año Nuevo",
-        "en": "Ukraine hit by huge missile and drone attack on eve of New Year ceasefire"
+        "es": "Cuba marca aniversario de la revolución en medio de preguntas sobre los ataques estadounidenses",
+        "en": "Cuba marks revolution anniversary amid questions over US strikes"
       },
       "summary": {
-        "es": "Rusia lanzó más de 50 misiles y 350 drones contra infraestructura energética, de calefacción y agua en Ucrania horas antes del inicio de la tregua de 48 horas de Año Nuevo. El ataque, que dejó 223 mineros atrapados en Kryvyi Rih, sugiere que Moscú utiliza las treguas tácticas para consolidar presión sobre infraestructura crítica antes de posibles negociaciones. La interrupción energética durante el invierno eleva el riesgo humanitario y presiona al suministro de gas europeo.",
-        "en": "Russia launched more than 50 missiles and 350 drones targeting energy, heating and water infrastructure in Ukraine hours before a 48-hour New Year ceasefire was due to begin. The attack, which trapped 223 miners in Kryvyi Rih, suggests Moscow is using tactical truces to consolidate pressure on critical infrastructure ahead of potential negotiations. Winter energy disruption raises humanitarian risk and pressures European gas supply."
+        "es": "Funcionarios cubanos afirman que la instalación atacada por EE.UU. producía drones de uso defensivo con apoyo chino y ruso. La inteligencia estadounidense no halló evidencia de intención ofensiva. El incidente expone un nuevo frente de tensión entre grandes potencias en el hemisferio occidental, con implicaciones para la arquitectura de seguridad regional.",
+        "en": "Cuban officials assert the US-struck facility produced defensive drones with Chinese and Russian support. US intelligence found no evidence of offensive intent. The incident opens a new great-power tension front in the Western Hemisphere, with implications for regional security architecture."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "European Natural Gas (TTF)",
+          "asset": "Latin American sovereign bonds",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Tensión hemisférica eleva prima de riesgo regional",
+            "en": "Hemispheric tension raises regional risk premium"
+          }
+        },
+        {
+          "asset": "USD Index (DXY)",
           "direction": "up",
-          "magnitude": "high",
+          "magnitude": "low",
           "note": {
-            "es": "Daño a infraestructura energética ucraniana eleva precio del gas europeo",
-            "en": "Ukrainian energy infrastructure damage lifts European gas prices"
-          }
-        },
-        {
-          "asset": "EUR/USD",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo de suministro energético pesa sobre el euro",
-            "en": "Energy supply risk weighs on the euro"
-          }
-        },
-        {
-          "asset": "European equities",
-          "direction": "down",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo de escalada bélica y crisis energética presionan renta variable",
-            "en": "War escalation and energy crisis risk pressure equities"
+            "es": "Tensión con Rusia y China refuerza dólar como refugio",
+            "en": "Russia-China tension reinforces dollar safe-haven status"
           }
         }
       ],
-      "confidence": 88,
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-      "published_at": "2026-12-30",
-      "time": "1h"
+      "confidence": 82,
+      "source": "Deutsche Welle",
+      "source_url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+      "published_at": "2027-01-01",
+      "time": "16h"
     },
     {
       "id": 5,
       "tag": "ALERT",
-      "region": "MENA",
+      "region": "LATAM",
       "title": {
-        "es": "Por qué Irán ha advertido a Corea del Sur sobre operaciones navales cerca del Estrecho de Ormuz",
-        "en": "Why Iran has warned South Korea over naval operations near Hormuz"
+        "es": "Carney considera represalias mientras Trump escala la guerra comercial con Canadá",
+        "en": "Carney weighs pushing back as Trump escalates trade war with Canada"
       },
       "summary": {
-        "es": "Irán advierte a Corea del Sur de 'consecuencias' por ampliar sus operaciones navales hacia aguas próximas al Estrecho de Ormuz, el paso por el que transita aproximadamente el 20% del petróleo mundial. Esta confrontación directa entre Teherán y Seúl introduce un nuevo vector de tensión en un estrecho ya sensible, con implicaciones directas para los precios del crudo y la seguridad del transporte marítimo de GNL hacia Asia. La advertencia también refleja la creciente assertividad de Irán en el contexto de las tensiones globales post-Cuba.",
-        "en": "Iran warns South Korea of 'consequences' for expanding naval operations closer to the Strait of Hormuz, through which approximately 20% of global oil passes. This direct confrontation between Tehran and Seoul introduces a new tension vector at an already sensitive chokepoint, with direct implications for crude prices and LNG shipping security to Asia. The warning also reflects Iran's growing assertiveness in the post-Cuba global tension context."
+        "es": "La Casa Blanca ha incrementado los aranceles sobre automóviles canadienses, provocando una respuesta política del primer ministro Carney ante una opinión pública que prefiere resistir a ceder. La disputa amenaza con perturbar las cadenas de suministro automotrices integradas del TLCAN y presionar al sector manufacturero norteamericano. El CAD y los fabricantes de automóviles están en el punto de mira.",
+        "en": "The White House has boosted tariffs on Canadian autos, prompting a political pushback from PM Carney amid a Canadian public preferring resistance over concession. The dispute threatens to disrupt integrated USMCA auto supply chains and pressure the North American manufacturing sector. CAD and automakers are directly in the crosshairs."
       },
       "impact": "high",
       "market_impact": [
         {
-          "asset": "Brent crude",
-          "direction": "up",
-          "magnitude": "high",
-          "note": {
-            "es": "Amenaza sobre Ormuz eleva prima de riesgo del petróleo",
-            "en": "Hormuz threat raises oil risk premium"
-          }
-        },
-        {
-          "asset": "LNG spot prices",
-          "direction": "up",
-          "magnitude": "medium",
-          "note": {
-            "es": "Riesgo para rutas de GNL hacia Asia Nororiental",
-            "en": "Risk to LNG routes toward Northeast Asia"
-          }
-        },
-        {
-          "asset": "South Korean Won (KRW)",
+          "asset": "CAD/USD",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Tensión bilateral con Irán pesa sobre activos coreanos",
-            "en": "Bilateral tension with Iran weighs on Korean assets"
+            "es": "Aranceles sobre autos presionan el dólar canadiense",
+            "en": "Auto tariffs pressure the Canadian dollar"
+          }
+        },
+        {
+          "asset": "North American auto sector equities",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Disrupciones en cadena de suministro integrada TLCAN",
+            "en": "Disruptions to integrated USMCA supply chain"
+          }
+        },
+        {
+          "asset": "Canadian equities (TSX)",
+          "direction": "down",
+          "magnitude": "medium",
+          "note": {
+            "es": "Escalada comercial lastra índice canadiense",
+            "en": "Trade escalation weighs on Canadian index"
           }
         }
       ],
       "confidence": 85,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-      "published_at": "2026-12-30",
-      "time": "2h"
+      "source": "New York Times",
+      "source_url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "published_at": "2027-01-01",
+      "time": "15h"
     },
     {
       "id": 6,
       "tag": "WATCH",
       "region": "AFRICA",
       "title": {
-        "es": "La ONU advierte de informes 'alarmantes' procedentes de Sudán ante el temor a un conflicto transfronterizo",
-        "en": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
+        "es": "RD Congo y alianza rebelde acuerdan alto el fuego de un mes",
+        "en": "DR Congo and rebel alliance agree to month-long ceasefire"
       },
       "summary": {
-        "es": "El jefe humanitario de la ONU alerta sobre bajas y miles de desplazados en combates cerca de la frontera con Etiopía, elevando el espectro de una escalada regional en el Cuerno de África. Un posible conflicto transfronterizo entre Sudán y Etiopía amenazaría las rutas de exportación de minerales críticos y la estabilidad de un corredor que conecta el Mar Rojo con el interior africano. Los inversores en infraestructura y materias primas del este de África deben vigilar esta situación.",
-        "en": "The UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near the Ethiopia border, raising the specter of regional escalation in the Horn of Africa. A potential cross-border conflict between Sudan and Ethiopia would threaten critical mineral export routes and the stability of a corridor linking the Red Sea to the African interior. Infrastructure and commodities investors with East Africa exposure should monitor closely."
+        "es": "El gobierno de la RDC y los rebeldes respaldados por Ruanda acordaron una tregua humanitaria de un mes en el este del país, donde el conflicto ha dificultado el control de un brote de Ébola. La estabilización temporal podría aliviar las interrupciones en la cadena de suministro de minerales críticos —cobalto, coltán— con implicaciones para baterías y tecnología limpia a nivel global.",
+        "en": "The DRC government and Rwanda-backed rebels agreed to a month-long humanitarian truce in the country's east, where conflict has hampered control of an Ebola outbreak. Temporary stabilization could ease disruptions to critical mineral supply chains—cobalt, coltan—with implications for global batteries and clean technology."
       },
       "impact": "medium",
       "market_impact": [
         {
-          "asset": "African sovereign bonds (Sudan/Ethiopia)",
+          "asset": "Cobalt futures",
           "direction": "down",
           "magnitude": "medium",
           "note": {
-            "es": "Riesgo de conflicto transfronterizo presiona deuda soberana regional",
-            "en": "Cross-border conflict risk pressures regional sovereign debt"
+            "es": "Tregua reduce prima de riesgo de suministro de cobalto",
+            "en": "Ceasefire reduces cobalt supply risk premium"
           }
         },
         {
-          "asset": "Gold",
+          "asset": "EV battery sector equities",
           "direction": "up",
           "magnitude": "low",
           "note": {
-            "es": "Sudán es productor de oro; inestabilidad afecta oferta",
-            "en": "Sudan is a gold producer; instability affects supply"
+            "es": "Perspectiva de suministro mineral más estable",
+            "en": "More stable mineral supply outlook"
           }
         }
       ],
       "confidence": 75,
-      "source": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29",
-      "time": "1d"
+      "source": "France 24",
+      "source_url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+      "published_at": "2027-01-01",
+      "time": "15h"
     }
   ],
   "market_updated_at": "2026-12-30T20:28:21.151Z"
